@@ -1,0 +1,21 @@
+{
+  "config": {
+    "finalBoss": { "chapters": [11,12,13,14,15,16,17,18,19,20,21], "counts": { "21": 30, "default": 10 } },
+    "miniBoss": { "counts": { "21": 10, "default": 2 } },
+    "goal": 90,
+    "weakSeed": [17,14,16,19]
+  },
+  "chapters": [
+    { "id": 11, "file": "data/ch11.json", "title": "The Later Middle Ages (1300-1450)", "short": "Later Middle Ages", "icon": "plague", "priority": "medium", "priorityLabel": "Medium priority", "teacherList": true },
+    { "id": 12, "file": "data/ch12.json", "title": "European Society in the Age of the Renaissance", "short": "Renaissance", "icon": "quill", "priority": "normal", "priorityLabel": "Normal" },
+    { "id": 13, "file": "data/ch13.json", "title": "Reformations and Religious Wars", "short": "Reformations", "icon": "cross", "priority": "light", "priorityLabel": "Light review" },
+    { "id": 14, "file": "data/ch14.json", "title": "European Exploration and Conquest (1450-1650)", "short": "Exploration", "icon": "ship", "priority": "high", "priorityLabel": "High priority" },
+    { "id": 15, "file": "data/ch15.json", "title": "Absolutism and Constitutionalism", "short": "Absolutism", "icon": "crown", "priority": "normal", "priorityLabel": "Normal" },
+    { "id": 16, "file": "data/ch16.json", "title": "Toward a New Worldview", "short": "New Worldview", "icon": "bulb", "priority": "high", "priorityLabel": "High priority" },
+    { "id": 17, "file": "data/ch17.json", "title": "The Expansion of Europe (1650-1800)", "short": "Expansion", "icon": "coin", "priority": "high", "priorityLabel": "High priority" },
+    { "id": 18, "file": "data/ch18.json", "title": "Life in the Era of Expansion", "short": "Era of Expansion", "icon": "heart", "priority": "light", "priorityLabel": "Light review" },
+    { "id": 19, "file": "data/ch19.json", "title": "Revolutions in Politics: The French Revolution and Napoleon", "short": "French Revolution", "icon": "guillotine", "priority": "high", "priorityLabel": "High priority" },
+    { "id": 20, "file": "data/ch20.json", "title": "The Revolution in Energy and Industry", "short": "Industrial Revolution", "icon": "factory", "priority": "medium", "priorityLabel": "Medium priority" },
+    { "id": 21, "file": "data/ch21.json", "title": "Ideologies and Upheavals (1815-1850)", "short": "Ideologies & Upheavals", "icon": "flag", "priority": "top", "priorityLabel": "🔥 TOP PRIORITY · 30 Qs on the final" }
+  ]
+}
