@@ -169,11 +169,9 @@ Other rules:
 - **Question types:** multiple choice (4 options) and matching (for example, match 4 treaties to what each one did, or 4 people to their ideas). Mostly multiple choice, with about 1 matching question for every 5. **No timeline or ordering questions.** Dates aren't emphasized.
 - Questions should test understanding (causes, effects, who did what, comparisons), in an AP style, not just trivia.
 - Every question gets a short explanation that shows after answering, right or wrong.
-- **Mixing in older chapters**: Chapter N's quiz = all of Chapter N's questions, plus a few from earlier chapters that taper off:
-  - N−1: 5 questions
-  - N−2: 3 questions
-  - N−3: 2 questions
-  - N−4 and older: 1 each
+- **Mixing in older chapters**: Chapter N's quiz is 25 questions max, picked at random each run. Up to 5 are review, the rest are from Chapter N:
+  - N−1: 2 questions
+  - N−2, N−3 and N−4: 1 each
   - (Chapter 11 is just itself.) Skip archived chapters.
 - Shuffle question order and answer order every time.
 

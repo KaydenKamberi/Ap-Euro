@@ -7,7 +7,7 @@ Site (once Pages is on): https://kaydenkamberi.github.io/Ap-Euro/
 ## What's in it
 - **Final Boss**: 130 questions (30 from Ch 21 + 10 each from Ch 11-20), fresh every run, pausable/resumable. **Mini Boss**: 30 questions (10 + 2 each).
 - Every boss pick takes at least half its questions per chapter from the teacher-listed / main topics (`finalTopics`).
-- Chapter quizzes mix in older chapters (5, 3, 2, then 1 each), skipping archived ones.
+- Chapter quizzes are 25 questions max: up to 5 from the four closest earlier chapters (2, 1, 1, 1), skipping archived ones, and the rest random from that chapter.
 - Lessons with highlighted term cards, textbook pictures, pixel-art icons, sounds (Web Audio, mute toggle), combos, confetti.
 - Average bar with a 90% goal line, "Keep pushing" weak-chapter list, archive, sync codes.
 

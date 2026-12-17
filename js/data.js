@@ -87,16 +87,18 @@ Data.buildBoss=function(kind){
   });
   return {items:shuffle(items),missing:missing};
 };
-/* chapter quiz: all of chapter N plus tapering mix from earlier, unarchived chapters */
+/* chapter quiz: QUIZ_MAX questions at most. Up to 5 review questions from earlier, unarchived
+   chapters (2 from the closest, then 1 each), and the rest from chapter N. */
+var QUIZ_MAX=25, REVIEW=[2,1,1,1];
 Data.buildQuiz=function(chId){
   var c=Data.byId[chId]; if(!c) return {items:[]};
-  var items=c.questions.map(function(q){return {ch:chId,q:q}});
-  var order=Data.list.map(function(m){return m.id}), idx=order.indexOf(chId);
-  for(var i=idx-1;i>=0;i--){
-    var oid=order[i]; if(!Data.byId[oid]||window.Store.isArchived(oid)) continue;
-    var dist=idx-i, take=dist===1?5:dist===2?3:dist===3?2:1;
-    shuffle(Data.byId[oid].questions).slice(0,take).forEach(function(q){items.push({ch:oid,q:q})});
-  }
+  var items=[], order=Data.list.map(function(m){return m.id});
+  order.slice(0,Math.max(0,order.indexOf(chId))).reverse().filter(function(id){
+    return Data.byId[id]&&!window.Store.isArchived(id);
+  }).slice(0,REVIEW.length).forEach(function(id,i){
+    Data.pick(id,REVIEW[i]).forEach(function(q){items.push({ch:id,q:q})});
+  });
+  Data.pick(chId,QUIZ_MAX-items.length).forEach(function(q){items.push({ch:chId,q:q})});
   return {items:shuffle(items)};
 };
 window.Data=Data;

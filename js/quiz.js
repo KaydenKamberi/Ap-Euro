@@ -15,7 +15,7 @@ var Quiz={
   intro:function(kind,chId){
     Quiz.leave();
     var key=kind==='chapter'?'quiz-'+chId:kind, boss=kind!=='chapter', built, title, blurb, ch=chId?Data.chapter(chId):null;
-    if(kind==='chapter'){ if(!ch){app().innerHTML='<div class="screen panel errbox">That chapter is not available.</div>';return;} built=Data.buildQuiz(chId); title='Chapter '+chId+' Quiz'; blurb='All of this chapter\'s questions, plus a few from earlier chapters (fewer the further back they are).'; }
+    if(kind==='chapter'){ if(!ch){app().innerHTML='<div class="screen panel errbox">That chapter is not available.</div>';return;} built=Data.buildQuiz(chId); title='Chapter '+chId+' Quiz'; blurb='Mostly this chapter, plus a few review questions from earlier ones. New random questions every run.'; }
     else { built=Data.buildBoss(kind); title=kind==='final'?'FINAL BOSS':'MINI BOSS'; blurb=kind==='final'?'130 questions: 30 from Chapter 21 and 10 from each of Chapters 11–20. New random questions every run.':'30 quick questions: 10 from Chapter 21 and 2 from each of Chapters 11–20.'; }
     var saved=Store.getSaved(key), savedOK=saved&&saved.items&&saved.items.length&&saved.idx<saved.items.length;
     var h='<div class="screen"><div class="panel"><div class="chnum">'+(boss?'⚔️ BOSS BATTLE':'📝 CHAPTER QUIZ')+'</div><h1 style="margin:4px 0 8px;font-size:30px">'+title+'</h1><p>'+blurb+'</p>'+
