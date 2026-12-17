@@ -1,0 +1,22 @@
+[
+ {
+  "section": "Renaissance art",
+  "src": "img/ch12/villa-capra.jpg",
+  "caption": "Villa Capra, designed by Palladio on classical models"
+ },
+ {
+  "section": "Renaissance art",
+  "src": "img/ch12/primavera.jpg",
+  "caption": "Botticelli, Primavera (Spring), ca. 1482"
+ },
+ {
+  "section": "Renaissance art",
+  "src": "img/ch12/anguissola.jpg",
+  "caption": "Sofonisba Anguissola, a woman artist who won a career as a court painter"
+ },
+ {
+  "section": "Social hierarchies",
+  "src": "img/ch12/signorelli.jpg",
+  "caption": "Young men in Signorelli's Adoration of the Magi: clothing displayed status and masculinity"
+ }
+]

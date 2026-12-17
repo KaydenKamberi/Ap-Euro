@@ -66,7 +66,16 @@
    "icon": "ship",
    "text": "Several things pushed Europeans out to sea:\n- **Money and spices**: spices were used for food, medicine, perfume and religion, and the Ottomans blocked the old routes.\n- **Crusading spirit**: Spain's reconquista (conquest of Muslim Granada in 1492) energized Iberians to carry the Christian crusade overseas. Just seven months separated the conquest of Granada from Columbus's departure.\n- **Few opportunities at home**: after the reconquista younger sons of the Spanish upper classes looked overseas for fortune. Stronger monarchies could pay for voyages.\n- **Technology**: the [[caravel|caravel]] (a small, light, three-mast Portuguese ship), the lateen sail, the compass and astrolabe, and [[ptolemy|Ptolemy's Geography]] (which showed a round world with latitude and longitude but also wrongly made the world too small, so Asia seemed close to Europe's west coast).\n- **Genoese money and skill**: Genoese merchants and bankers helped finance and run the Iberian expansion.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch14/ptolemy-map.jpg",
+     "caption": "A 1486 world map based on Ptolemy: a great advance, but it made the world too small"
+    },
+    {
+     "src": "img/ch14/astrolabe.jpg",
+     "caption": "A brass astrolabe: Portuguese sailors used it to plot their position"
+    }
+   ]
   },
   {
    "heading": "Portugal leads the way",
@@ -101,21 +110,40 @@
    "icon": "castle",
    "text": "Spain split its New World lands into [[viceroyalties|viceroyalties]]: New Spain (capital Mexico City) and Peru (capital Lima), later adding New Granada and La Plata. A viceroy was an imperial governor with broad military and civil power, advised by an audiencia (a board of judges).\n\nConquerors got the [[encomienda|encomienda system]]: the Crown granted them the right to use groups of Native Americans as laborers or to collect tribute, supposedly in return for food, shelter and Christian instruction. They also built big haciendas (estates). Around 1550 silver was discovered in present-day Bolivia and Mexico, and Native Americans worked in the mines.\n\nIndigenous people suffered horribly: smallpox, typhus and influenza (they had no immunity), forced labor, hunger and violence. Some, like the missionary Bartolome de Las Casas, strongly criticized Spanish brutality.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch14/kero.jpg",
+     "caption": "An Inca kero (drinking vessel) showing a multiracial procession: Inca, Spanish trumpeter and African drummer"
+    }
+   ]
   },
   {
    "heading": "The Columbian exchange",
    "icon": "fire",
    "text": "The [[columbian|Columbian exchange]] was the swapping of plants, animals and diseases between the Old and New Worlds. Europeans brought horses, cattle, sheep, pigs and chickens (the horse transformed travel and warfare), as well as wheat, rice, sugar and bananas. New World foods transformed European diets: **maize (corn), potatoes, tomatoes, beans, squash, peppers**. Europeans resisted tomatoes and potatoes at first (thinking them poisonous or fit only for livestock), but over time they helped feed Europe. The big negative: Old World diseases killed huge numbers of indigenous people.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch14/maize.jpg",
+     "caption": "New World plants changed European diets"
+    }
+   ]
   },
   {
    "heading": "Slavery, silver and the first global economy",
    "icon": "coin",
    "text": "For the first time a truly **global economy** formed. Spanish silver flowed to China, which had huge demand for it. Spain built a trans-Pacific link through Manila in the Philippines. Sugar plantations (first on Atlantic islands, then in Brazil and the Caribbean) used enslaved Africans, and European traders shipped over 10 million Africans across the Atlantic. Deaths on sugar plantations were extremely high, which kept demand for new shipments of slaves. Brazil, with its slave-based plantations, large indigenous population and low Portuguese immigration, developed a very complex racial mosaic. Over time slavery fostered a new level of racial inequality.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch14/plantation.jpg",
+     "caption": "Sugar was grown and processed by enslaved Africans on plantations"
+    },
+    {
+     "src": "img/ch14/silver-coin.jpg",
+     "caption": "A Spanish silver coin: silver from the Americas fed the new global economy"
+    }
+   ]
   },
   {
    "heading": "New ideas: Montaigne and Shakespeare",

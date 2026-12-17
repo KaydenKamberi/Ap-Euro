@@ -75,7 +75,12 @@
    "icon": "fire",
    "text": "When the Estates General met in May 1789, the Third Estate demanded joint voting. On June 17 it declared itself the [[natassembly|National Assembly]]. Locked out of their meeting hall, they swore the **Tennis Court Oath** (June 20): never to disband until France had a constitution. On **July 14, 1789**, Parisians stormed the **Bastille**, the royal prison, a symbol of royal tyranny.\n\nIn the summer, peasants rose up in the [[greatfear|Great Fear]], attacking manor houses and burning documents recording feudal obligations. On August 4 the Assembly abolished feudal privileges, and on **August 27** it issued the **Declaration of the Rights of Man and of the Citizen**, proclaiming liberty, equality before the law, and popular sovereignty. On October 5 a crowd of poor Parisian women marched to Versailles and forced the royal family to move to Paris.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch19/womens-march.jpg",
+     "caption": "Poor Parisian women march to Versailles, October 5, 1789"
+    }
+   ]
   },
   {
    "heading": "A constitutional monarchy, 1789-1791",
@@ -96,28 +101,48 @@
    "icon": "skull",
    "text": "With war abroad and revolt at home, power passed to the Mountain and the Committee of Public Safety, led by Maximilien [[robespierre|Robespierre]]. The laboring poor of Paris, the [[sans|sans-culottes]], pushed for harsh measures and price controls. The government set up a planned economy and a mass army (levee en masse), and it turned the war around. At the same time, revolutionary tribunals tried and executed thousands of suspected counter-revolutionaries. This is the [[terror|Reign of Terror]] (1793-1794); about forty thousand French men and women were executed or died in prison. The guillotine became its symbol.\n\nIn July 1794 Robespierre himself was guillotined. The [[thermidor|Thermidorian reaction]] ended the radical phase. A new constitution created the Directory, a five-man executive meant to prevent another dictator.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch19/sans-culotte.jpg",
+     "caption": "A sans-culotte woman, a symbol of the radical laboring poor of Paris"
+    }
+   ]
   },
   {
    "heading": "Napoleon takes power",
    "icon": "crown",
    "text": "[[napoleon|Napoleon Bonaparte]] (1769-1821) rose quickly in the army. In November 1799 (the coup of 18 Brumaire) he overthrew the Directory and was named **first consul**; a new constitution was approved by a nationwide vote. He aimed to end civil strife and unite France.\n\nHe kept some Revolution gains and restored order: the **Concordat** with the pope (1801) let French Catholics practice freely but gave Napoleon's government power to nominate bishops and pay clergy; he invited émigrés to return; and he created the [[code|Napoleonic Code]] (1804), which gave legal equality to men, protected property and ended feudal privileges, but restored father/husband authority over family. He crowned himself emperor in 1804 and created a new imperial nobility to reward talent.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch19/coronation.jpg",
+     "caption": "Napoleon's coronation as emperor (painting by Jacques-Louis David)"
+    }
+   ]
   },
   {
    "heading": "The Grand Empire and its fall",
    "icon": "cannon",
    "text": "Napoleon's armies won victories across Europe, creating the [[grandempire|Grand Empire]] of French territory, dependent states and allies. After defeating Prussia at Jena and Auerstadt (1806) he reorganized the German states. To ruin Britain's economy, he created the [[continental|Continental System]]: a ban on trade between Britain and continental Europe.\n\nIt backfired. When Russia refused to follow it, Napoleon invaded in 1812 and pressed on to Moscow; after five weeks in the abandoned city he ordered a retreat, one of the greatest military disasters in history. Occupation of Spain had created fierce guerrilla resistance (Goya painted the brutality in The Third of May 1808). The allies defeated him and he was exiled to Elba. When he escaped and returned for the Hundred Days, he was crushed at **Waterloo on June 18, 1815** and sent to St. Helena. French rule had spread revolutionary ideas of nationalism and legal equality across Europe.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch19/third-of-may.jpg",
+     "caption": "Goya, The Third of May 1808: Napoleon's troops execute Spanish rebels"
+    }
+   ]
   },
   {
    "heading": "The Haitian Revolution",
    "icon": "heart",
    "text": "Saint-Domingue was the most profitable Caribbean colony and full of tensions among white planters, free people of color, and half a million enslaved people. When the French Revolution proclaimed the rights of man, free people of color and then enslaved people rose up to claim freedom (revolt began in 1791). Former slave [[louverture|Toussaint L'Ouverture]] (1743-1803) became the brilliant military and political leader. Napoleon tried to re-establish slavery, but L'Ouverture's lieutenant Jean-Jacques Dessalines led the resistance to a crushing victory. **Haiti became independent in 1804**, the first independent Black republic and the only successful slave revolt in history.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch19/haiti-revolt.jpg",
+     "caption": "The slave revolt in Saint-Domingue (a proslavery view)"
+    }
+   ]
   },
   {
    "heading": "Revolutionary culture and daily life (extra)",

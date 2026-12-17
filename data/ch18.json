@@ -53,7 +53,12 @@
    "icon": "fire",
    "text": "Literacy rose, spreading new ideas even to ordinary people, though most peasants did not read the great Enlightenment works. Leisure included storytelling, fairs and sports. [[bloodsports|Blood sports]] like bullbaiting and cockfighting remained popular with the masses. [[carnival|Carnival]] was a time of reveling in Catholic Europe, when the social order was playfully turned upside down (peasants dressed as nobles, masters waited on servants).",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch18/boxing.jpg",
+     "caption": "Professional boxing grew out of popular blood sports"
+    }
+   ]
   },
   {
    "heading": "Food and the consumer revolution",

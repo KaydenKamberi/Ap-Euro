@@ -44,7 +44,12 @@
    "icon": "fire",
    "text": "From about 1000 to 1300 Europe was warmer than usual. Around 1300 the weather turned **colder and wetter**, a period called the \"little ice age\" (1300-1450). Storms ruined crops, and about one harvest in four was poor. In 1315-1322 northern Europe suffered the [[famine|Great Famine]]. Hungry people got sick more easily, farm output dropped, and prices rose. Villages were abandoned, and people turned on scapegoats, especially Jews and lepers, who were falsely accused of poisoning wells.\n\nGovernments were useless. The sons of Philip the Fair of France condemned grain speculators and banned grain exports, with little effect. In England, [[edward2|Edward II]] (r. 1307-1327) also condemned speculators, but his price controls on livestock and ale failed. He tried to buy grain abroad, but little was available and what reached southern English ports was stolen by looters and sold on the black market. **The king's famine relief failed.**",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch11/famine.jpg",
+     "caption": "Death from Famine (15th-century painting)"
+    }
+   ]
   },
   {
    "heading": "Edward II and the English nobility (teacher's list)",
@@ -58,7 +63,16 @@
    "icon": "skull",
    "text": "The [[blackdeath|Black Death]] first reached Europe in **1347**, carried on Genoese ships. It was most likely the bubonic plague (spread by fleas on rats), though a few historians doubt it. It killed perhaps **one-third of Europe's people** (in England about 1.4 million of 4.2 million), and it came back again and again until about 1400. New year-round shipping (since about 1300) helped the rats and fleas travel. Medieval doctors had no real cure.\n\n**Consequences** (what the exam asks about):\n- **Labor shortage and better wages.** With so many dead, workers could demand higher wages. Surviving peasants and artisans enjoyed a higher standard of living and more mobility.\n- **Land and farming changed.** Less fertile land was abandoned and people shifted to specialized farming like sheep and wine grapes.\n- **Inflation** from shortages of goods.\n- **Religion:** many became more pious and saw the plague as God's punishment; some joined [[flagellants|flagellants]], who whipped themselves in penance.\n- **Violence against Jews:** Jews were blamed for poisoning wells. Thousands were murdered, especially in France and Germany (in Strasbourg hundreds were burned alive).\n- **Culture:** an obsession with death, shown in the Dance of Death art and poems.\n- New universities after the plague tended to have national or local students instead of international ones.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch11/plague-treatment.jpg",
+     "caption": "Treating the plague: medieval doctors based treatments on their understanding of the body"
+    },
+    {
+     "src": "img/ch11/dance-of-death.jpg",
+     "caption": "Dance of Death fresco: skeletons lead people of every social class away"
+    }
+   ]
   },
   {
    "heading": "The Statute of Laborers (1351)",
@@ -79,7 +93,12 @@
    "icon": "cannon",
    "text": "Early on the English won big: at **Crecy (1346)** English longbowmen beat French knights, and again at Poitiers (1356). The war paused, then resumed in 1415 when Henry V invaded and won at **Agincourt**, again thanks to longbowmen. He reconquered Normandy, reached the walls of Paris by 1419, married the French king's daughter, and a treaty made him heir to the French throne. But Henry died in 1422, leaving a baby son.\n\nThe English kept winning and besieged **Orleans**, the last major northern French city they didn't control. Then came the **turning point**: [[joan|Joan of Arc]]. She was an obscure peasant girl (born 1412) who said saints' voices told her to save France. Her vision and military leadership revived French spirits, the English siege of Orleans was lifted in 1429, and in July 1429 **Charles VII was crowned king at Reims**. Joan was later captured, tried by pro-English clergy, and burned in 1431. French confidence soared, and by 1453 only the port of Calais remained in English hands.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch11/mortagne.jpg",
+     "caption": "Siege of the Castle of Mortagne: the French besiege an English-held castle (1377)"
+    }
+   ]
   },
   {
    "heading": "Results of the war",
@@ -100,7 +119,12 @@
    "icon": "scroll",
    "text": "Thinkers such as William of Occam and Marsiglio of Padua argued the church should be governed by a general council rather than a supreme pope. The [[conciliarists|conciliarists]] believed that **councils representing all Christian people should reform the church and be superior to the pope**.\n\nIn 1409 a council at **Pisa** deposed both popes and elected a new one, but the other two would not step down, creating **three** popes. Then the **Council of Constance** (1414-1418), pushed by Emperor Sigismund, had three goals: wipe out heresy, end the schism, and reform the church. It burned the reformer Jan Hus in 1415, deposed the rival popes, and elected Martin V in 1417, ending the schism. But it failed on **reform**, because Martin dissolved the council. The movement showed the church needed reform, which prepared for the Reformation.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch11/hus.jpg",
+     "caption": "The execution of Jan Hus, condemned at the Council of Constance (1415)"
+    }
+   ]
   },
   {
    "heading": "Reformers and lay piety",

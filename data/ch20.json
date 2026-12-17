@@ -68,7 +68,12 @@
    "icon": "factory",
    "text": "Cotton textiles led the way. Cotton cloth sold well, including in West Africa, where Europeans traded it for slaves. Spinning thread was the bottleneck, so inventors fixed it:\n- The [[jenny|spinning jenny]] (James Hargreaves): simple, cheap, hand-powered, so it fit in cottages.\n- The [[waterframe|water frame]] (Richard Arkwright): powered by water, so it needed big specialized **mills** next to rivers. This created the factory.\n- The mule (Samuel Crompton, about 1790): a hybrid that spun fine, strong thread in large quantities.\n\nCottage workers hated the noisy, dangerous factories (large brick factories resembled poorhouses), so early mill owners turned to **pauper children** from parishes as workers. Parliament banned pauper apprentices in 1802.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch20/mill.jpg",
+     "caption": "An early cotton mill beside a river"
+    }
+   ]
   },
   {
    "heading": "Steam power",
@@ -82,7 +87,12 @@
    "icon": "cannon",
    "text": "Making iron with coke instead of charcoal, and Henry Cort's puddling furnace (1780s), set off a boom in the British iron industry. Iron and steam combined in the [[railroad|railroad]]: in 1829 George Stephenson's locomotive **Rocket** won a race on the new Liverpool and Manchester Railway, reaching about 24 mph. Railroads cut the cost and uncertainty of shipping goods over land, needed huge amounts of capital and unskilled labor, and helped create urban workers. The 1851 Great Exhibition in London was held in the [[crystal|Crystal Palace]], a giant building of glass and iron.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch20/crystal-palace.jpg",
+     "caption": "The Crystal Palace, glass-and-iron home of the 1851 Great Exhibition"
+    }
+   ]
   },
   {
    "heading": "Industrialization beyond Britain",
@@ -96,7 +106,12 @@
    "icon": "skull",
    "text": "Factory discipline was harsh: workers had to keep up with the machine's relentless tempo, were fined and beaten, and worked long hours. **Children** were common workers, in factories and in mines (sorting coal, working ventilation doors). Poor families depended on children's wages, and parents often helped. Reformers like Robert Owen testified for limits. The [[factoryacts|Factory Acts]] (starting 1833) limited children's work and were a major victory; after 1833 the number of children in industry fell quickly. The [[mines|Mines Act of 1842]] banned underground work for all women and girls and for boys under ten.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch20/loom-shed.jpg",
+     "caption": "Power looms in a factory weaving shed"
+    }
+   ]
   },
   {
    "heading": "Women, home and the 'separate spheres'",

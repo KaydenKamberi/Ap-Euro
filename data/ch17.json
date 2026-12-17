@@ -56,21 +56,36 @@
    "icon": "castle",
    "text": "In 1700 at least 80 percent of western Europeans still lived off farming (except in the Dutch Republic and England). Harvests were awful by modern standards, and about every eight or nine years a bad harvest could kill a third of a village.\n\nThe old pattern was the [[openfield|open-field system]]: a village's land was split into big open fields cut into long narrow strips, and everybody plowed, sowed and harvested on the same schedule. Because wheat exhausts the soil, land had to lie **fallow** (unplanted) now and then. Peasants in eastern Europe were serfs, while western peasants were mostly free.\n\nThe breakthrough was a **new crop rotation** that got rid of the fallow year: alternate grain with nitrogen-restoring crops like **clover**, peas, beans and root crops like turnips. More animals meant more manure and more meat and dairy. The Dutch led the way, even draining marshes (Dutch engineer Cornelius Vermuyden drained English fens). In England, Jethro Tull pushed seed drills and horse-drawn plowing, and Arthur Young cheered on [[enclosure|enclosure]].\n\nEnclosure meant fencing in fields and splitting up the common land into private plots. Supporters said progress required it. Poor villagers hated it because they used the commons for grazing and firewood. By the end of the 1700s it was widespread only in **England and the Low Countries**. Later research suggests open-field regions could adopt new methods too, so enclosure wasn't strictly required.\n\nThe human cost: in England enclosure helped create [[proletarian|proletarianization]], turning small farmers into landless rural wage workers.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch17/vegetable-market.jpg",
+     "caption": "The Vegetable Market (Hendrick Sorgh, 1662): the prosperous, commercial Dutch"
+    }
+   ]
   },
   {
    "heading": "The population explosion",
    "icon": "heart",
    "text": "Before 1700 Europe's population grew slowly because **famine, epidemic disease and war** kept killing people (the Thirty Years' War cut some German areas by two-thirds). In the 1700s numbers shot up. Between 1700 and 1835 Europe's population **doubled**.\n\nThe main cause was **fewer deaths**, not more births. Reasons:\n- **The plague disappeared.** The last big outbreak in western Europe hit Marseilles in 1720 (about 100,000 dead). Quarantines helped, but luck mattered too.\n- Better public health: improved water supply and drainage (often pushed by strong absolutist states), plus smallpox inoculation (mostly in England at first).\n- Better roads and canals that moved emergency food supplies and softened famines.\n- In some areas like England, rural industry let women marry younger and have more babies.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch17/marseilles.jpg",
+     "caption": "The plague at Marseilles (1720), the last great plague in western Europe"
+    }
+   ]
   },
   {
    "heading": "Cottage industry and the putting-out system",
    "icon": "factory",
    "text": "More people with little land meant lots of cheap rural labor. [[cottage|Cottage industry]] means making goods with hand tools in peasants' homes. It was usually run through the [[putting|putting-out system]]: a merchant capitalist supplied raw materials (like wool) to rural workers, who processed them at home and returned the finished product to be paid by the piece.\n\nWhy it grew: cheap, underemployed labor, and **no guild rules** in the countryside, so merchants could experiment. It was strongest in **England** (by 1700 English industry was more rural than urban), as well as Flanders and the Dutch Republic. Textiles dominated.\n\nHistorian Jan de Vries calls the household shift the [[industrious|industrious revolution]]: families worked more, earning wages so they could buy consumer goods, and women's work for pay rose. It made households less self-sufficient but better able to buy goods.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch17/linen-ireland.jpg",
+     "caption": "The linen industry in Ireland: a family prepares flax for spinning and weaving"
+    }
+   ]
   },
   {
    "heading": "The guilds debate and Adam Smith",
@@ -98,7 +113,12 @@
    "icon": "ship",
    "text": "At the core of the Atlantic economy were the misery and profit of the [[slavetrade|Atlantic slave trade]]. The old \"triangle trade\" model (European goods to Africa, enslaved Africans to the Americas, colonial goods like sugar, tobacco and cotton back to Europe) shows the main flows but oversimplifies; there was also lots of trade between colonies.\n\nThe rise of **plantation agriculture** drove the trade. It peaked in the 1700s and forced more than **12 million Africans** across the Atlantic. Many died en route. Some African rulers and merchants got rich and bought weapons, but wars to capture slaves increased and the harm mostly outweighed the benefits. Saint-Domingue (Haiti) had about 500,000 slaves in 1789 and was the world's top coffee and sugar producer.\n\nOpposition grew: former slave Olaudah Equiano campaigned against slavery. In the late 1780s the abolition campaign became Britain's first mass public-opinion movement, and in **1807** Parliament abolished the British slave trade (slavery itself lasted longer). A paradox: the Enlightenment era also saw a huge rise in slavery.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch17/sugarcane.jpg",
+     "caption": "Enslaved people harvesting sugarcane on Antigua (1828 print)"
+    }
+   ]
   },
   {
    "heading": "Colonial societies and the Spanish system",
@@ -112,7 +132,12 @@
    "icon": "globe",
    "text": "The English East India Company (1600) and the Dutch East India Company (1602, based in Batavia) competed in Asia. As Mughal power faded, the British company intervened in Indian politics. In 1757 [[plassey|Robert Clive]] won the Battle of Plassey and took Bengal. The Treaty of Paris left France only Pondicherry. In 1765 the Mughal emperor granted the Company **diwani**: the right to collect taxes and run civil administration in Bengal. Captain James Cook claimed Australia's east coast for England, and a convict colony began there in the late 1780s.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch17/british-india.jpg",
+     "caption": "The British in India, ca. 1785: the luxurious life of the British elite"
+    }
+   ]
   },
   {
    "heading": "Living in the new London (extra)",

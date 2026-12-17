@@ -1,0 +1,27 @@
+[
+ {
+  "section": "Climate change",
+  "src": "img/ch11/famine.jpg",
+  "caption": "Death from Famine (15th-century painting)"
+ },
+ {
+  "section": "The Black Death",
+  "src": "img/ch11/plague-treatment.jpg",
+  "caption": "Treating the plague: medieval doctors based treatments on their understanding of the body"
+ },
+ {
+  "section": "The Black Death",
+  "src": "img/ch11/dance-of-death.jpg",
+  "caption": "Dance of Death fresco: skeletons lead people of every social class away"
+ },
+ {
+  "section": "The course of the war",
+  "src": "img/ch11/mortagne.jpg",
+  "caption": "Siege of the Castle of Mortagne: the French besiege an English-held castle (1377)"
+ },
+ {
+  "section": "The conciliar movement",
+  "src": "img/ch11/hus.jpg",
+  "caption": "The execution of Jan Hus, condemned at the Council of Constance (1415)"
+ }
+]

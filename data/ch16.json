@@ -82,7 +82,12 @@
    "icon": "brain",
    "text": "Two thinkers shaped the scientific method. Francis Bacon championed [[empiricism|empiricism]]: collect lots of facts through experience and experiments and reason **from the particular to the general (induction)**. Rene Descartes, a French mathematician who invented analytic geometry, started with doubt and used **deductive** reasoning from basic principles. His [[dualism|Cartesian dualism]] split reality into mind (thought) and matter (a machine of matter in motion). Each approach alone had flaws, but the modern scientific method combines them.\n\nOther advances: Vesalius's anatomy (1543) and William Harvey's discovery that the heart pumps blood in circulation. Scientists formed societies like England's Royal Society, which published results in the Philosophical Transactions.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch16/merian.jpg",
+     "caption": "Maria Sibylla Merian's careful study of insects shows the new emphasis on observation"
+    }
+   ]
   },
   {
    "heading": "The Enlightenment begins: Locke and reason",
@@ -96,14 +101,24 @@
    "icon": "hat",
    "text": "The [[philosophes|philosophes]] (French for \"philosophers\") were the leading Enlightenment thinkers, centered in France. They aimed their message at educated elites, the \"Republic of Letters.\" Most were **reformers, not revolutionaries.**\n\n- [[montesquieu|Montesquieu]] wrote The Persian Letters (1721), the first major French Enlightenment work, then studied how history and geography shape governments and which conditions protect liberty and prevent tyranny.\n- [[voltaire|Voltaire]] (1694-1778) used wit against cruelty and superstition and hated religious intolerance. His companion Emilie du Chatelet translated Newton's Principia into French. His novel Candide (1759) mocked Leibniz's idea that this is \"the best of all possible worlds.\"\n- [[rousseau|Jean-Jacques Rousseau]] (1712-1778) loved individual freedom but **attacked rationalism and civilization** for corrupting people. His idea of the \"general will\" influenced the American and French Revolutions. He wanted rigid gender roles, and he foreshadowed the romantic reaction.\n- Cesare Beccaria of Italy pushed for humane criminal justice. Immanuel Kant was Germany's greatest philosopher.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch16/chatelet.jpg",
+     "caption": "Madame du Chatelet, scientist and translator of Newton's Principia"
+    }
+   ]
   },
   {
    "heading": "How ideas spread: salons, coffeehouses and the Encyclopedia",
    "icon": "coin",
    "text": "New institutions spread Enlightenment ideas. The [[salon|salon]] was a regular gathering in the elegant drawing room of a wealthy host, often a woman, where writers, artists, nobles and officials talked ideas. The [[publicsphere|public sphere]] was an idealized space where people discussed political and economic issues as individuals. Coffeehouses spread news and ideas. A \"reading revolution\" brought more people more reading material. Elite women also shaped the [[rococo|rococo]] style (soft pastels and ornate interiors).\n\nThe biggest project was the [[encyclopedia|Encyclopedia]], edited by Denis Diderot and Jean d'Alembert and published from 1751 to 1772 with 72,000 articles by scientists, writers and skilled workers. It survived resistance from the French government and the Catholic Church.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch16/coffeehouse.jpg",
+     "caption": "An eighteenth-century coffeehouse: a place to share news and ideas"
+    }
+   ]
   },
   {
    "heading": "Enlightened absolutism",

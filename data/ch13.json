@@ -65,14 +65,24 @@
    "icon": "crown",
    "text": "Henry VIII broke with Rome mainly because he wanted an annulment of his marriage to Catherine of Aragon (whose nephew was Emperor Charles V, so the pope wouldn't agree). Parliament made Henry head of the English church. Under his Catholic daughter Mary I (r. 1553-1558) hundreds of Protestants were executed, which turned the English against her. **Elizabeth I** chose a **middle course** between Catholic and Puritan extremes, creating the Anglican Church. Puritans wanted to \"purify\" it more. In 1588 Philip II's [[armada|Spanish Armada]], more than 130 ships, sailed to invade England and was defeated.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch13/tudor-succession.jpg",
+     "caption": "Allegory of the Tudor succession"
+    }
+   ]
   },
   {
    "heading": "The Catholic Reformation",
    "icon": "swords",
    "text": "The Catholic Church responded with the Catholic Reformation (also called the Counter-Reformation). The Council of Trent tackled abuses: bishops had to live in their dioceses, the sale of indulgences was forbidden, and doctrine was reaffirmed. The [[holyoffice|Holy Office]] (Inquisition) published the **Index of Prohibited Books**. The [[jesuits|Jesuits]], founded by Ignatius Loyola, were disciplined and flexible, becoming great teachers, missionaries and advisers to kings. New orders such as the Ursulines educated girls. Catholic reform also revived piety in places like Bohemia.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch13/baroque-church.jpg",
+     "caption": "Interior of a Catholic Reformation church"
+    }
+   ]
   },
   {
    "heading": "Wars of religion in France",

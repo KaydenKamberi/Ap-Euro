@@ -84,14 +84,32 @@
    "icon": "star",
    "text": "Art reflected new ideals: realism, classical models, and individual genius. Artists painted and sculpted mostly on commission from wealthy patrons (for example Pope Julius II ordered Michelangelo to paint the Sistine Chapel ceiling in 1508). **Leonardo da Vinci** was the model of the \"genius\": painter, scientist, engineer who studied anatomy by dissection. **Michelangelo** made David (1501-1504) and the Last Judgment; **Raphael** painted frescoes in the papal apartments and became the most sought-after artist in Europe. In the north, Flemish painters like Jan van Eyck were seen as equal to Italians. Women artists like Sofonisba Anguissola also found success. Architecture, like Palladio's villas, copied classical styles.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch12/villa-capra.jpg",
+     "caption": "Villa Capra, designed by Palladio on classical models"
+    },
+    {
+     "src": "img/ch12/primavera.jpg",
+     "caption": "Botticelli, Primavera (Spring), ca. 1482"
+    },
+    {
+     "src": "img/ch12/anguissola.jpg",
+     "caption": "Sofonisba Anguissola, a woman artist who won a career as a court painter"
+    }
+   ]
   },
   {
    "heading": "Social hierarchies and gender",
    "icon": "hat",
    "text": "Renaissance society was hierarchical: clergy, nobles, commoners, and the poor, with rules about clothing showing rank. Gender roles were firm, and there was a long-running \"debate about women.\" Wealthy men displayed power in clothing.",
    "extra": false,
-   "images": []
+   "images": [
+    {
+     "src": "img/ch12/signorelli.jpg",
+     "caption": "Young men in Signorelli's Adoration of the Magi: clothing displayed status and masculinity"
+    }
+   ]
   },
   {
    "heading": "The rise of nation-states: France, England, Spain",
