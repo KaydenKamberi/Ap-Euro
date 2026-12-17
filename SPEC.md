@@ -64,7 +64,7 @@ The PDFs are long. Don't read every page at full depth.
 1. **Skim pass:** pull out headings, bold or italic terms, captions, the chapter intro, and any end-of-chapter summary, review or key-terms sections. Use these to find the main topics.
 2. **Deep pass:** read in full only the sections about the main topics (the teacher's list for Ch 11, and your 8–10 picks for the rest).
 3. **Gloss over the rest:** anything else gets at most one or two sentences in the lesson, or gets skipped.
-4. **Keep lessons short:** each lesson should take about 5–8 minutes to read. Put the main topics first, and put minor stuff in a collapsed "Extra details" section at the bottom.
+4. **Keep lessons short:** see section 3a. No "Extra details" section.
 
 **Chapters 12–21 (extending later):** the user may add more teacher lists here. Keep this section easy to extend, and store the topics as a `finalTopics` field in each `data/chNN.json`.
 
@@ -114,6 +114,50 @@ The PDFs are long. Don't read every page at full depth.
   - **Why it matters** for the test
   - Include a date only if the PDF stresses it. Dates aren't emphasized on this test.
 - Tap again or tap outside to close. Opening a term counts toward a "terms discovered" counter for that chapter.
+
+## 3a. Lesson and quiz quality rules (apply to every chapter)
+
+### Lessons: short but complete enough for hard questions
+- About **5 minutes** of reading for the main lesson (**~800–1000 words**), plus the term cards.
+- **No paragraphs.** Short bullet "cards", 1–2 lines each, grouped under the chapter's 8–10 main topics (the teacher's list for Ch 11).
+- For each main topic give what tells it apart from similar things: **who**, the **key cause**, the **key result**, and the one or two facts that separate it from what students confuse it with (e.g., Smith vs. Ricardo vs. Malthus).
+- Deeper detail goes in the clickable **term cards** (3–5 short bullets: what / who / why / outcome / how to tell it apart), not the main text.
+- Cut stories, background filler and anything no question tests. **No "Extra details" section.**
+
+### Quizzes: wrong answers must be near misses (most important rule)
+Every wrong answer must sound just as right as the correct one, so only someone who actually knows the material picks correctly. Never use wrong answers that are the obvious opposite of the person's or movement's views.
+
+Bad example (too easy, only one answer even sounds like Adam Smith):
+> Q: According to Adam Smith, what were the only duties of government?
+> A) Teaching religion
+> B) Defense, civil order, courts and police, and certain public works ✅
+> C) Running all industries
+> D) Controlling prices, wages, and trade
+
+Good example (all four sound like a free-market thinker):
+> A) Defense, courts and police, and certain public works ✅
+> B) Defense, courts and police, and setting protective tariffs
+> C) Defense, courts and police, and regulating wages
+> D) Defense, public works, and granting trade monopolies
+
+Ways to make near misses:
+- The right answer with one piece swapped or wrong
+- Something a **different** thinker, ruler or country from the same era said or did (Smith vs. Ricardo vs. Malthus)
+- The right event with the wrong cause, result or side
+- Real terms from this course that students actually confuse
+
+Other rules:
+- All 4 options about the same length and style. The correct answer must **not** be the longest option more than **25%** of the time.
+- No "all of the above"/"none of the above", and no giveaway words like "always" or "never".
+- Test understanding (causes, effects, comparisons, "which best explains"), AP style.
+- Matching questions pair items that are easy to mix up (similar treaties, thinkers from the same era).
+
+### Checks to run after writing a chapter
+- `python3 tools/build_data.py NN` (validation, pool size, 3+ questions per main topic) and `python3 tools/check.py NN` (lesson words, % correct-is-longest, banned words, coverage hints). `python3 tools/longest.py NN` lists the questions where the correct answer is longest.
+- **Coverage:** the fact needed to beat the near misses must be in the lesson or a term card. If not, add one short bullet or cut the question.
+- If the lesson runs over 1000 words, move detail into term cards rather than cutting what questions need.
+- Reread every question: "Could someone who only knows the general vibe get this right?" If yes, rewrite it.
+- Final Boss / Mini Boss must still pull the right number of questions from the chapter.
 
 ## 4. Images
 
@@ -177,7 +221,7 @@ The PDFs are long. Don't read every page at full depth.
 
 A **"🔊 Read to me"** button on every lesson page. Use the browser's built-in `speechSynthesis` only: no libraries, no API keys, no audio files.
 
-- **Reads the lesson out loud, top to bottom:** title, intro, every section (headings included), and the "Extra details" at the end. It skips captions and the term-card text, and opens the "Extra details" box when it reaches it.
+- **Reads the lesson out loud, top to bottom:** title, intro, every section (headings included), and every section. It skips captions and the term-card text.
 - **Follow along:** the sentence being read is highlighted, and the page auto-scrolls to keep it on screen. Long sentences are split at commas or semicolons so the browser doesn't cut them off.
 - **Controls** (a bar that sticks to the top while reading): play/pause, skip forward and back one sentence, a speed control with 0.75x, 1x, 1.25x, 1.5x, 1.75x and 2x (saved), and a stop button. It also shows "Sentence N of M".
 - **Term cards:** opening a card reads it aloud (name, "on the final" if it is, then what / who / why / outcome / why it matters). If the lesson is playing, it pauses for the card and picks up again when the card finishes or is closed. A "Read term cards aloud" checkbox turns this off (saved, on by default).

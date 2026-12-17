@@ -1,198 +1,130 @@
 from lib import *
 
 TITLE = "Ideologies and Upheavals (1815-1850)"
-INTRO = "After Napoleon, Europe's kings tried to hit the undo button on the French Revolution. It did not work. New ideas ([[liberalism|liberalism]], [[nationalism|nationalism]], [[socialism|socialism]], [[romanticism|romanticism]]) kept leaking out, and in 1848 the whole continent blew up."
+INTRO = "After Napoleon, Europe's kings tried to undo the French Revolution. New -isms ([[liberalism|liberalism]], [[nationalism|nationalism]], [[socialism|socialism]], [[romanticism|romanticism]]) kept spreading, and in 1848 revolutions broke out almost everywhere, then mostly failed."
 
 SECTIONS = [
-S("The big picture", "globe", """
-Think of 1815 to 1850 as a tug-of-war. On one side: kings, nobles and churches who wanted everything to go back to normal. On the other side: people who had tasted the ideas of the French Revolution (liberty, equality, a say in government) and the new factory economy, and wanted more.
-
-The conservatives won the first round, **keeping the peace and crushing reform** for about 30 years. Then the pressure built up and in **1848** revolutions broke out almost everywhere. Spoiler: in the short run the revolutions mostly **failed**, but the ideas never went away.
+S("Congress of Vienna: balance of power", "scroll", """
+- **Who:** the [[quad|Quadruple Alliance]] (Russia, Prussia, Austria, Great Britain) met at the [[vienna|Congress of Vienna]] (1814-1815); restored Bourbon France's Talleyrand joined them.
+- **Goal:** a peace that would not plant the seeds of another war.
+- **Method:** the [[balance|balance of power]], so no single state could dominate; each winner got compensation.
+- **Land deals:** Britain kept colonies and outposts; Austria gave up Belgium but took **Lombardy and Venetia**; Russia got a small Polish kingdom; Prussia gained land in the west.
+- **France treated moderately:** lost little land. After Napoleon's Hundred Days: an indemnity of **700 million francs** and an occupation army for **5 years**.
+- **Result:** the [[congsys|Congress System]] of regular meetings; about 50 years without a general European war.
 """),
-S("Congress of Vienna: a peace that tried not to cause the next war", "scroll", """
-After Napoleon finally lost, the big winners (Russia, Prussia, Austria and Great Britain, known as the [[quad|Quadruple Alliance]]) met at the [[vienna|Congress of Vienna]] from September 1814 to June 1815. Their big question: how do we make a peace that does NOT plant the seeds of another war?
-
-Their answer was the [[balance|balance of power]]: arrange things so that no single country, and no group of countries, could push everybody else around. Everyone got a little prize for beating France. Britain kept colonies and strategic outposts. Austria gave up land in Belgium and southern Germany but took Venetia and Lombardy in northern Italy. Russia got a small Polish kingdom and Prussia gained land to the west.
-
-France was treated **fairly gently**, so there would be less revenge-fueled anger later. It lost only a little territory. After Napoleon's "Hundred Days" comeback and Waterloo, France also had to pay an **indemnity of 700 million francs** and support an **army of occupation for five years**, but the rest of the deal stayed in place.
-
-The winners also agreed to meet regularly to talk through problems. This was the [[congsys|Congress System]]. It settled many crises peacefully and helped give Europe about fifty years without a big continent-wide war.
+S("Metternich and repression", "castle", """
+- [[metternich|Metternich]], Austria's foreign minister (1809-1848), led [[conservatism|conservatism]]: tradition, monarchy, nobility, church.
+- **Personal motive:** Austria was a multi-ethnic empire; liberalism and nationalism could break it apart.
+- [[holyall|Holy Alliance]] (1815): Austria, Prussia, Russia; proposed by **Alexander I** of Russia; symbol of repression.
+- [[troppau|Troppau]] (1820): Great Powers may intervene against revolutions. Austria restored the king of **Naples** (1821); a **French** army restored Spain's king (1823).
+- [[karlsbad|Karlsbad Decrees]] (1819, German Confederation): banned liberal groups, censored the press, policed universities, set up spies. Lasted until 1848.
+- Russia: the **Decembrist** officers' revolt (1825) against Nicholas I was shot down; leaders hanged, others exiled.
 """),
-S("Metternich and conservatism: the 'no revolutions' guy", "castle", """
-The man who dominated the postwar order was [[metternich|Prince Klemens von Metternich]], Austria's foreign minister from 1809 to 1848. His philosophy was [[conservatism|conservatism]]: respect tradition, protect the church and the nobility, and don't trust the Enlightenment or the French Revolution to improve human nature.
-
-He had a personal reason too. Austria was a messy **multi-ethnic empire**: Germans, Magyars (Hungarians), Czechs, Italians, Poles, Ukrainians and more, speaking at least eleven languages. Liberalism and nationalism said every people deserves its own government. If every group in Austria got its own country, there would be no Austria. So Metternich HAD to fight those ideas. Russia and the Ottoman Empire, also multinational absolutist states, backed him up.
-
-In September 1815 Austria, Prussia and Russia formed the [[holyall|Holy Alliance]] (first proposed by Russia's Alexander I) to crush reform movements. It became a symbol of repression.
+S("Liberalism and laissez faire", "bulb", """
+- [[liberalism|Liberalism]] = **liberty and equality**: equality before the law; freedom of press, speech, assembly, worship; representative government.
+- Liberals wanted voting **limited by property**, not democracy. **Republicans** wanted all men to vote and were readier for violence.
+- Economic side: [[laissez|laissez faire]] (Adam Smith, 1776): free trade, no government interference, against mercantilism.
+- Became tied to the **middle class**. In Britain, used to justify **outlawing unions** as interference with free competition.
 """),
-S("Repression in action", "swords", """
-When revolutionaries forced the kings of Spain and the Kingdom of the Two Sicilies to accept constitutions in 1820, Metternich panicked. At a conference at Troppau, he and Alexander I proclaimed the [[troppau|principle of active intervention]]: Great Powers could march in to prop up any autocratic regime that was threatened. Austrian troops then entered Naples in 1821 and restored the king's absolute power. In 1823 a French army did the same in Spain.
-
-In the German Confederation, Metternich pushed through the [[karlsbad|Karlsbad Decrees]] (1819). They outlawed liberal political groups, put universities and newspapers under police watch (censorship), and set up a permanent committee with spies and informers. The decrees stayed in force until the revolutions of 1848.
-
-Russia crushed reform too. In December 1825 about three thousand army officers inspired by liberal ideas protested against the new tsar, Nicholas I. Loyal troops opened fire, around sixty men died, the leaders were hanged, and the rest were exiled to Siberia. Metternich liked to call himself "the chief Minister of Police in Europe."
+S("Nationalism", "flag", """
+- [[nationalism|Nationalism]]: each people, marked by a shared **language, history and culture**, deserves its own state.
+- Proven by patriotic French armies; spread by literacy, mass press, schools, conscripted armies.
+- **Empires** (Austria, Russia, Ottoman): nationalism pulled them **apart**.
+- **Italy and the German states:** nationalism meant **unification**.
+- Before 1850 most nationalists were also **liberals or republicans**; later came a sense of national superiority.
 """),
-S("Cracks in the system: South America", "cannon", """
-Conservative power was strong in central Europe, but not everywhere. The biggest challenge came overseas. In the 1820s South American elites broke away from Spain and set up new republics at first based on liberal Enlightenment ideas.
-
-The leaders were mostly wealthy [[creoles|Creoles]]: people of Spanish descent born in the Americas, only about 5 percent of the population. They resented the **peninsulares** (people born in Spain who ran the colonies). The spark was Napoleon's occupation of Spain in 1808, which weakened the Spanish crown. The Creoles hesitated because they feared a slave revolt like the one in Haiti. The revolts actually started from below, from people of color, and Creole leaders then took charge.
-
-The new liberal constitutions were hard to put into practice. Most people had no experience with constitutional rule, and women and the huge non-Creole underclass could not vote. Power often went to [[caudillos|caudillos]], military strongmen. The revolutions did not create lasting constitutional republics, but they showed that liberal ideals were powerful and that conservatives could not control everything.
-"""),
-S("Liberalism: liberty, equality and the middle class", "bulb", """
-[[liberalism|Liberalism]] was built on **liberty and equality**. Liberals wanted equality before the law and freedoms of the press, speech, assembly and worship, plus protection from arbitrary arrest. They wanted representative government, but usually not true democracy. They favored voting rights tied to owning property.
-
-In economics, liberals liked [[laissez|laissez faire]]: free trade, no government interference, and unrestricted private business. This came from Adam Smith (1776), who argued against mercantilism. Over time, liberalism became tied to the middle class and business owners. In Britain from the 1820s, factory owners used these ideas to defend doing whatever they wanted in their factories, and labor unions were outlawed because they supposedly interfered with free competition.
-
-Republicans were more radical than liberals. They wanted voting rights for all men and were more willing to use violence. So liberals and republicans could team up against conservatives, but only up to a point.
-"""),
-S("Nationalism: 'my people, my country'", "flag", """
-[[nationalism|Nationalism]] is the idea that each people has its own special identity, shown in a common language, history and culture, and that each people deserves its own independent state. Its power was clear when patriotic French armies kept beating the old monarchies in the revolutionary and Napoleonic Wars. Germans, beaten by Napoleon, found the dream of a united "fatherland" very attractive.
-
-Nationalism spread because of rising literacy, a mass press, bigger state bureaucracies, public schools and conscripted armies, which all created a shared national culture. In the Austrian, Russian and Ottoman Empires, nationalism **pulled empires apart** because minority peoples wanted freedom. In Italy and the German states, the goal was the opposite: **unification** of many small states into one nation. Before 1850 nationalism was seen as fresh and progressive, and most nationalists were also liberals or radical republicans. Later it also grew a darker side: a sense of national superiority.
-"""),
-S("Socialism: the 'what about the poor?' ideology", "heart", """
-[[socialism|Socialism]] was more radical than liberalism or nationalism. Early socialists thought that political revolution plus industrialization plus laissez faire had created a selfish individualism and big inequality that tore communities apart. Their key ideas: **economic planning, greater social equality, and government regulation (or abolition) of private property.**
-
-The [[utopian|utopian socialists]], such as Count Henri de Saint-Simon in France and the British factory owner Robert Owen, built model communities. Owen also promoted labor unions. Their grand schemes mostly collapsed by the 1850s but inspired later reformers.
-
-Others went further. [[proudhon|Pierre-Joseph Proudhon]] wrote What Is Property? (1840) and shocked people by saying "property is theft!" He wanted to abolish states and organize society in loose associations of workers. [[blanc|Louis Blanc]], in The Organization of Work (1839), was more practical: win universal voting rights, take over the state peacefully, and create **government-funded workshops** so everyone has a job ("the right to work"). Socialism took root first among French workers in the 1830s and 1840s.
+S("Early socialism", "heart", """
+- [[socialism|Socialism]]: industrialization and laissez faire created selfish individualism and inequality. Fixes: **economic planning, social equality, state regulation of property.**
+- Took root first among **French** workers (1830s-1840s).
+- [[utopian|Utopian socialists]]: **Saint-Simon** (France) and factory owner **Robert Owen** (Britain, model communities, unions). Schemes collapsed by the 1850s.
+- [[proudhon|Proudhon]]: What Is Property? (1840), "property is theft"; **abolish the state**, loose workers' associations.
+- [[blanc|Louis Blanc]]: The Organization of Work (1839); win the vote, take over the state **peacefully**, **government-funded workshops** and a "right to work."
 """),
 S("Karl Marx and Marxism", "scroll", """
-The German thinker [[marx|Karl Marx]] (1818-1883) pulled the scattered socialist ideas into one system called [[marxism|Marxism]]. He called his version "scientific" socialism because he said it was based on laws of history, not dreamy utopian plans. He was forced out of Prussia, spent his life moving around Europe, and settled in London after 1848. His friend and supporter was Friedrich Engels. His big book, Capital, came out in 1867.
-
-Marx's core claim: **class struggle drives history.** Modern society was split between two classes: the [[bourgeoisie|bourgeoisie]], a small group that owned the means of production, and the [[proletariat|proletariat]], the industrial working class that the bourgeoisie exploited. The bourgeoisie kept "surplus value" as profit. In his view, workers would get poorer and angrier, become class-conscious, and eventually overthrow the bourgeoisie in a violent revolution, just like the bourgeoisie had beaten the feudal aristocracy.
-
-In 1848 Marx and Engels published [[manifesto|The Communist Manifesto]] ("a spectre is haunting Europe, the spectre of Communism"). At the time the Communist movement was tiny, but Marxism went on to inspire revolutionaries around the world for about a century.
+- [[marx|Karl Marx]] (with Friedrich **Engels**) built [[marxism|Marxism]], which he called **"scientific"** socialism: based on laws of history, not utopian plans.
+- **Class struggle drives history.** The [[bourgeoisie|bourgeoisie]] owns the means of production; the [[proletariat|proletariat]] works and is exploited.
+- Profit = **surplus value** taken from workers' labor.
+- Prediction: workers grow poorer and class-conscious, then overthrow the bourgeoisie in a **violent revolution**, as the bourgeoisie had overthrown the feudal aristocracy.
+- [[manifesto|The Communist Manifesto]] (1848). Communism was tiny then; Marx later settled in London and wrote Capital (1867).
 """),
-S("Romanticism: feelings beat facts", "quill", """
-In the arts, the big shift was [[romanticism|romanticism]]. Romantics rebelled against the Enlightenment's love of reason, order and restraint, and against the tidy rules of classicism. Where Enlightenment thinkers loved science and progress, romantics valued **emotion, intuition, imagination, nostalgia for the past, religious wonder, and the supernatural.** They loved wild nature (stormy seas, untouched forests), hated ugly industry, and became obsessed with history. Romantics often lived intense, dramatic "bohemian" lives and believed the highest goal was developing your unique self.
-
-Romanticism fit with many politics. It often fed nationalism because it celebrated each people's history, folk songs and languages. The [[grimm|Brothers Grimm]] collected German folktales. Slavic romantics helped turn peasant speech into written national languages.
-
-**Literature:** [[wordsworth|William Wordsworth]] and Samuel Taylor Coleridge (Lyrical Ballads), plus Byron, Shelley and Keats. Sir Walter Scott wrote the historical novel Ivanhoe (1820). [[stael|Germaine de Stael]] wrote On Germany (1810) and championed romantic enthusiasm. [[hugo|Victor Hugo]] wrote The Hunchback of Notre Dame (1831).
-
-**Art:** [[delacroix|Eugene Delacroix]] painted dramatic, colorful, emotional scenes; Casper David Friedrich painted awe-inspiring nature; Turner and Constable painted landscapes.
-
-**Music:** composers made orchestras bigger and music more emotional. [[beethoven|Beethoven]] used dramatic contrasts and kept composing after going deaf. Franz Liszt was a superstar pianist, and Chopin wrote his "Revolutionary Etude."
+S("Romanticism", "quill", """
+- [[romanticism|Romanticism]] (about 1790-1840s): a revolt against Enlightenment **reason** and classical **rules**. Valued **emotion, imagination, nature, the past, the supernatural**; disliked industry.
+- Fed **nationalism** by celebrating folk culture: the [[grimm|Brothers Grimm]] collected German folktales.
+- Writers: [[wordsworth|Wordsworth]] (nature poetry, Lyrical Ballads with Coleridge); [[stael|Germaine de Stael]] (On Germany); [[hugo|Victor Hugo]] (Hunchback of Notre Dame).
+- Art: [[delacroix|Delacroix]] (dramatic color, Greek cause). Music: [[beethoven|Beethoven]] (kept composing while deaf).
 """),
-S("Greece wins independence", "ship", """
-Greeks had lived under Ottoman Turkish rule since the fifteenth century but kept their identity through their language and the Greek Orthodox religion. In 1821 a revolt broke out, led by [[ypsilanti|Alexander Ypsilanti]], a Greek patriot and general in the Russian army.
-
-At first the Great Powers, especially Metternich, opposed it because they wanted a stable Ottoman Empire as a wall against Russian ambitions. But Europeans loved classical Greece, Russians sympathized with fellow Orthodox Christians, and romantics adored the cause. The poet Lord Byron even went to fight for Greece. In 1827 Britain, France and Russia sent navies that trapped the Ottoman fleet at Navarino. Russia then declared war on the Ottomans. In 1830 the three powers declared [[greece|Greece independent]], and in 1832 they installed a German prince as king. It was a nationalist success story that conservatives could not stop.
+S("Cracks in the system: South America, Greece, France 1830", "cannon", """
+- **South America (1820s):** [[creoles|Creoles]] (Spanish descent, born in the Americas, about 5%) resented **peninsulares**. Spark: Napoleon's occupation of Spain (1808). Liberal republics gave way to [[caudillos|caudillos]].
+- [[greece|Greek independence]] (1821-1830): revolt led by [[ypsilanti|Ypsilanti]]. Conservative powers first refused to help, but romantic sympathy grew; **Britain, France and Russia** won at Navarino (1827). The only successful 1820s national revolt.
+- **France 1830:** reactionary [[charles10|Charles X]] invaded [[algeria|Algeria]], then tore up the Charter and limited voting. Three days of fighting brought in [[louisph|Louis Philippe]]: little real change.
+- Echoes: **Belgium** won independence from the Dutch king; a **Polish** revolt was crushed by Russia.
 """),
-S("Britain: reform without revolution", "crown", """
-Britain changed through **gradual reform**, not revolution. Only about 8 percent of the population could vote, and Parliament was controlled by the landowning aristocracy. In 1815 the aristocracy passed the [[corn|Corn Laws]]: foreign grain was banned unless the home price got very high. That kept bread expensive for workers while landlords made fat profits. The conflict showed a class-based view of politics. In the [[peterloo|Battle of Peterloo]], the army violently broke up a protest at Saint Peter's Fields in Manchester.
-
-The new industrial middle class demanded a voice. In 1830 the Whigs introduced a reform bill, and with huge popular pressure the [[reform32|Reform Bill of 1832]] passed. It gave seats to the new industrial areas, eliminated many "rotten boroughs" with hardly any voters, and increased the number of male voters by about 50 percent (to about 12 percent of adult men). It made the House of Commons the key legislative body instead of the aristocratic House of Lords.
-
-Next, the [[anticorn|Anti-Corn Law League]] (founded in Manchester in 1839) led a mass campaign for free trade. In 1846, with the Irish potato famine looming, Tory prime minister Robert Peel joined the Whigs to **repeal the Corn Laws**. In 1847 the Tories passed the [[tenhours|Ten Hours Act]], limiting the workday for women and young people in factories. The competition between the aristocracy and the middle class, with workers allying with either side, helped Britain evolve peacefully.
+S("Britain and Ireland: reform without revolution", "crown", """
+- [[corn|Corn Laws]] (1815): banned foreign grain unless prices rose high; helped landlords, made bread dear.
+- [[peterloo|Peterloo]] (Manchester): troops attacked a protest; repression followed.
+- [[reform32|Reform Bill of 1832]]: male voters up about 50%; seats to industrial towns; rotten boroughs cut; Commons over Lords.
+- [[anticorn|Anti-Corn Law League]] (1839) pushed free trade; Tory **Robert Peel** repealed the Corn Laws in **1846**.
+- [[tenhours|Ten Hours Act]] (1847, Tories): ten-hour day for women and young factory workers.
+- Ireland: Catholic tenants, Protestant absentee landlords, potato diet. The [[famine|Great Famine]] (from 1845) plus British inaction bred lasting anti-British feeling.
 """),
-S("Ireland and the Great Famine", "skull", """
-Ireland did NOT benefit from British reform. Most rural people were poor Irish Catholics who rented land from a tiny group of Protestant landowners, many of whom lived in England. These absentee landlords used a middleman system, rented land short-term, set rents at will, and could easily evict tenants. Peasants lived in mud cabins and depended on the potato.
-
-When blight destroyed the potato crop in 1845 and 1846 (and again in 1848 and 1851), the [[famine|Great Famine]] followed, with mass starvation, sickness and emigration. British inaction burned into Irish memory and fed anti-British feeling, and later fueled campaigns for land reform, home rule and independence.
+S("The Revolutions of 1848", "fire", """
+- [[rev48|Causes]]: bad harvests, depression, unemployment, governments refusing reform.
+- **France:** Louis Philippe abdicates (Feb.). Second Republic: vote for all men, colonial slavery ended. [[workshops|National workshops]] swell to 120,000; a conservative assembly closes them, sparking the [[junedays|June Days]], crushed by General **Cavaignac**. [[louisnap|Louis Napoleon]] elected president (Dec.).
+- **Austria:** Metternich flees; serfdom abolished, so peasants drop out. [[hungary|Hungarians]] clash with Croats, Serbs, Romanians; Czechs and Germans clash in Bohemia. Army retakes Prague and Vienna; [[francisj|Francis Joseph]] becomes emperor; **Russian troops** crush Hungary (1849).
+- **Prussia:** the Frankfurt Parliament chooses Lesser over [[greater|Greater Germany]], offers the crown to **Frederick William IV**; he refuses.
+- **Why it failed:** coalitions split along **class** and **national** lines; armies and monarchs recovered.
 """),
-S("France, 1830: a new king, same system", "crown", """
-After Napoleon, the restored Bourbon king Louis XVIII issued a moderate Constitutional Charter. It was liberal but not democratic: only about 100,000 of the wealthiest men out of 30 million people could vote. His successor [[charles10|Charles X]] (r. 1824-1830) was a true reactionary who wanted the old order back. Blocked by the deputies, Charles tried a military adventure for popularity and in June 1830 invaded [[algeria|Algeria]]. France took Algiers in three weeks, but fighting dragged on until 1847. It marked the rebirth of French colonial expansion.
-
-Emboldened, in July 1830 Charles threw out the Charter, took away voting rights from much of the wealthy middle class, and censored the press. Paris rose up, and three days of street fighting toppled him. The upper middle class then put his cousin [[louisph|Louis Philippe]], duke of Orleans, on the throne. He accepted the Charter and the revolutionary tricolor flag, but little really changed. Republicans and the poor felt cheated.
-
-The 1830 revolt echoed across Europe. Belgian Catholics rebelled against the Dutch king and set up independent Belgium (1831). Liberals forced changes in Swiss cantons. In Poland a nationalist rebellion was crushed by the Russian army.
-"""),
-S("1848 begins: France", "fire", """
-By the late 1840s Europe was in crisis: bad harvests, depression, unemployment, and stubborn governments. In France, Louis Philippe's regime was complacent and corrupt, and refused electoral reform. On February 22, 1848 workers and students built barricades in Paris. On February 24 the National Guard joined the rebels, and Louis Philippe abdicated. A provisional republic was declared, and the [[rev48|Revolutions of 1848]] had begun.
-
-The new Second Republic gave the vote to all adult men, freed slaves in French colonies, and abolished the death penalty. But the revolutionary coalition split. Moderate republicans of the middle class wanted order. Radicals and socialists such as Louis Blanc wanted a right to work. The compromise was the [[workshops|national workshops]], which turned into a huge public-works relief program: 10,000 workers in March, 120,000 by June.
-
-In April's elections for a 900-seat Constituent Assembly, voters chose about 500 monarchists and conservatives, 270 moderate republicans and only 80 radicals or socialists. On June 22 the government shut down the workshops. Workers rose up in the [[junedays|June Days]]; after three days of fighting under General Cavaignac, more than ten thousand people were killed or injured. The revolution ended in class hatred. In December 1848 voters elected [[louisnap|Louis Napoleon]] (Napoleon's nephew) president; the desire for order led to a semi-authoritarian regime.
-"""),
-S("1848 in the Austrian Empire", "crown", """
-Metternich had joked, "When France sneezes, all Europe catches cold." News of Paris set off revolt across central Europe. In March 1848 Hungarians demanded national autonomy and civil liberties. Students and workers in Vienna raised barricades, the emperor Ferdinand I promised a liberal constitution, and **Metternich fled to London.**
-
-The revolutionary coalition cracked. Peasants lost interest once serfdom was abolished. The nationalisms also clashed: [[hungary|Hungary's revolutionaries]] wanted a unified Hungarian nation, but Croats, Serbs and Romanians (about half the population) refused. Czechs and Germans clashed in Bohemia. The monarchy played groups against each other.
-
-Conservatives struck back. The army bombarded Prague and crushed a working-class revolt on June 17. In October it retook Vienna with heavy artillery. In December 1848 [[francisj|Francis Joseph]], age 18, became emperor (urged on by his mother, the archduchess Sophia, who was ashamed of the emperor giving in to "a mess of students"). In June 1849 Tsar Nicholas I sent 130,000 Russian troops to crush Hungary.
-"""),
-S("1848 in Prussia and the Frankfurt Parliament", "flag", """
-Liberal Germans hoped Prussia, the biggest German state after Austria, could lead the 38 states of the German Confederation into one nation. In March 1848 crowds across the Confederation demanded reforms. Prussia's king gave in at first, and a Prussian assembly met to write a constitution while a conservative clique urged counter-revolution.
-
-In May a national parliament met at Frankfurt. Its members (lawyers, officials, professors, businessmen) were moderate liberals who mostly ignored workers, peasants and socialists. They debated borders: [[greater|Greater Germany]] (including the German-speaking lands of Austria) or Lesser Germany (Prussia plus the other German states, without Austria). Austria refused to give up its empire, so in March 1849 they chose Lesser Germany, wrote a liberal constitution and offered the crown to Prussia's Frederick William. He **contemptuously refused**, and Prussian troops dissolved what remained of the parliament. German unification had failed.
-"""),
-S("Why 1848 failed, and why it still mattered", "trophy", """
-The pattern was the same everywhere: a united coalition of workers, students, middle-class liberals and peasants won quick, easy victories. Then it split along **class lines** (over socialist workshops and universal male voting) and **national lines** (competing nationalities). The traditional forces (the monarchy, the aristocracy, the regular army) recovered, and **the power of the autocratic state** crushed the revolutions.
-
-But 1848 gave people a generation of experience with mass politics, political clubs, and newspapers. The ideologies of liberalism, nationalism and socialism kept going, and nationalism especially would become a dominant political force.
-"""),
-S("Germaine de Stael (extra)", "book", """
-Germaine de Stael (1766-1817) grew up in the Paris salon world, the daughter of Jacques Necker, a banker and reform-minded finance minister before the Revolution. She criticized Napoleon, who banished her from Paris in 1803. She wrote the novel Corinne (1807) and On Germany (1810), praising the spontaneity and enthusiasm of German writers, and she urged artists to abandon classical rules. She also demanded equal rights for women in education, careers and marriage.
-""", extra=True),
-S("Russia and the Ottomans: other conservative empires (extra)", "castle", """
-Russia and the Ottoman Empire were both absolutist, multinational empires, each ruled by an elite from one dominant group (Orthodox Russians, Muslim Ottoman Turks). Both worked to preserve their traditional orders after 1815. Only after about 1840 did each face a deep crisis and try serious reform and modernization (covered in Chapter 23).
-""", extra=True),
-S("Quick chronology (extra)", "scroll", """
-- 1814-1815: Congress of Vienna
-- 1815: Holy Alliance formed; Corn Laws revised in Britain
-- 1819: Karlsbad Decrees
-- 1820-1823: Troppau principle of intervention; Austria crushes Naples (1821); French army restores Spain's king (1823)
-- 1821-1830: Greek independence struggle; Greece independent in 1830
-- 1830: Revolution in France (Charles X out, Louis Philippe in)
-- 1832: Reform Bill in Britain
-- 1845-1851: Great Famine in Ireland
-- 1846: Corn Laws repealed; 1847: Ten Hours Act
-- 1848: Revolutions in France, Austria and Prussia; Communist Manifesto
-""", extra=True),
 ]
 
 TERMS = [
-T("vienna","Congress of Vienna","A meeting of the winners over Napoleon (Sept 1814 to June 1815) to build a lasting peace.","Quadruple Alliance (Russia, Prussia, Austria, Great Britain), plus France's restored Bourbon representative (Talleyrand) and smaller states.","They wanted a settlement that would not sow the seeds of another war, and to stop France from threatening Europe again.","Balance-of-power peace: each winner got compensation in land, France lost little, paid 700 million francs and hosted an occupying army for 5 years. It began the Congress System.","Core of the 'peace restored after 1815' question. Remember: moderate toward France, balance of power, conservative restoration.","scroll",True),
-T("quad","Quadruple Alliance","The four conservative winners over Napoleon: Russia, Prussia, Austria and Great Britain.","Russia, Prussia, Austria, Great Britain.","They reaffirmed their determination to hold France in line after Napoleon.","They made the Vienna settlement and agreed to meet periodically, starting the Congress System.","Know the four members.","swords",False),
-T("balance","Balance of power","An international equilibrium of political and military forces so no single state (or group) can dominate Europe or attack others.","Metternich, Castlereagh (Britain), Talleyrand (France) all supported it.","Fear of another Napoleon-style conqueror; self-interest and traditional ideas.","Used to settle disputes at Vienna: each winner got compensation in territory, and France was dealt with moderately.","The main principle behind the Vienna peace.","globe",True),
-T("congsys","Congress System","The habit of the Great Powers meeting at conferences ('congresses') to settle crises peacefully.","The Great Powers: Austria, Britain, Prussia, Russia, France.","The Quadruple Alliance agreed to meet periodically about common interests and keeping the peace.","Settled many international crises peacefully for a long time in the 19th century.","One reason Europe had about fifty years without a general war.","scroll",False),
-T("metternich","Klemens von Metternich","Austrian foreign minister (1809-1848) and the leading conservative of his era.","Austria; allied with Russia and Prussia; enemy of liberals and nationalists.","He defended tradition, the nobility and the church, and he knew nationalism could break up the multi-ethnic Austrian Empire.","Led repression through the Holy Alliance, Troppau intervention and the Karlsbad Decrees. Fled to London in the 1848 revolution.","Symbol of conservative reaction. 'The chief Minister of Police in Europe.'","castle",True),
-T("conservatism","Conservatism","Political ideal that defends tradition, monarchy, aristocracy and the church against radical change.","Metternich and the aristocratic leaders of the Great Powers.","Reaction against the Enlightenment and French Revolution, which conservatives blamed for chaos.","Dominated Great Power politics after 1815 until challenged by liberals, nationalists and socialists.","The baseline that all the new -isms were fighting against.","crown",False),
-T("holyall","Holy Alliance","An alliance of the conservative rulers of Austria, Prussia and Russia formed in September 1815.","Austria, Prussia, Russia. First proposed by Russia's Alexander I.","To repress reformist and revolutionary movements and stop national independence movements.","Became the symbol of repression of liberal and revolutionary movements across Europe.","Often paired with Metternich's policy of intervention.","cross",True),
-T("troppau","Principle of intervention (Troppau)","The 1820 declaration that Great Powers could actively intervene to maintain autocratic regimes threatened by revolution.","Metternich and Alexander I, at a conference at Troppau.","Revolutions in Spain and the Two Sicilies in 1820 forced those kings to accept constitutions.","Austrian troops restored Ferdinand I in Naples (1821); a French army restored Spain's king (1823).","A concrete example of repression in action.","swords",True),
-T("karlsbad","Karlsbad Decrees","1819 laws in the German Confederation to wipe out liberal and nationalist agitation.","Metternich and the German states of the Confederation.","Liberal reformers and university students had begun to protest.","Outlawed liberal organizations, censored the press, policed universities and created a committee of spies; renewed until overturned in 1848.","Shows Metternich's system in practice (a favorite review term).","scroll",True),
-T("creoles","Creoles","People of Spanish descent born in the Americas who led the South American revolutions.","About 5 percent of the population; opposed to the peninsulares.","They resented the political and economic control of peninsulares (born in Spain) and were inspired by Napoleonic-era ideas of rights.","Won independence in the 1820s but kept social hierarchy; power then went to caudillos.","Shows liberal ideas spreading beyond Europe.","globe",False),
-T("caudillos","Caudillos","Strong men or military warlords who ruled many new Latin American nations.","Often former Creoles.","Liberal constitutions were hard to apply where most people had no experience with constitutional government.","Ruled limited areas through military strength, family patronage and populist politics.","Shows why liberal republics failed to last in South America.","hat",False),
-T("liberalism","Liberalism","Political ideology based on liberty and equality: equality before the law, free press, speech, assembly, worship, and representative government.","Middle-class and business groups, intellectuals; spread from the American and French Revolutions.","It grew from Enlightenment ideas and the American and French Revolutions.","Became tied to middle-class interests; limited voting by property qualifications; clashed with conservatism.","One of the biggest tested ideologies of the chapter.","bulb",True),
-T("laissez","Laissez faire","Economic liberalism that calls for free trade, unrestricted private enterprise and no government interference in the economy.","Adam Smith (1776); British business elites.","Reaction against mercantilism and government regulation of trade.","Embraced in Britain starting in the 1820s; used to justify outlawing unions; later opposed by socialists.","Defines economic liberalism; contrasts with socialism.","coin",False),
-T("nationalism","Nationalism","The idea that each people has its own identity (language, history, culture) and deserves its own independent state.","Educated middle-class liberals and intellectuals; romantics.","Inspired by French armies' patriotic success; spread by literacy, mass press, schools and conscription.","Broke up multiethnic empires and pushed for unification in Italy and the German states.","Explosive in central and eastern Europe where peoples overlapped; huge for 1848.","flag",True),
-T("socialism","Socialism","A backlash against individualism and the fragmentation of industrial society, stressing cooperation, equality and economic planning.","Early socialist thinkers; workers, especially in France.","Industrialization and laissez faire created inequality and a moral crisis in their eyes.","Key ideas: economic planning, greater social equality, state regulation of property.","The most radical of the new ideologies.","heart",True),
-T("utopian","Utopian socialists","Early socialists whose grand schemes for improvement ultimately proved unworkable.","Saint-Simon (France), Robert Owen (Britain), and others.","They wanted model communities with cooperation and equality.","Their communities mostly collapsed by the 1850s, but the ideas inspired later reformers.","Marx called his own socialism 'scientific' in contrast.","castle",False),
-T("proudhon","Pierre-Joseph Proudhon","French socialist who wrote What Is Property? (1840) and called property 'theft'.","Proudhon, an anarchist-leaning socialist.","He distrusted all authority and thought profit was stolen from the worker.","Wanted states abolished and society organized as loose associations of workers.","Example of radical anarchist socialism.","scroll",False),
-T("blanc","Louis Blanc","French journalist-socialist who wrote The Organization of Work (1839).","Blanc; later in the 1848 provisional government.","He believed workers should win universal voting rights and take over the state peacefully.","Called for government-funded workshops for the right to work; the compromise became the 1848 national workshops.","Links socialism to the 1848 revolution in France.","hat",False),
-T("marx","Karl Marx","German thinker (1818-1883) who created the most influential form of socialism.","Marx and his friend Friedrich Engels.","Brought together philosophy, economics and history; he said class struggle drives history.","Wrote the Communist Manifesto (1848) and Capital (1867); settled in London.","Likely tested heavily: know class struggle, bourgeoisie vs proletariat.","brain",True),
-T("marxism","Marxism","An influential program based on Marx's socialism that called for a working-class revolution to overthrow capitalism.","Marx and Engels; later revolutionaries around the world.","Marx claimed capitalism was exploitative and doomed by its own contradictions.","Reshaped left-wing radicalism and inspired revolutionaries for about 100 years.","Defines 'scientific socialism'.","fire",True),
-T("bourgeoisie","Bourgeoisie","In Marx's view, the middle-class minority that owned the means of production.","The bourgeoisie exploited the proletariat.","Marx said they grew rich by taking 'surplus value' from workers' labor.","He predicted the proletariat would overthrow them.","Know it opposite the proletariat.","money",True),
-T("proletariat","Proletariat","The industrial working class who, according to Marx, were exploited by the bourgeoisie.","Factory workers.","Marx believed they would get poorer and develop class-consciousness.","He predicted they would overthrow the bourgeoisie in a violent revolution.","Know it opposite the bourgeoisie.","factory",True),
-T("manifesto","The Communist Manifesto","Marx and Engels' 1848 pamphlet that opens 'a spectre is haunting Europe, the spectre of Communism'.","Karl Marx and Friedrich Engels.","Published on the eve of the 1848 revolutions to promote working-class revolution.","The Communist movement was small then, but the book became hugely influential.","Famous document, 1848 link.","book",False),
-T("romanticism","Romanticism","An artistic and intellectual movement (peak about 1790 to the 1840s) that valued emotion, imagination and nature over reason and order.","Writers, painters, composers: Wordsworth, Byron, Hugo, Delacroix, Beethoven.","A revolt against Enlightenment rationalism and classicism, and against industrialism.","Fueled nationalism and inspired political reform as well as art.","Big test topic: how it differs from the Enlightenment.","quill",True),
-T("grimm","Brothers Grimm","Jacob and Wilhelm Grimm, who collected German folktales (published from 1812).","The Grimms, university-trained linguists.","Romantic interest in peasant culture, plus rising German national feeling during Napoleonic occupation.","Preserved German folktales and boosted national identity.","Example of romanticism feeding nationalism.","book",False),
-T("wordsworth","William Wordsworth","English romantic poet (Lyrical Ballads with Coleridge) who found the sacred in nature.","Wordsworth; Samuel Taylor Coleridge.","Influenced by Rousseau and the early French Revolution.","His youthful radicalism gave way to middle-aged caution (the opposite path of Victor Hugo).","Example of romantic nature poetry.","quill",False),
-T("stael","Germaine de Stael","French writer (1766-1817) who brought German romanticism to France in On Germany (1810) and defended women's equal rights.","Stael; banished from Paris by Napoleon in 1803.","She disliked classical rules and loved enthusiasm and spontaneity.","Her work had a powerful impact on the post-1815 generation in France.","Romantic woman writer and early advocate of women's rights.","book",False),
-T("hugo","Victor Hugo","French romantic poet and novelist (The Hunchback of Notre Dame, 1831).","Hugo, son of a Napoleonic general.","He loved dramatic characters and exotic historical settings.","He started conservative and became liberal, linking freedom in literature with liberty in politics.","Shows romanticism could support liberal politics.","book",False),
-T("delacroix","Eugene Delacroix","French romantic painter of dramatic, colorful, emotional scenes (including the Massacre at Chios on the Greek struggle).","Delacroix.","He was fascinated by exotic and remote subjects.","His art stirred emotions and supported liberal and national causes.","Top romantic painter.","star",False),
-T("beethoven","Ludwig van Beethoven","First great romantic composer, who used contrasting themes and tones for drama.","Beethoven (1770-1827).","He began to lose his hearing at the peak of his fame.","Kept composing masterpieces in total deafness; helped make music a sublime end in itself.","Music example for romanticism.","star",False),
-T("ypsilanti","Alexander Ypsilanti","Greek patriot and general in the Russian army who led the 1821 revolt against the Ottomans.","Ypsilanti.","Growing Greek national feeling.","The revolt eventually led to Greek independence.","Greek revolt leader.","flag",False),
-T("greece","Greek independence","Successful national revolution (1821-1830) against Ottoman Turkish rule.","Greeks vs Ottomans; supported by Britain, France, Russia.","National aspirations, Greek Orthodox religion and language, romantic sympathy for ancient Greece.","Navarino (1827); powers declared Greece independent in 1830; German prince made king in 1832.","The key nationalist success against conservative powers.","flag",True),
-T("corn","Corn Laws","British laws governing grain imports, revised in 1815 to ban foreign grain unless home prices rose very high.","The landed aristocracy in Parliament vs workers and the middle class.","Landlords wanted to keep profits high after the war ended cheap import limits.","Made bread expensive; repealed in 1846 by Robert Peel.","Class-conflict symbol in Britain.","money",True),
-T("peterloo","Battle of Peterloo","Violent army suppression of a protest at Saint Peter's Fields in Manchester.","The army vs protesters, in reaction to the Corn Laws revision.","Class tensions after the Corn Laws and the government's determination to repress dissent.","Showed the ruling class's hostility to change; fed demands for reform.","Key term in the review list.","swords",True),
-T("reform32","Reform Bill of 1832","Major British reform that raised male voters by about 50 percent and gave seats to industrial areas.","Whig ministry; the middle class; mass popular pressure.","Middle classes wanted political power to match their wealth.","Eliminated many rotten boroughs, boosted the House of Commons over the Lords.","Example of reform without revolution.","scroll",True),
-T("anticorn","Anti-Corn Law League","A mass-membership organization (founded in Manchester, 1839) that campaigned for free trade and repeal of the Corn Laws.","Manufacturers and a broad urban coalition.","They wanted lower food prices and more industrial jobs.","Corn Laws repealed in 1846.","A lesson in mass politics.","coin",False),
-T("tenhours","Ten Hours Act (1847)","British law limiting the workday for women and young people in factories to ten hours.","Tory legislators.","Tories competed with the middle class for working-class support.","Showed how aristocracy-vs-middle-class rivalry helped workers.","Example of factory reform.","factory",False),
-T("famine","Great Famine","Ireland's catastrophic potato crop failure in the late 1840s (1845-46, 1848, 1851) that caused mass starvation.","Irish Catholic tenant farmers, Protestant absentee landlords, British government.","Dependence on the potato, plus an exploitative tenant system and British inaction.","Starvation, sickness and exile; deep anti-British feeling that later fueled Irish nationalism.","Key term in the review list.","skull",True),
-T("charles10","Charles X","Reactionary French king (r. 1824-1830) who wanted to restore the old order.","Charles X and the French deputies.","Blocked by opposition, he tried the Algerian invasion and then a July 1830 coup.","Overthrown in 1830 after three days of street fighting; Louis Philippe took over.","Cause of the 1830 revolution.","crown",False),
-T("algeria","Conquest of Algeria","1830 French invasion of Muslim Algeria (an Ottoman vassal state).","France (37,000 troops) vs Algerians.","Charles X wanted nationalist popularity after a dispute with Algeria.","Algiers fell in three weeks, but a long war lasted until 1847; marked the rebirth of French colonial expansion.","Imperialism link.","cannon",False),
-T("louisph","Louis Philippe","King of France (r. 1830-1848), duke of Orleans, put on the throne by the upper middle class.","Louis Philippe and the wealthy elite.","Placed on the throne after the 1830 revolution.","Kept narrowly liberal institutions; overthrown by the 1848 revolution.","'Citizen king' of the narrow middle class.","crown",False),
-T("rev48","Revolutions of 1848","A great wave of revolutions across Europe.","Workers, students, middle-class liberals and peasants vs monarchies.","Bad harvests, depression, unemployment, and stubborn conservative governments.","Quick successes then failure because the coalition split and conservatives regained power.","Major test topic.","fire",True),
-T("workshops","National workshops","Government relief workshops set up in 1848 in Paris, a compromise on Louis Blanc's cooperative workshops.","The provisional government; unemployed workers.","Socialists wanted a right to work; moderates wanted only temporary relief.","Became a huge public works program (10,000 enrolled to 120,000); the government shut them down on June 22, 1848.","Trigger of the June Days.","factory",False),
-T("junedays","June Days","Violent working-class uprising in Paris in June 1848 after the workshops were closed.","Workers vs the army under General Cavaignac.","The government dissolved the workshops on June 22.","More than 10,000 killed or injured; the republican army triumphed; hatred between classes.","Shows the class split in the 1848 French revolution.","swords",True),
-T("louisnap","Louis Napoleon","Napoleon's nephew, elected president of France in December 1848.","Louis Napoleon; propertied classes wanted order.","His great name and the demand for order after the June Days.","Led to a semi-authoritarian regime.","Link to the later Second Empire.","hat",False),
-T("hungary","Hungarian revolution (1848)","Revolt starting in March 1848 for Hungarian autonomy, civil liberties and universal suffrage.","Magyars vs the Habsburgs; minorities (Croats, Serbs, Romanians) opposed Magyar unification.","Nationalism in a multiethnic empire.","Crushed in 1849 when 130,000 Russian troops invaded.","Illustrates how nationalism split revolutionaries.","flag",False),
-T("francisj","Francis Joseph","Austrian emperor (r. 1848-1916), crowned at 18 in December 1848.","Aristocratic forces led by the archduchess Sophia.","Conservatives wanted to reverse the revolution and replaced Ferdinand I.","Reaction triumphed in Austria.","Symbol of Habsburg reaction.","crown",False),
-T("greater","Greater Germany vs Lesser Germany","Competing plans for German unification at the Frankfurt parliament.","Frankfurt deputies, Austria, Prussia.","Greater Germany would include German-speaking lands of Austria; Lesser Germany would leave Austria out.","Austria refused; parliament chose Lesser Germany and offered the crown to Frederick William of Prussia, who refused.","Key term in the review list.","flag",True),
+T("vienna","Congress of Vienna","1814-1815 peace conference of the powers that beat Napoleon.","Russia, Prussia, Austria, Britain; France's Talleyrand.","Build a peace that would not cause another war.","Balance of power; France lost little, paid 700 million francs, 5-year occupation.","Moderate toward France, unlike the harsh punishment many expect.","scroll",True),
+T("quad","Quadruple Alliance","The four powers that defeated Napoleon.","Russia, Prussia, Austria, Great Britain (not France).","To hold France in line.","Agreed to meet regularly: the Congress System.","Know the four members.","swords",False),
+T("balance","Balance of power","Equilibrium so no state or group can dominate Europe.","Metternich, Castlereagh, Talleyrand.","Fear of another Napoleon.","Winners got compensation; France handled moderately.","The core principle of Vienna.","globe",True),
+T("congsys","Congress System","Great Powers meeting regularly to settle crises.","Austria, Britain, Prussia, Russia, later France.","Keep the peace after 1815.","Helped give about 50 years without a general war.","Diplomacy, not intervention, is its defining trait.","scroll",False),
+T("metternich","Klemens von Metternich","Austrian foreign minister (1809-1848), leading conservative.","Austria, with Russia and Prussia.","Feared liberalism and nationalism would break up multi-ethnic Austria.","Holy Alliance, Troppau, Karlsbad; fled to London in 1848.","Called himself Europe's 'chief Minister of Police'.","castle",True),
+T("conservatism","Conservatism","Defense of tradition, monarchy, aristocracy and church.","Metternich and the Great Powers' elites.","Blamed the Enlightenment and Revolution for chaos.","Dominated politics 1815-1848.","The ideology all the new -isms challenged.","crown",False),
+T("holyall","Holy Alliance","1815 league of Austria, Prussia and Russia.","Proposed by Russia's Alexander I.","To repress revolution and national independence movements.","Symbol of repression across Europe.","Britain was NOT a member.","cross",True),
+T("troppau","Principle of intervention (Troppau)","1820 claim that powers may intervene to save threatened monarchies.","Metternich and Alexander I.","Revolts in Spain and the Two Sicilies forced constitutions on kings.","Austria restored the king of Naples (1821); France restored Spain's king (1823).","Austria went to Naples, France went to Spain.","swords",True),
+T("karlsbad","Karlsbad Decrees","1819 laws in the German Confederation against liberals and nationalists.","Metternich and the German states.","Student and liberal protests.","Banned liberal groups, censored the press, policed universities, used spies; lasted to 1848.","German, not Russian or Italian, repression.","scroll",True),
+T("creoles","Creoles","People of Spanish descent born in the Americas.","About 5% of the population.","Resented peninsulares (born in Spain); Napoleon's 1808 occupation of Spain weakened the crown.","Won independence in the 1820s; power passed to caudillos.","Feared a Haiti-style slave revolt at first.","globe",False),
+T("caudillos","Caudillos","Military strongmen who ruled many new Latin American states.","Often former Creole leaders.","Most people lacked experience with constitutional rule.","Ruled through armies, family patronage and populism.","Why liberal republics failed there.","hat",False),
+T("liberalism","Liberalism","Ideology of liberty and equality.","Middle class, business, intellectuals.","From the Enlightenment and the American and French Revolutions.","Wanted representative government with property limits on voting.","Not democracy: that was the republicans' goal.","bulb",True),
+T("laissez","Laissez faire","Economic liberalism: free trade, no state interference.","Adam Smith (1776); British factory owners.","Reaction against mercantilism.","Used in Britain to justify outlawing unions.","Opposite of socialist economic planning.","coin",True),
+T("nationalism","Nationalism","Each people with a shared language, history and culture deserves its own state.","Middle-class liberals, intellectuals, romantics.","Patriotic French armies; literacy, press, schools, conscription.","Split empires apart; pushed Italian and German unification.","Before 1850, usually allied with liberalism.","flag",True),
+T("socialism","Socialism","Response to industrial inequality stressing cooperation and equality.","Early thinkers; French workers first.","Saw laissez faire creating selfish individualism.","Economic planning, social equality, state regulation of property.","Most radical of the new ideologies.","heart",True),
+T("utopian","Utopian socialists","Early socialists who designed ideal communities.","Saint-Simon (France), Robert Owen (British factory owner).","Wanted cooperation and equality.","Communities mostly collapsed by the 1850s.","Marx called his version 'scientific' in contrast.","castle",True),
+T("proudhon","Pierre-Joseph Proudhon","French socialist, What Is Property? (1840).","Proudhon.","Thought profit was stolen from workers.","'Property is theft'; wanted states abolished.","Anarchist: abolish the state, not capture it.","scroll",True),
+T("blanc","Louis Blanc","French socialist, The Organization of Work (1839).","Blanc; in the 1848 provisional government.","Wanted workers to win the vote and take the state peacefully.","Government-funded workshops; the 'right to work'.","Peaceful takeover of the state, unlike Marx's violent revolution.","hat",True),
+T("marx","Karl Marx","German thinker (1818-1883) behind 'scientific' socialism.","Marx and Friedrich Engels.","Combined philosophy, economics and history.","Communist Manifesto (1848); Capital (1867); lived in London.","Class struggle drives history.","brain",True),
+T("marxism","Marxism","Program for a working-class revolution against capitalism.","Marx, Engels, later revolutionaries.","Capitalism exploits workers and will collapse.","Inspired revolutionaries for about a century.","Violent revolution, not reform or model communities.","fire",True),
+T("bourgeoisie","Bourgeoisie","Marx's term for the owners of the means of production.","The middle-class minority.","Profit from 'surplus value' of workers' labor.","Will be overthrown by the proletariat.","Had itself overthrown the feudal aristocracy.","money",True),
+T("proletariat","Proletariat","Marx's term for the industrial working class.","Factory workers.","Exploited, growing poorer and class-conscious.","Will overthrow the bourgeoisie violently.","Paired opposite the bourgeoisie.","factory",True),
+T("manifesto","The Communist Manifesto","1848 pamphlet: 'a spectre is haunting Europe'.","Marx and Engels.","Call for working-class revolution.","Movement tiny then; later hugely influential.","Same year as the 1848 revolutions.","book",True),
+T("romanticism","Romanticism","Movement (about 1790-1840s) valuing emotion, imagination and nature.","Wordsworth, Hugo, Delacroix, Beethoven.","Revolt against Enlightenment reason and classical rules; disliked industry.","Fed nationalism and liberal politics.","Opposite of Enlightenment rationalism.","quill",True),
+T("grimm","Brothers Grimm","Collectors of German folktales (from 1812).","Jacob and Wilhelm Grimm.","Romantic love of peasant culture; German national feeling.","Boosted German national identity.","Romanticism feeding nationalism.","book",True),
+T("wordsworth","William Wordsworth","English romantic poet of nature.","With Coleridge: Lyrical Ballads.","Influenced by Rousseau.","Found the sacred in nature.","English nature poet, not a novelist or painter.","quill",True),
+T("stael","Germaine de Stael","French writer (1766-1817).","Banished from Paris by Napoleon.","Loved German enthusiasm over classical rules.","On Germany (1810); argued for women's equal rights.","Brought German romanticism to France.","book",True),
+T("hugo","Victor Hugo","French romantic novelist.","Hunchback of Notre Dame (1831).","Loved exotic historical settings.","Went from conservative to liberal.","Tied literary freedom to political liberty.","book",True),
+T("delacroix","Eugene Delacroix","French romantic painter.","Delacroix.","Drawn to exotic, dramatic subjects.","Painted the Greek struggle (Massacre at Chios).","Romantic art supporting national causes.","star",True),
+T("beethoven","Ludwig van Beethoven","First great romantic composer.","Beethoven (1770-1827).","Used dramatic contrasts of theme and tone.","Kept composing after going deaf.","Music example of romanticism.","star",True),
+T("ypsilanti","Alexander Ypsilanti","Leader of the 1821 Greek revolt.","Greek patriot, general in the Russian army.","Greek national feeling.","Revolt grew into a war for independence.","Greek leader, not Belgian or Polish.","flag",True),
+T("greece","Greek independence","National revolt against the Ottomans (1821-1830).","Greeks; then Britain, France, Russia.","Language, Orthodox faith, romantic love of ancient Greece.","Navarino (1827); independent 1830; German prince as king.","A national revolt the conservative powers ended up backing.","flag",True),
+T("charles10","Charles X","Reactionary French king (1824-1830).","Opposed by the deputies.","Wanted the old order back.","July 1830: scrapped the Charter, limited voting; overthrown.","Cause of the 1830 revolution.","crown",True),
+T("algeria","Conquest of Algeria","1830 French invasion of Algeria.","France vs Algerians.","Charles X sought popularity.","Algiers fell fast; fighting lasted to 1847.","Rebirth of French colonial expansion.","cannon",True),
+T("louisph","Louis Philippe","King of France 1830-1848.","Put in by the upper middle class.","Replaced Charles X.","Accepted the Charter; refused reform; abdicated Feb. 1848.","Narrow middle-class rule: little changed.","crown",True),
+T("corn","Corn Laws","1815 British ban on foreign grain unless prices rose high.","Landed aristocracy vs workers and middle class.","Landlords protected their profits.","Repealed in 1846 by Tory Robert Peel.","Symbol of class conflict.","money",True),
+T("peterloo","Peterloo","Troops attacked a reform protest in Manchester.","Army vs protesters.","Anger at the Corn Laws.","Showed the government's hostility to reform.","British repression, not a revolution.","swords",True),
+T("reform32","Reform Bill of 1832","British law widening the vote.","Whigs; the middle class.","Middle class wanted power matching its wealth.","Voters up about 50%; seats to industrial towns; rotten boroughs cut; Commons over Lords.","Reform without revolution.","scroll",True),
+T("anticorn","Anti-Corn Law League","Mass free-trade campaign (Manchester, 1839).","Manufacturers and urban allies.","Wanted cheaper food.","Corn Laws repealed 1846.","Mass politics in action.","coin",True),
+T("tenhours","Ten Hours Act (1847)","Ten-hour workday for women and young factory workers.","Passed by the Tories.","Tories competed with the middle class for workers' support.","Aristocrat-middle class rivalry helped workers.","Tory, not Whig, reform.","factory",True),
+T("famine","Great Famine","Irish potato blight and starvation (from 1845).","Catholic tenants, Protestant absentee landlords, British government.","Potato dependence, harsh tenancy, British inaction.","Mass death and emigration; lasting anti-British feeling.","Ireland did not share in British reform.","skull",True),
+T("rev48","Revolutions of 1848","Wave of revolutions across Europe.","Workers, students, liberals, peasants vs monarchs.","Bad harvests, depression, refusal to reform.","Quick wins, then coalitions split; armies restored order.","Failed mainly from class and national splits.","fire",True),
+T("workshops","National workshops","1848 Paris relief program.","Provisional government; unemployed workers.","Compromise on Blanc's idea of a right to work.","Grew to 120,000; closure set off the June Days.","Trigger of the June Days.","factory",True),
+T("junedays","June Days","Paris workers' uprising, June 1848.","Workers vs army under General Cavaignac.","The workshops were closed.","Over 10,000 killed or injured; class hatred.","The class split in 1848 France.","swords",True),
+T("louisnap","Louis Napoleon","Napoleon's nephew, elected president Dec. 1848.","Backed by voters wanting order.","Famous name; fear after the June Days.","Semi-authoritarian rule.","Elected, not crowned.","hat",True),
+T("hungary","Hungarian revolution","1848 Magyar push for autonomy.","Magyars vs Habsburgs; Croats, Serbs, Romanians opposed Magyars.","Nationalism in a multi-ethnic empire.","Crushed by Russian troops in 1849.","Nationalisms clashing with each other.","flag",True),
+T("francisj","Francis Joseph","Austrian emperor from Dec. 1848, age 18.","Backed by archduchess Sophia.","Conservatives replaced Ferdinand I.","Reaction triumphed in Austria.","Symbol of Habsburg recovery.","crown",True),
+T("greater","Greater vs Lesser Germany","Rival unification plans at Frankfurt.","Frankfurt deputies, Austria, Prussia.","Greater = with Austria's German lands; Lesser = without Austria.","Austria refused, so Lesser chosen; Frederick William IV refused the crown.","Prussia refused, so unification failed in 1848.","flag",True),
 ]
 
 FINAL_TOPICS = [
@@ -203,127 +135,308 @@ FT("nationalism","Nationalism","nationalism"),
 FT("socialism","Early socialism","socialism"),
 FT("marx","Marx and Marxism","marx"),
 FT("romanticism","The romantic movement","romanticism"),
-FT("britain","Britain's reforms (Corn Laws, Peterloo, Reform Bill) and the Irish Famine","reform32"),
-FT("early","Challenges to conservatism: South America, Greece, France 1830","greece"),
+FT("britain","Britain's reforms and the Irish Famine","reform32"),
+FT("early","Challenges: South America, Greece, France 1830","greece"),
 FT("rev48","The Revolutions of 1848","rev48"),
 ]
 
 QUESTIONS = [
-# ---- Congress of Vienna
-Q("vienna","Which four countries made up the Quadruple Alliance that defeated Napoleon?","Russia, Prussia, Austria and Great Britain","Britain, France, Spain and Austria","Russia, Prussia, Sweden and the Ottoman Empire","Austria, France, Prussia and the Netherlands","The Quadruple Alliance was Russia, Prussia, Austria and Great Britain. A representative of restored Bourbon France joined them at Vienna."),
-Q("vienna","What was the main challenge facing the diplomats at the Congress of Vienna?","Building a lasting settlement that would not sow the seeds of another war","Punishing France as harshly as possible","Spreading the ideals of the French Revolution","Creating new democratic republics across Europe","The text says the central question was how to construct a lasting settlement that would not plant the seeds of another war."),
-Q("vienna","How did the Vienna settlement treat France?","Fairly moderately: it lost little territory but paid an indemnity and housed an army of occupation","Harshly: it was broken up into several small states","It was ignored and kept all of Napoleon's conquests","It was forced to become a republic again","France lost only a little territory, paid 700 million francs and supported an army of occupation for five years, but the rest of the settlement was left intact. The goal was to avoid revenge-fueled anger."),
-Q("vienna","What does the 'balance of power' mean?","An equilibrium of forces so that no single state or group of states can dominate Europe","A system where one Great Power is in charge of all the others","A rule that every country must have an equal-sized army","A treaty that required all countries to become constitutional monarchies","The balance of power was meant to discourage aggression by any combination of states, or the domination of Europe by any single state."),
-Q("vienna","What was the 'Congress System'?","The Great Powers meeting at periodic conferences to settle crises peacefully","A parliament elected by all European people","A secret police network run by Metternich","A free-trade union of the Great Powers","The Quadruple Alliance agreed to meet periodically, and this Congress System settled many international crises peacefully."),
-Q("vienna","Why were the victors at Vienna willing to be moderate toward France?","Self-interest and traditional balance-of-power ideas made them want a stable, not humiliated, France","They admired Napoleon and wanted him back","France had won the war","They wanted to make France a democracy","The text says self-interest and traditional ideas about the balance of power motivated moderation, which also reduced future desire for revenge."),
-M("vienna","Match each Great Power to what it gained or was required to do after Napoleon:",[("Great Britain","Kept colonies and strategic outposts it won in the wars"),("Austria","Took Venetia and Lombardy in northern Italy"),("Russia","Accepted a small Polish kingdom"),("France","Paid 700 million francs and housed an occupation army")],"Each winner received compensation, while France was punished only moderately."),
-# ---- Metternich
-Q("metternich","Who was the leading conservative statesman who dominated Great Power politics after 1815?","Klemens von Metternich of Austria","Charles Talleyrand of France","Alexander Ypsilanti of Greece","Louis Philippe of France","Prince Klemens von Metternich was Austrian foreign minister from 1809 to 1848 and the symbol of conservatism."),
-Q("metternich","Why did Metternich have to oppose nationalism and liberalism?","They would break up the multi-ethnic Austrian Empire","They threatened Austria's trade with Britain","They would have forced Austria to join the Ottomans","They were against the Catholic church only","Self-determination for each nation would have destroyed the empire, which had Germans, Magyars, Czechs, Italians, Poles and many others."),
-Q("metternich","Which countries formed the Holy Alliance in 1815?","Austria, Prussia and Russia","Britain, France and Austria","Russia, Spain and the Netherlands","Prussia, Britain and the Ottoman Empire","The conservative rulers of Austria, Prussia and Russia formed it, first proposed by Alexander I of Russia."),
-Q("metternich","What was the purpose of the Holy Alliance?","To repress reformist and revolutionary movements and national independence desires","To spread liberal constitutions","To create a United States of Europe","To support the independence of Greece","It became a symbol of conservative repression of liberal and revolutionary movements."),
-Q("metternich","What did the Troppau principle of intervention proclaim?","Great Powers could send forces to maintain autocratic regimes threatened by revolution","Every nation had a right to its own constitution","The Ottoman Empire must be dismantled","Parliaments must be created in all states","Metternich and Alexander I declared this principle at Troppau in 1820; Austrian troops then restored the king in Naples (1821)."),
-Q("metternich","What did the Karlsbad Decrees (1819) do?","Outlawed liberal groups and censored universities and the press in the German Confederation","Guaranteed free speech to German professors","Created a united German state","Ended the German Confederation","The decrees required German states to root out subversive ideas, policed universities and newspapers and set up an investigative committee."),
-M("metternich","Match each conservative policy with what it did:",[("Holy Alliance (1815)","Symbol of repression by Austria, Prussia and Russia"),("Troppau principle (1820)","Allowed intervention to prop up autocratic regimes"),("Karlsbad Decrees (1819)","Censorship and spies in the German Confederation"),("French invasion of Spain (1823)","Restored the Spanish king's power")],"These were all tools of Metternich's conservative system."),
-Q("metternich","What happened in St. Petersburg in December 1825?","Army officers inspired by liberal ideals protested the new tsar, Nicholas I, and were crushed","Peasants overthrew Tsar Alexander I","Nicholas I issued a liberal constitution","The Russian army joined Metternich in Vienna","About 3,000 officers protested; loyal troops used guns and cannon, leaders were hanged and others exiled to Siberia."),
-Q("metternich","Which empires, besides Austria, were multinational absolutist states that backed Metternich's conservatism?","Russia and the Ottoman Empire","Britain and France","Spain and Portugal","Prussia and the Netherlands","Russia and the Ottoman Empire both had many peoples and languages and worked to preserve traditional conservative order after 1815."),
-# ---- Liberalism
-Q("liberalism","What were the two principal ideas of liberalism?","Liberty and equality","Tradition and obedience","Class struggle and revolution","Empire and conquest","Liberals wanted equality before the law, freedoms of speech, press, assembly and worship, and representative government."),
-Q("liberalism","What does 'laissez faire' mean as an economic idea?","Free trade and no government interference in the economy","Government control of all industries","Workers owning all factories","High tariffs to protect landlords","Laissez-faire liberalism calls for unrestricted private enterprise, free trade and no government interference."),
-Q("liberalism","Which economist argued in 1776 for free-market capitalism against mercantilism?","Adam Smith","Karl Marx","Louis Blanc","Robert Owen","Adam Smith argued that free competition would give everyone a fair chance and raise incomes."),
-Q("liberalism","Why did most early nineteenth-century liberals NOT support full democracy?","They favored representative government but usually wanted voting limited by property qualifications","They preferred absolute monarchy","They wanted only women to vote","They believed elections were pointless","The text says liberals favored representative government but generally wanted property qualifications for voting."),
-Q("liberalism","How did liberalism become associated with the middle class in Britain?","Business elites used laissez-faire ideas to defend their profits and to outlaw unions","Workers used it to form unions","Aristocrats used it to defend the Corn Laws","The Church promoted it","From the 1820s business elites embraced laissez-faire because it was profitable and argued unions restricted free competition."),
-M("liberalism","Match each political outlook with its core belief:",[("Liberalism","Equality before the law and representative government"),("Laissez faire","Free trade and no government interference"),("Republicans","More radical, wanted voting rights for all men"),("Conservatism","Respect for tradition, monarchy and the church")],"These are the competing political outlooks of the period."),
-# ---- Nationalism
-Q("nationalism","What is nationalism?","The idea that each people has its own identity (language, history, culture) and deserves its own state","The belief that one class should rule","The desire to restore the monarchy","The rejection of all political ideology","Nationalists believed each national group has a right to an independent government and its own destiny."),
-Q("nationalism","What effect did nationalism tend to have in multiethnic empires like Austria?","It promoted disintegration","It strengthened the empire's unity","It made minorities loyal to the emperor","It led all peoples to adopt German","Minority peoples wanted freedom, so nationalism threatened to pull empires apart."),
-Q("nationalism","What was the main nationalist goal in the Italian states and the German Confederation?","Unification into one nation","Independence from Britain","Restoration of the Holy Roman Empire","Conquest of France","Italians and Germans lived in many small states and wanted national unification."),
-Q("nationalism","Which developments helped nationalism spread?","Rising literacy, a mass press, compulsory education and conscript armies","The decline of newspapers","Isolated villages and local dialects","Government censorship of schools","These created a shared national culture and pride in national heritage."),
-Q("nationalism","What example showed the power of nationalism in the Napoleonic era?","Patriotic French soldiers won victory after victory","Austria's multiethnic armies won easily","The Ottomans united the Balkans","Britain's navy was defeated","The text points to the success of French armies inspired by loyalty to the nation."),
-M("nationalism","Match each place or group to nationalism's effect:",[("Austrian Empire","Nationalism threatened to break it apart"),("Italian states","Nationalists wanted unification"),("The Brothers Grimm","Preserved German folktales and national culture"),("French revolutionary armies","Showed patriotic loyalty could win wars")],"Nationalism pulled some states apart and pushed others together."),
-# ---- Socialism
-Q("socialism","Which set of ideas was central to early socialism?","Economic planning, greater social equality and state regulation of property","Free trade and low taxes","Hereditary monarchy and aristocracy","Laissez faire and private property","These were the key ideas of early socialism and of all socialism since."),
-Q("socialism","Why were Saint-Simon and Robert Owen called 'utopian socialists'?","Their grand schemes for model communities ultimately proved unworkable","They wanted to move to a new planet","They ruled in utopias","They opposed all industry","The utopian experiments collapsed by the 1850s but inspired later reformers."),
-Q("socialism","What did Proudhon mean by his famous claim 'property is theft'?","Property was profit stolen from the worker","Only the poor should own land","All governments should own all property","Thieves should be punished","In What Is Property? (1840) he said profit was stolen from workers, and he distrusted all authority."),
-Q("socialism","What did Louis Blanc propose in The Organization of Work (1839)?","Government-funded workshops to guarantee employment (the right to work)","Abolishing all governments","A return to monarchy","Free trade with no regulations","Blanc urged workers to win universal voting rights and use the state peacefully to create workshops."),
-Q("socialism","In what country did a genuine socialist movement first emerge among workers?","France","Russia","Spain","Ireland","It happened first in France, in the 1830s and 1840s, where workers remembered the radical phase of the French Revolution."),
-M("socialism","Match each early socialist with his idea:",[("Robert Owen","Model industrial-agricultural communities and labor unions"),("Pierre-Joseph Proudhon","'Property is theft'; abolish the state"),("Louis Blanc","Government-funded workshops and the right to work"),("Count de Saint-Simon","Utopian socialist reformer")],"These thinkers shaped early socialism before Marx."),
-# ---- Marx
-Q("marx","According to Marx, what is the great engine of history?","Class struggle over economic wealth","Great leaders","Religious faith","Technology alone","Marx argued one class had always exploited another and class struggle drove history."),
-Q("marx","In Marx's analysis, who were the bourgeoisie?","A small middle-class minority who owned the means of production","The industrial working class","The landowning aristocracy only","Medieval serfs","The bourgeoisie owned the means of production and profited from workers' labor."),
-Q("marx","In Marx's analysis, who were the proletariat?","The industrial working class exploited by the bourgeoisie","Wealthy factory owners","Government officials","The clergy","Marx predicted they would become class-conscious and overthrow the bourgeoisie."),
-Q("marx","Why did Marx call his socialism 'scientific'?","He claimed it was rooted in laws of history rather than fanciful utopian schemes","He used laboratory experiments","He relied on religious revelation","He copied Adam Smith","Marx criticized utopian socialists and said his socialism was realistic and historically grounded."),
-Q("marx","What did Marx and Engels publish on the eve of the 1848 revolutions?","The Communist Manifesto","Capital","What Is Property?","On Germany","Their opening claim, 'a spectre is haunting Europe,' exaggerated the strength of the movement at that time."),
-M("marx","Match each Marxist term with its meaning:",[("Bourgeoisie","Owners of the means of production"),("Proletariat","Exploited industrial workers"),("Surplus value","Profit kept by the bourgeoisie"),("Capital","Marx's major work, published in 1867")],"These are central terms in Marxism."),
-# ---- Romanticism
-Q("romanticism","What did the romantics revolt against?","The Enlightenment's emphasis on rationality, order and restraint","The French Revolution's violence only","Industrial wealth only","All art from the past","Romantics valued emotion, imagination and spontaneity over reason and the controlled style of classicism."),
-Q("romanticism","How did romantics generally view nature?","As awe-inspiring and tempestuous, a source of beauty and spiritual inspiration","As something to be mastered by science","As unimportant","As ugly and dangerous only","Romantics loved stormy seas and untouched forests and often saw industry as an ugly attack on nature."),
-M("romanticism","Match each outlook with its typical thinker group:",[("Reason and the scientific method","Enlightenment thinkers"),("Intuition and emotion","Romantics"),("Optimism about progress","Enlightenment thinkers"),("Nostalgia for the past and religious ecstasy","Romantics")],"Romantics reacted against the Enlightenment by valuing feeling and the past."),
-Q("romanticism","Which book of poems by Wordsworth and Coleridge showed romantic simplicity and love of nature?","Lyrical Ballads","Ivanhoe","On Germany","The Hunchback of Notre Dame","Lyrical Ballads abandoned flowery classical language and endowed simple subjects with majesty."),
-Q("romanticism","How did romanticism often support nationalism?","By celebrating each people's history, folk culture and languages","By rejecting history","By supporting Metternich","By promoting a single world language","Romantics like the Grimms collected folktales, and in Slavic lands romantics turned peasant speech into written languages."),
-Q("romanticism","What did the political careers of Wordsworth and Hugo show about romanticism?","It fit with many political beliefs","It always supported conservatives","It always supported revolutions","It ignored politics","Wordsworth went from youthful radicalism to caution, while Hugo went from conservatism to liberal republicanism."),
-Q("romanticism","Which composer was the first great romantic composer and kept composing after going deaf?","Ludwig van Beethoven","Franz Liszt","Chopin","Mozart","Beethoven used contrasting themes and tones for drama and composed on despite deafness."),
-M("romanticism","Match each romantic figure with what he or she did:",[("Eugene Delacroix","Painted dramatic, colorful emotional scenes"),("Victor Hugo","Wrote The Hunchback of Notre Dame"),("Sir Walter Scott","Wrote the historical novel Ivanhoe"),("Franz Liszt","Superstar pianist")],"These people shaped romantic art, literature and music."),
-# ---- Britain
-Q("britain","What was the effect of the Corn Laws of 1815?","They kept bread prices high for workers and profits high for landlords","They lowered bread prices","They freed trade in grain","They helped factory workers","The laws banned foreign grain unless home prices rose to very high levels."),
-Q("britain","What did the Reform Bill of 1832 accomplish?","It increased male voters by about 50 percent and gave seats to industrial areas","It gave all adults the vote","It abolished the monarchy","It gave women the vote","It also eliminated many rotten boroughs and strengthened the House of Commons."),
-Q("britain","What was the Battle of Peterloo?","The army violently suppressed a protest at Saint Peter's Fields in Manchester","A naval battle with France","A strike by miners in Wales","An election riot in London","It happened in reaction to the Corn Laws and showed class conflict."),
-Q("britain","What was the Anti-Corn Law League?","A mass movement founded in Manchester in 1839 campaigning for free trade","An aristocratic club defending the Corn Laws","A secret society of workers","A Tory political party","It mobilized a broad urban coalition behind free trade."),
-Q("britain","Why did Robert Peel repeal the Corn Laws in 1846?","The Irish potato famine threatened high food prices and England needed grain","The aristocracy demanded it","Workers had taken over Parliament","Napoleon had returned","Peel joined the Whigs and some of his own party to allow free grain imports."),
-Q("britain","What did the Ten Hours Act of 1847 do?","Limited the workday for women and young people in factories to ten hours","Gave women the vote","Ended child labor entirely","Legalized trade unions","Tory legislators competed with the middle class for working-class support."),
-Q("britain","Why did Britain evolve politically without a violent revolution?","Competition between the aristocracy and the middle class let workers ally with either side","The British king was absolutely powerful","Workers were happy with their wages","The army was banned","Gradual reform and the aristocracy-middle class rivalry were crucial."),
-Q("britain","What caused the Great Famine in Ireland?","Repeated potato crop failures in a country dependent on potatoes and ruled by absentee landlords","A war with France","A flood of cheap grain","A British blockade of ports","Blight destroyed the potato crop in 1845 and 1846 (and later), hitting poor tenants hardest."),
-Q("britain","What lasting effect did the Great Famine have?","It deepened anti-British feeling and fed later Irish nationalism","It ended Irish poverty","It united Ireland with Scotland","It removed Protestant landlords","Famine, exile and British inaction burned into Irish memory."),
-M("britain","Match each British event with its result:",[("Corn Laws of 1815","Kept bread prices high"),("Reform Bill of 1832","Expanded the vote to more middle-class men"),("Repeal of the Corn Laws (1846)","Allowed free grain imports"),("Ten Hours Act (1847)","Limited factory hours for women and young people")],"These show Britain's gradual path of reform."),
-# ---- Early challenges
-Q("early","Who led the South American revolutions of the 1820s?","Wealthy Creoles","Spanish peninsulares","Enslaved Africans exclusively","Spanish monarchs","Creoles were people of Spanish descent born in the Americas who resented the peninsulares."),
-Q("early","What event helped spark the South American revolts?","The French occupation of Spain in 1808","The Congress of Vienna","The Greek revolt","The Reform Bill of 1832","The occupation weakened the Spanish crown and spread Napoleonic ideas of rights."),
-Q("early","What were caudillos?","Strongmen or warlords who ruled many new Latin American nations","Spanish colonial governors","Church bishops","Elected presidents","Liberal constitutions soon gave way to military strongmen."),
-Q("early","Why did the Great Powers at first oppose the Greek revolt of 1821?","They wanted a stable Ottoman Empire as a wall against Russia","They supported the Ottomans out of religion","They disliked Greek culture","They wanted a Greek republic","But Europeans admired classical Greece, and romantic poets like Byron backed the cause."),
-Q("early","What happened at Navarino in 1827?","British, French and Russian navies trapped the Ottoman fleet","Greece declared independence","Napoleon was defeated","The Holy Alliance was formed","This helped Greece win independence (recognized in 1830)."),
-Q("early","What was the result of the Greek revolution?","Greece became independent, with a German prince installed as king in 1832","Greece was reconquered by the Ottomans","Greece joined Russia","Greece became a republic immediately","It was a successful liberation from a foreign empire, despite the imposed monarchy."),
-Q("early","What did Charles X do in July 1830 that sparked a revolution?","Repudiated the Constitutional Charter, restricted voting rights and censored the press","Declared a republic","Invaded Britain","Abdicated voluntarily","Three days of street fighting in Paris brought down his government."),
-Q("early","Who replaced Charles X in 1830, and what changed?","Louis Philippe; the king changed but the narrowly liberal system stayed","Napoleon II; the empire returned","A republic; democracy began","Louis XVI's son; absolutism returned","The upper middle class changed the dynasty but not the system, disappointing republicans and the poor."),
-M("early","Match each place with what happened there in 1830-31:",[("Belgium","Won independence from the Netherlands"),("Poland","Nationalist rebellion crushed by Russia"),("Switzerland","Liberal assemblies forced cantons to amend constitutions"),("France","Charles X overthrown, Louis Philippe crowned")],"The July 1830 revolution had ripple effects across Europe."),
-# ---- 1848
-Q("rev48","Which conditions helped cause the revolutions of 1848?","Bad harvests, depression, unemployment and stubborn governments","A wave of prosperity","Peaceful reforms from kings","Absence of ideologies","Europe entered a period of tense economic and political crisis in the late 1840s."),
-Q("rev48","What happened in Paris in February 1848?","Workers and students built barricades, the National Guard joined them, and Louis Philippe abdicated","The king crushed the revolt","Napoleon returned","A republic was banned","A provisional republic was proclaimed and the Second Republic began."),
-Q("rev48","Which reform did France's provisional republic of 1848 quickly adopt?","Voting rights for every adult male","Voting rights for women","Restoration of the monarchy","A new tax on peasants","It also freed slaves in French colonies and abolished the death penalty."),
-Q("rev48","What were the 1848 'national workshops' in France?","A compromise program of government-run relief jobs for the unemployed","Factories owned by workers","Schools for children","Military camps","Socialists wanted real cooperative workshops; moderates agreed only to this."),
-Q("rev48","What did April 1848 elections for the Constituent Assembly show?","Monarchists and conservatives won the most seats","Socialists won a majority","Radicals won all seats","Elections were cancelled","About 500 monarchists/conservatives, 270 moderate republicans and only 80 radicals were elected."),
-Q("rev48","What caused the 'June Days' uprising?","The government dissolved the national workshops","Napoleon invaded France","Louis Philippe returned","The king was executed","The workers' uprising was crushed by General Cavaignac; more than 10,000 were killed or injured."),
-Q("rev48","Who was elected president of France in December 1848?","Louis Napoleon","Louis Blanc","Louis Philippe","Alexis de Tocqueville","His great name plus the desire of property owners for order led to a semi-authoritarian regime."),
-Q("rev48","What did Metternich mean by 'When France sneezes, all Europe catches cold'?","Revolution in France spreads quickly to the rest of Europe","France has many diseases","France was weak","Europe loved French culture","News of the Paris revolution evoked revolts across central Europe."),
-Q("rev48","What happened to Metternich in the 1848 revolution in Vienna?","He fled to London","He was crowned emperor","He crushed the revolt","He was executed","Viennese students and workers raised barricades and the emperor promised reforms."),
-Q("rev48","Why did peasants lose interest in the revolution in the Austrian Empire?","The monarchy abolished serfdom","They were given land by Hungary","They hated the cities","They were forced into the army","Once serfdom was abolished, peasants stopped supporting the urban revolution."),
-Q("rev48","How was the Hungarian revolution of 1848-49 defeated?","Russian troops invaded and subdued Hungary","Hungary surrendered voluntarily","Britain intervened","The Pope sent an army","Tsar Nicholas I sent 130,000 troops in June 1849."),
-Q("rev48","What was the Greater Germany plan debated at Frankfurt?","Unification including the German-speaking lands of Austria","Unification without Austria","A republic of all Europe","Division into 38 states","Austria refused, so deputies chose Lesser Germany without Austria."),
-Q("rev48","How did Frederick William of Prussia respond to the Frankfurt parliament's crown offer?","He contemptuously refused it","He accepted gladly","He imprisoned the deputies","He gave it to Austria","The attempt at liberal German unification failed."),
-Q("rev48","Which was the main reason the revolutions of 1848 failed?","The revolutionary coalition split along class and national lines and conservatives regained power","The revolutionaries lacked ideas","The Great Powers invaded all countries","Peasants led the revolutions","The monarchy, aristocracy and regular army recovered and crushed the revolts."),
-Q("rev48","What was a lasting legacy of 1848 despite its failure?","Experience with mass politics, clubs and newspapers","The permanent end of monarchy","A united Europe","The end of nationalism","The ideologies of liberalism, nationalism and socialism kept going."),
-M("rev48","Match each place with what happened there in 1848-49:",[("Paris","June Days workers' uprising crushed"),("Vienna","Metternich fled; ordered reforms promised"),("Hungary","Crushed with help from Russian troops"),("Frankfurt","Parliament offered the crown to Prussia's king")],"The pattern: quick revolutionary success, then counter-revolution."),
-Q("rev48","Which two groups clashed within the French revolutionary coalition of 1848?","Moderate middle-class republicans and radical socialists","Catholics and Protestants","Nobles and the king","Britain and France","Moderates feared socialism and dissolved the workshops."),
-# ---- other detail questions (not tagged)
-Q("","What did Germaine de Stael's On Germany (1810) praise?","The spontaneity and enthusiasm of German writers","The military power of Prussia","The French monarchy","Napoleon's reforms","She also urged equal rights for women and was banished by Napoleon."),
-Q("","Which of these women wrote under the pseudonym George Sand?","Amandine-Aurore-Lucile Dudevant","Germaine de Stael","Jenny Marx","Mary Shelley","George Sand was a French romantic writer."),
-Q("","Which painter painted Two Men Contemplating the Moon, expressing reverence for nature?","Casper David Friedrich","Eugene Delacroix","J. M. W. Turner","Ernest Meissonier","Friedrich preferred nature's mysterious power; Delacroix painted dramatic scenes."),
-Q("","Which French historian helped spark national aspirations in his history books?","Jules Michelet","Victor Hugo","Alexis de Tocqueville","Louis Blanc","Michelet encouraged the French to search the past for their national destiny."),
-Q("","Which French general crushed the June Days uprising?","Louis Cavaignac","Napoleon Bonaparte","Charles Talleyrand","Louis Philippe","His army triumphed, leaving hatred between classes."),
-Q("","What language and religion helped the Greeks keep their identity under the Ottomans?","Greek language and the Greek Orthodox religion","Latin and Catholicism","Arabic and Islam","Turkish and Orthodoxy","Greeks were united by language and Greek Orthodoxy."),
-Q("","Why did French king Charles X invade Algeria in 1830?","To gain popular support through military success","To stop slavery","To find oil","To help Britain","The conquest marked the rebirth of French colonial expansion."),
-Q("","Which new tsar faced the December 1825 officers' protest?","Nicholas I","Alexander I","Peter the Great","Ivan IV","The protest was crushed and leaders hanged."),
-Q("","Who became Austrian emperor in December 1848 at age 18?","Francis Joseph","Ferdinand I","Metternich","Louis Napoleon","His mother, the archduchess Sophia, pushed for him."),
-Q("","Which Italian region did Austria gain at Vienna?","Venetia and Lombardy","Sicily","Naples","Sardinia","Austria gave up land in Belgium and southern Germany but expanded in northern Italy."),
-Q("","What did Wilhelm and Jacob Grimm primarily collect?","German folktales","Songs of Ireland","French recipes","Greek myths","This showed romanticism and nationalism working together."),
-Q("","In the Austrian Empire, which ethnic group made up about one-fourth of the population?","Germans","Magyars","Czechs","Italians","Many other peoples, speaking at least eleven languages, also lived there."),
-Q("","Why were Irish tenant farmers so poor?","They rented land from absentee landlords who set rents and evicted at will","They owned huge estates","They were heavily taxed by Napoleon","They refused to work","The middleman system left tenants without security."),
-Q("","What did Robert Owen advocate?","Model communities and labor unions","Laissez faire capitalism","Absolute monarchy","Anarchy","He was a British utopian socialist."),
-Q("","What happened in Prussia at the end of the Frankfurt parliament's story?","Prussian troops dissolved the remnants of the parliament","Prussia became a republic","The parliament crowned Austria's emperor","Prussia merged with France","German unification failed in 1849."),
-Q("","What did the French Charter of 1814 allow?","Only about 100,000 wealthy men could vote","All men could vote","Women could vote","Only the king voted","It was liberal but not democratic."),
-Q("","Which empire was Algeria a vassal state of before 1830?","The Ottoman Empire","Spain","Britain","Russia","France took Algiers in three weeks."),
-Q("","How did Karl Marx earn money and survive in London?","Through journalism and Friedrich Engels' financial support","As a factory owner","As a king's advisor","Through inheritance only","Engels was his lifelong friend and colleague."),
-Q("","In romantic art, what did Delacroix's Massacre at Chios support?","The Greek struggle for freedom","The Ottoman Empire","Metternich","The Holy Alliance","Liberals, nationalists and romantics all backed Greece."),
-Q("","What does the term 'rotten boroughs' refer to?","Electoral districts with very few voters","Slums in London","Poor farming regions","Prisons","The Reform Bill eliminated many."),
+# --- Vienna ---
+Q("vienna","Which states made up the Quadruple Alliance that defeated Napoleon?",
+ "Russia, Prussia, Austria and Great Britain","Russia, Prussia, Austria and France","Austria, Prussia, Britain and Spain","Russia, Austria, Britain and the Netherlands",
+ "The Quadruple Alliance was Russia, Prussia, Austria and Great Britain. France sent Talleyrand to Vienna but was the defeated power."),
+Q("vienna","Which statement best describes how the Congress of Vienna treated defeated France?",
+ "Little land lost, but an indemnity and occupation after the Hundred Days","It split France into smaller states so it could not threaten Europe","It took Alsace and the Rhineland and stripped France of all colonies","It restored France's 1812 borders in return for joining the Holy Alliance",
+ "France lost little territory. After the Hundred Days it paid 700 million francs and hosted an occupation army for five years."),
+Q("vienna","The guiding principle of the Vienna settlement was best described as",
+ "a balance of power so no single state could dominate","collective intervention to crush every revolution in Europe","national self-determination for each people","free trade among the Great Powers",
+ "The balance of power aimed to keep any one state or group of states from dominating. Intervention came later (Troppau)."),
+Q("vienna","Which territorial change was part of the Vienna settlement?",
+ "Austria took Lombardy and Venetia in northern Italy","Austria took Belgium and the southern German states as compensation","Prussia took a small Polish kingdom","Russia took Lombardy and Venetia",
+ "Austria gave up Belgium and southern German lands but took Lombardy and Venetia. Russia got the Polish kingdom; Prussia got land in the west."),
+Q("vienna","Why did the Vienna peacemakers treat France moderately?",
+ "To avoid the resentment that could spark another war","Because France had supported Austria's war aims","Because Britain insisted France keep its colonial gains overseas","To reward Talleyrand for overthrowing Napoleon",
+ "Their central aim was a peace that would not plant the seeds of another war, so they avoided a revenge-inducing punishment."),
+Q("vienna","What did the Congress System do?",
+ "Brought the Great Powers together regularly to settle crises","Sent joint armies to restore kings threatened by revolution","Created a customs union among the German states","Required the powers to grant written constitutions",
+ "The Congress System was regular diplomacy among the powers. Sending troops against revolutions was the Troppau principle."),
+M("vienna","Match each power to its gain or burden after 1815:",
+ [("Great Britain","Kept colonies and strategic outposts"),("Austria","Took Lombardy and Venetia"),("Russia","Received a small Polish kingdom"),("France","Paid 700 million francs and hosted troops")],
+ "Each winner got compensation; France paid an indemnity and housed an occupation army for five years."),
+Q("vienna","Historians credit the Vienna settlement with which long-term result?",
+ "About fifty years without a general European war","A permanent end to revolutions in Europe","The unification of Italy under Austria","Lasting democratic constitutions in most European states",
+ "The balance of power and Congress System helped Europe avoid a general war for about fifty years, though revolts continued."),
+Q("vienna","Who represented restored Bourbon France at the Congress of Vienna?",
+ "Talleyrand","Metternich","Castlereagh","Louis Philippe",
+ "Talleyrand represented France. Metternich was Austrian and Castlereagh British; Louis Philippe became king only in 1830."),
+# --- Metternich ---
+Q("metternich","Why did Metternich see liberalism and nationalism as a special threat to Austria?",
+ "Austria was a multi-ethnic empire that nationalism could break apart","Austria's middle class was larger than any other in Europe","Austria depended on free trade with Britain","Austria had been occupied by Napoleon longer than any other state",
+ "With many peoples and languages, Austria could be torn apart if each nationality demanded its own state."),
+Q("metternich","Which states formed the Holy Alliance of 1815?",
+ "Austria, Prussia and Russia","Austria, Prussia and Great Britain","Russia, Austria and France","Prussia, Russia and Great Britain",
+ "The Holy Alliance was Austria, Prussia and Russia, proposed by Alexander I. Britain stayed out."),
+Q("metternich","The principle of intervention announced at Troppau in 1820 held that",
+ "Great Powers could intervene to save monarchies facing revolution","the Great Powers should meet regularly to resolve disputes","no single power should be allowed to dominate Europe","the German states should censor universities and the press",
+ "Troppau allowed intervention against revolutions. Regular meetings = Congress System; no domination = balance of power; censorship = Karlsbad."),
+Q("metternich","How was the Troppau principle carried out in the early 1820s?",
+ "Austria restored the king of Naples, and France restored Spain's king","Austria restored Spain's king, and France restored the king of Naples and Sicily","Russia restored the king of Naples, and Austria restored Spain's king","Prussia restored Spain's king, and Russia crushed Naples",
+ "Austrian troops restored Ferdinand I in Naples (1821); a French army restored the Spanish king (1823)."),
+Q("metternich","The Karlsbad Decrees of 1819 applied to",
+ "the German Confederation","the Austrian Empire's Italian lands","the Russian Empire","the restored French monarchy",
+ "Metternich pushed the Karlsbad Decrees through the German Confederation to stop liberal and nationalist agitation."),
+Q("metternich","Which measure was part of the Karlsbad Decrees?",
+ "Police watch over universities and censorship of the press","Repeal of serfdom in the German states","A ban on cheap foreign grain imports into all the German states","An army sent to restore the king of Naples",
+ "Karlsbad outlawed liberal groups, censored the press, policed universities and set up spies. Naples was Troppau."),
+M("metternich","Match each act of repression to where it happened:",
+ [("Karlsbad Decrees","German Confederation"),("Troppau intervention, 1821","Naples"),("French army, 1823","Spain"),("Decembrist revolt crushed","Russia")],
+ "Karlsbad = German states; Austria went to Naples; France restored Spain's king; Nicholas I crushed the Decembrists."),
+Q("metternich","Who first proposed the Holy Alliance?",
+ "Alexander I of Russia","Metternich of Austria","Frederick William of Prussia","Castlereagh of Britain",
+ "Russia's Alexander I proposed it; Metternich became its leading enforcer."),
+Q("metternich","Which best describes Metternich's political philosophy?",
+ "Conservatism: defend monarchy, nobility and church","Liberalism: constitutions with voting limited by property","Romanticism: free emotion and national folk culture","Republicanism: rule by elected officials without a king",
+ "Metternich was the leading conservative, defending tradition against liberals and nationalists."),
+# --- Liberalism ---
+Q("liberalism","Early nineteenth-century liberals typically favored",
+ "representative government with voting limited to property owners","universal male suffrage, won through armed revolution if necessary","absolute monarchy guided by enlightened ministers","government ownership of key industries",
+ "Liberals wanted representative government but tied voting to property. Universal male suffrage was the republicans' demand."),
+Q("liberalism","What most clearly separated republicans from liberals in this era?",
+ "Republicans wanted all men to vote and were readier to use violence","Republicans wanted laissez faire while liberals wanted protective tariffs","Republicans defended the church while liberals opposed it","Republicans wanted a strong king while liberals wanted none",
+ "Both wanted rights, but republicans pushed for universal male suffrage and accepted violence more readily."),
+Q("liberalism","Laissez-faire liberalism drew on the ideas of",
+ "Adam Smith, who argued against mercantilism","Louis Blanc, who wanted state workshops","Saint-Simon, who wanted planned cooperative communities","Metternich, who wanted a stable order",
+ "Laissez faire came from Adam Smith (1776), who opposed mercantilist regulation."),
+Q("liberalism","How did British factory owners use laissez-faire ideas in the 1820s?",
+ "To justify outlawing unions as interference with competition","To demand tariffs protecting British textiles from foreign competition","To call for a ten-hour limit on the workday","To argue for government-funded workshops",
+ "Unions were outlawed because they supposedly interfered with free competition. The Ten Hours Act and workshops were the opposite."),
+Q("liberalism","Liberalism became most closely tied to which group?",
+ "The middle class and business owners","The landed aristocracy","The industrial working class in the cities","The peasantry",
+ "Over time liberalism became linked to middle-class and business interests, which is why socialists attacked it."),
+Q("liberalism","Which set of demands best fits liberalism?",
+ "Equality before the law, free press and speech, representative government","Equality before the law, free press, state ownership of property","Free press, an established church, and rule by the nobility","Free speech, universal male suffrage, and the abolition of the state itself",
+ "Liberalism = liberty and equality under representative government. State ownership = socialism; abolishing the state = Proudhon."),
+# --- Nationalism ---
+Q("nationalism","Nationalists defined a 'people' mainly by",
+ "a shared language, history and culture","a shared religion and loyalty to one ruling dynasty","a shared economic class","shared membership in a city-state",
+ "Nationalism held that a people shared language, history and culture and so deserved its own state."),
+Q("nationalism","In the Austrian, Russian and Ottoman Empires, nationalism mainly worked to",
+ "pull the empires apart","unify small states into one nation","strengthen loyalty to the emperor","spread laissez-faire economics",
+ "In multi-ethnic empires nationalism pulled minorities away. In Italy and Germany it pushed unification."),
+Q("nationalism","How did nationalism differ in Italy and the German states from in the Austrian Empire?",
+ "It aimed to unify small states, not break up a big one","It was led by peasants rather than the middle class","It aimed at restoring the Holy Roman Empire","It rejected liberal ideas entirely",
+ "In Italy and Germany nationalism meant unification; in empires it meant breaking away."),
+Q("nationalism","Before 1850, most nationalists were also",
+ "liberals or radical republicans","conservatives loyal to Metternich","utopian socialists","supporters of absolute monarchy",
+ "Early nationalism was seen as progressive and was usually linked with liberalism or republicanism."),
+Q("nationalism","Which factor helped spread nationalism in the early 1800s?",
+ "Rising literacy, a mass press, public schools and conscript armies","The Karlsbad Decrees' official support for student and liberal groups","The Congress System's support for new nations","Laissez-faire limits on state bureaucracy",
+ "Literacy, the press, bureaucracies, schools and conscription built a shared national culture. Karlsbad suppressed students."),
+Q("nationalism","Which example shows romanticism feeding nationalism?",
+ "The Brothers Grimm collecting German folktales","Robert Owen founding model communities","Peel repealing the Corn Laws","Metternich pushing the Karlsbad Decrees through the Confederation",
+ "The Grimms preserved German folk culture, boosting national identity."),
+# --- Socialism ---
+Q("socialism","Early socialists blamed which forces for social breakdown?",
+ "Industrialization and laissez faire, which bred selfish individualism","Romanticism, which weakened respect for reason","The Congress System, which blocked national unity across the continent","The decline of the guilds after the Black Death",
+ "Socialists said industrialization plus laissez faire created inequality and selfish individualism."),
+Q("socialism","Which three ideas were central to early socialism?",
+ "Economic planning, social equality, state regulation of property","Free trade, social equality, limits on state power","Economic planning, an established church, and rule by trained experts","Free markets, property voting rules, national unity",
+ "Socialism stressed planning, equality and government regulation of property."),
+Q("socialism","What did Louis Blanc propose in The Organization of Work?",
+ "Win the vote, take over the state peacefully, and fund workshops","Abolish the state entirely and organize loose workers' associations","Overthrow the bourgeoisie in a violent class revolution","Build model factory communities run by kind owners",
+ "Blanc wanted a peaceful takeover and government-funded workshops. Abolishing the state = Proudhon; violent revolution = Marx; model communities = Owen."),
+Q("socialism","Which thinker declared 'property is theft' and wanted to abolish the state?",
+ "Pierre-Joseph Proudhon","Louis Blanc","Karl Marx","Count Henri de Saint-Simon",
+ "Proudhon wrote What Is Property? (1840). Blanc wanted to take over the state, not abolish it."),
+Q("socialism","Robert Owen is best described as",
+ "a British factory owner who built model communities","a French journalist who called for a guaranteed right to work","a German thinker who predicted class revolution","a French count who wrote What Is Property?",
+ "Owen was a British utopian socialist and factory owner who also promoted unions."),
+M("socialism","Match each socialist to his idea:",
+ [("Louis Blanc","State-funded workshops and a right to work"),("Proudhon","Property is theft; abolish the state"),("Robert Owen","Model communities built by a factory owner"),("Karl Marx","Class struggle ending in violent revolution")],
+ "These four are easy to blur. Blanc = workshops; Proudhon = abolish the state; Owen = model communities; Marx = class revolution."),
+Q("socialism","Socialism first took root among workers in which country?",
+ "France","Britain","Prussia","Austria",
+ "The text says socialism first took hold among French workers in the 1830s and 1840s."),
+Q("socialism","Why did Marx call the earlier socialists 'utopian'?",
+ "Their plans were ideal schemes not based on laws of history","They wanted to restore the medieval guilds and their old privileges","They rejected the idea of equality","They supported laissez-faire capitalism",
+ "Marx called his own version 'scientific' because he said it rested on laws of history."),
+# --- Marx ---
+Q("marx","According to Marx, what drives history?",
+ "Class struggle","Competition among nations","The balance of power","Religious reform",
+ "Marx argued that history is driven by struggle between classes."),
+Q("marx","In Marx's theory, the bourgeoisie earns profit by",
+ "keeping the surplus value produced by workers' labor","collecting rents from peasants who farm on large landed estates","charging high tariffs on imported grain","borrowing from the state at low interest",
+ "Marx said the bourgeoisie kept 'surplus value' from the proletariat's labor."),
+Q("marx","Marx predicted that the proletariat would",
+ "grow poorer and violently overthrow the bourgeoisie","grow richer and join the middle class through reform","win the vote and take over the state peacefully","form loose associations after abolishing the state",
+ "Marx predicted violent revolution. Peaceful takeover = Blanc; abolishing the state = Proudhon."),
+Q("marx","Marx said the coming proletarian revolution would repeat an earlier pattern in which",
+ "the bourgeoisie had overthrown the feudal aristocracy","the landed aristocracy had overthrown the absolute kings","the peasants had overthrown the church","the monarchs had overthrown the nobility",
+ "He saw the bourgeoisie's earlier victory over the feudal aristocracy as the model for the next revolution."),
+Q("marx","Which statement about The Communist Manifesto is accurate?",
+ "It appeared in 1848, when communism was still tiny","It appeared in 1867 and set off the revolutions of 1848","It was written by Marx alone after he settled in Paris","It called for building model cooperative communities",
+ "Marx and Engels published it in 1848. Capital came in 1867."),
+Q("marx","Why did Marx call his ideas 'scientific socialism'?",
+ "He claimed they were based on the laws of history","He drew directly on the experiments of Newton and Galileo","He tested them in model factory towns","He wanted scientists to run the economy",
+ "He contrasted his historical laws with the utopians' dream schemes."),
+M("marx","Match each Marxist term to its meaning:",
+ [("Bourgeoisie","Owners of the means of production"),("Proletariat","Industrial working class"),("Surplus value","Value of labor kept as profit"),("Class struggle","Force that drives history")],
+ "These are Marx's core terms."),
+Q("marx","Who was Marx's collaborator on The Communist Manifesto?",
+ "Friedrich Engels","Louis Blanc","Pierre-Joseph Proudhon","Robert Owen",
+ "Engels was Marx's friend and co-author."),
+# --- Romanticism ---
+Q("romanticism","Romanticism was mainly a reaction against",
+ "Enlightenment reason and classical rules","religious faith, mystery and the supernatural","nationalism and folk culture","emotion and individual expression",
+ "Romantics rebelled against Enlightenment rationalism and classical order."),
+Q("romanticism","Which set of values best fits romanticism?",
+ "Emotion, imagination, nature and the past","Reason, order, restraint and progress","Emotion, order, industry and progress","Reason, nature, restraint and experimental science",
+ "Romantics valued emotion, imagination, nature and history over reason and order."),
+Q("romanticism","Which romantic is correctly matched to a work?",
+ "Germaine de Stael: On Germany","Victor Hugo: Lyrical Ballads","William Wordsworth: Hunchback of Notre Dame","Eugene Delacroix: On Germany",
+ "Stael wrote On Germany; Wordsworth wrote Lyrical Ballads; Hugo wrote The Hunchback of Notre Dame."),
+M("romanticism","Match each romantic to the field or work he or she is known for:",
+ [("Wordsworth","Nature poetry in Lyrical Ballads"),("Victor Hugo","The Hunchback of Notre Dame"),("Delacroix","Dramatic paintings of the Greek struggle"),("Germaine de Stael","On Germany, praising German enthusiasm")],
+ "Wordsworth = poetry; Hugo = novel; Delacroix = painting; Stael = On Germany."),
+Q("romanticism","How did romanticism connect to nationalism?",
+ "It celebrated each people's history, folk songs and language","It argued that reason alone made nations strong and united","It praised multi-ethnic empires as natural","It rejected the study of history",
+ "Romantics' love of the past and folk culture helped build national identities."),
+Q("romanticism","Victor Hugo's political path is notable because he",
+ "went from conservative to liberal","went from a young liberal to a cautious conservative","went from socialist to monarchist","stayed a loyal Bourbon royalist",
+ "Hugo became liberal. Wordsworth took the opposite path, from young radical to cautious."),
+Q("romanticism","Why was Beethoven a symbol of romantic music?",
+ "He used dramatic contrasts and kept composing while deaf","He wrote strict, balanced music following classical rules closely","He set Enlightenment essays to music","He wrote the Revolutionary Etude for Poland",
+ "Beethoven's emotional contrasts made him the first great romantic composer. Chopin wrote the Revolutionary Etude."),
+Q("romanticism","Germaine de Stael's On Germany is best known for",
+ "praising German enthusiasm over classical rules","praising French classicism over German culture","calling for German unification under Prussia","attacking romanticism as irrational",
+ "Stael brought German romanticism to France; she also argued for women's equal rights."),
+# --- Early challenges ---
+Q("early","Who led the South American independence movements?",
+ "Creoles, people of Spanish descent born in the Americas","Peninsulares, people born in Spain who ran the colonial government","Caudillos, military strongmen from the Spanish army","Enslaved Africans inspired by the Haitian revolt",
+ "Creoles led them, resenting the Spain-born peninsulares. Caudillos took power afterward."),
+Q("early","What weakened Spain's grip on its colonies and sparked the revolts?",
+ "Napoleon's occupation of Spain in 1808","The Congress of Vienna's transfer of Spain's colonies","The French army that restored Spain's king in 1823","A British blockade of Spanish ports",
+ "Napoleon's occupation of Spain weakened the crown and opened the way for revolts."),
+Q("early","Why did the new South American liberal republics often fall to caudillos?",
+ "Most people had no experience with constitutional rule","The Holy Alliance invaded to restore the Spanish king's authority","Creoles chose to restore the Spanish monarchy","Universal suffrage put radicals in power",
+ "Constitutions were hard to apply, and strongmen took control."),
+Q("early","Why is Greek independence an exception among the revolts of the 1820s?",
+ "Conservative powers ended up backing a national revolt","It was crushed quickly by Austrian troops under the Troppau principle","It was the only revolt led by workers","It created a democratic republic",
+ "Britain, France and Russia ended up fighting for the Greeks, so nationalism won."),
+Q("early","Which powers defeated the Ottoman fleet at Navarino in 1827?",
+ "Britain, France and Russia","Austria, Prussia and Russia","Britain, Austria and Prussia","France, Austria and Spain",
+ "Britain, France and Russia won at Navarino. Austria, Prussia and Russia = the Holy Alliance."),
+Q("early","Which factor helped win European support for the Greek revolt?",
+ "Romantic sympathy for ancient Greek culture","The Greeks' acceptance of laissez faire","Metternich's open support for national revolts against empires","Greek support for the Holy Alliance",
+ "Romantics loved ancient Greece; Byron even joined the cause."),
+Q("early","What triggered the French revolution of July 1830?",
+ "Charles X scrapped the Charter and limited voting","Louis Philippe refused to widen the vote","The government closed the national workshops","France lost the war in Algeria",
+ "Charles X's July 1830 moves set off three days of fighting. Refusal of reform and the workshops belong to 1848."),
+Q("early","What was the result of the 1830 revolution in France?",
+ "Louis Philippe became king, but little really changed","France became a republic with universal male suffrage and no king","Charles X was restored by Austrian troops","Louis Napoleon became president",
+ "The upper middle class put Louis Philippe on the throne; republicans and the poor felt cheated."),
+Q("early","Why did Charles X invade Algeria in 1830?",
+ "To win nationalist popularity at home","To restore Spain's king","To support Greek independence","To gain raw cotton for French textile factories",
+ "Blocked by the deputies, he sought popularity; it began a new era of French colonial expansion."),
+M("early","Match each 1820s-1830 challenge to its result:",
+ [("Greek revolt","Independence backed by Britain, France and Russia"),("Belgian revolt","Independence from the Dutch king"),("Polish revolt","Crushed by the Russian army"),("South American revolts","New republics that fell to caudillos")],
+ "Greece and Belgium won; Poland lost; South America won independence but not stable liberal rule."),
+# --- Britain ---
+Q("britain","The 1815 Corn Laws mainly benefited",
+ "landowning aristocrats, by keeping grain prices high","factory owners, by lowering the bread costs of their workers","industrial workers, by protecting farm jobs","Irish tenants, by protecting their crops",
+ "The Corn Laws banned cheap foreign grain, protecting landlords' profits and making bread expensive."),
+Q("britain","Which statement about the Reform Bill of 1832 is accurate?",
+ "It raised male voters about 50% and gave towns seats","It gave the vote to all adult men in Britain","It repealed the Corn Laws and set up free trade","It limited factory work to ten hours a day",
+ "The Reform Bill widened the vote and cut rotten boroughs. Repeal came in 1846; the Ten Hours Act in 1847."),
+Q("britain","Who repealed the Corn Laws in 1846?",
+ "Tory prime minister Robert Peel","The Whig ministry that passed the Reform Bill","The Anti-Corn Law League by referendum","The House of Lords against the Commons",
+ "Peel, a Tory, joined the Whigs to repeal them as the Irish famine loomed."),
+Q("britain","The Ten Hours Act of 1847 is significant because it",
+ "was a Tory bid for workers' support against the middle class","was passed by Whigs who believed in laissez faire","was forced on Britain by Chartist revolution","applied to adult men in all industries",
+ "Tories passed it for women and young workers; rivalry between aristocrats and the middle class helped workers."),
+Q("britain","What was Peterloo?",
+ "Troops attacking a reform protest in Manchester","A British victory that ended the Napoleonic Wars","A riot that forced repeal of the Corn Laws","A Whig election victory that passed the Reform Bill",
+ "At Peterloo soldiers attacked protesters, showing the government's hostility to reform."),
+Q("britain","Which best explains why Britain avoided revolution in this era?",
+ "Competing aristocratic and middle-class elites passed gradual reforms","Metternich's police agents suppressed British radicals and unions","Britain had no industrial working class yet","The monarchy ruled without Parliament",
+ "Rivalry between Whigs, Tories and the middle class produced reform without revolution."),
+M("britain","Match each British measure to what it did:",
+ [("Corn Laws (1815)","Banned foreign grain unless prices rose high"),("Reform Bill (1832)","Widened the vote and cut rotten boroughs"),("Repeal (1846)","Opened Britain to free trade in grain"),("Ten Hours Act (1847)","Limited the workday for women and youths")],
+ "Know the order of these reforms and what each changed."),
+Q("britain","Why did the Great Famine deepen anti-British feeling in Ireland?",
+ "British inaction during mass starvation","British troops seized the potato harvest","Britain banned Irish emigration","Britain gave Irish land to Catholic farmers",
+ "British inaction burned into Irish memory and fed later campaigns for home rule."),
+Q("britain","Which describes Irish rural society before the famine?",
+ "Catholic tenants renting from Protestant absentee landlords","Protestant tenants renting short-term from Catholic absentee landlords","Independent Catholic farmers owning their land","Tenants protected by long leases and fixed rents",
+ "Tenants had short leases, rents set at will, and easy eviction."),
+# --- 1848 ---
+Q("rev48","Which conditions set the stage for the revolutions of 1848?",
+ "Bad harvests, depression, unemployment, and governments refusing reform","Napoleon's return from exile and a new French invasion of the German states","Victory in Algeria and a boom in factory jobs","The repeal of the Corn Laws across the continent",
+ "Economic crisis plus stubborn governments led to revolt."),
+Q("rev48","The national workshops of 1848 in Paris were",
+ "a relief program that grew to 120,000 workers","cooperative factories owned and managed by their own workers","model communities designed by Robert Owen","state arms factories for the National Guard",
+ "They began as a compromise with Blanc's idea and became a huge public-works relief program."),
+Q("rev48","What set off the June Days in Paris?",
+ "The government's closing of the national workshops","Louis Philippe's refusal to widen the vote","The election of Louis Napoleon as president of the republic","Austrian troops entering France",
+ "The conservative assembly closed the workshops on June 22; workers rose up and were crushed."),
+Q("rev48","Who crushed the June Days uprising?",
+ "General Cavaignac and the republican army","Louis Napoleon and the Paris National Guard","Austrian troops sent by Metternich","Russian troops sent by Nicholas I",
+ "Cavaignac led the army; over 10,000 were killed or injured."),
+Q("rev48","Why did many French voters choose Louis Napoleon in December 1848?",
+ "His famous name and their desire for order","His promise to restore the workshops","His support from Louis Blanc and the socialists","His leadership of the June Days uprising",
+ "After the June Days, voters wanted order; he soon built a semi-authoritarian regime."),
+Q("rev48","Why did peasants in the Austrian Empire lose interest in revolution in 1848?",
+ "Serfdom was abolished early on","The army gave them land taken from nobles","The Frankfurt Parliament promised them seats","They feared Russian invasion",
+ "Once serfdom ended, peasants got what they wanted and dropped out."),
+Q("rev48","How did nationalism weaken the Hungarian revolution?",
+ "Croats, Serbs and Romanians opposed Magyar rule","Hungarians split over whether to join a Greater Germany","Czechs demanded Hungary rejoin Austria","Magyars refused to abolish serfdom",
+ "Minorities in Hungary resisted the Magyars; the monarchy played groups against each other."),
+Q("rev48","What finally crushed the Hungarian revolution?",
+ "Russian troops sent by Nicholas I","An army raised by the Frankfurt Parliament","French troops under Cavaignac","A British naval blockade",
+ "About 130,000 Russian troops invaded in 1849."),
+Q("rev48","At Frankfurt, 'Lesser Germany' meant a united Germany that",
+ "left out Austria","included Austria's German-speaking lands","left out Prussia","included Bohemia and Hungary",
+ "Austria refused to give up its empire, so the parliament chose Lesser Germany."),
+Q("rev48","Why did German unification fail in 1848?",
+ "Frederick William IV refused the crown offered by the parliament","Austria accepted the crown but then lost a war to Prussia","The Frankfurt Parliament refused to write a constitution","Workers seized Frankfurt and declared a republic",
+ "He contemptuously refused a crown from the people's parliament."),
+Q("rev48","Which best explains the overall failure of the 1848 revolutions?",
+ "Coalitions split along class and national lines, and armies recovered","Liberals and socialists stayed united but lacked weapons and trained soldiers","Britain and France intervened to save the monarchs","The revolutionaries refused to write any constitutions",
+ "Quick victories were undone when workers, liberals and peasants split and nationalities clashed."),
+Q("rev48","Which change did France's Second Republic make in 1848?",
+ "Gave all adult men the vote and ended slavery in the colonies","Limited the vote to wealthy property owners, as under Louis Philippe","Restored the Bourbons under a new Charter","Banned socialist newspapers and clubs",
+ "The provisional republic introduced universal male suffrage and freed slaves in the colonies."),
+M("rev48","Match each 1848 figure to the role he played:",
+ [("Louis Philippe","King who abdicated in February"),("Cavaignac","General who crushed the June Days"),("Francis Joseph","Became Austrian emperor at 18"),("Frederick William IV","Refused the Frankfurt crown")],
+ "Know who did what in each country."),
+Q("rev48","Which happened in the Austrian Empire in March 1848?",
+ "Metternich fled to London","Francis Joseph was crowned emperor","Russian troops entered Hungary","Prague was bombarded by the army",
+ "Metternich fled in March; Prague, Vienna and Hungary were crushed later in 1848-1849."),
+M("rev48","Match each 1848 revolt to how it ended:",
+ [("Paris, June Days","Crushed by Cavaignac's army"),("Vienna","Retaken by the army with artillery"),("Hungary","Crushed by Russian troops"),("Frankfurt Parliament","Dissolved by Prussian troops")],
+ "Different endings, same pattern: armies and monarchs recovered."),
+# --- mixed ---
+Q("liberalism","Which pair of ideologies most directly clashed over government's role in the economy?",
+ "Laissez-faire liberalism and socialism","Nationalism and romanticism","Conservatism and romanticism in the arts","Liberalism and nationalism",
+ "Laissez faire said no interference; socialists wanted planning and regulation of property."),
+Q("nationalism","Which development shows nationalism splitting a revolutionary movement in 1848?",
+ "Czechs and Germans clashing in Bohemia","Peasants leaving after serfdom ended","Moderates closing the Paris workshops","Liberals choosing property-based voting",
+ "Clashing nationalities divided revolutionaries; the other choices are class splits."),
+Q("metternich","What happened to the Decembrist officers who revolted in Russia in 1825?",
+ "They were shot down; leaders hanged, others exiled","Nicholas I accepted their demand for a constitution","Austrian troops crushed them under Troppau","They fled to join the Greek revolt",
+ "Russia crushed the revolt, showing repression was not limited to Austria."),
+Q("vienna","Which is the key difference between the balance of power and the Troppau principle?",
+ "One prevented domination; the other justified crushing revolts","One was British policy; the other was French policy","One divided Poland; the other unified Germany","One ended the Hundred Days; the other ended the Greek war",
+ "Balance of power shaped the 1815 peace; Troppau (1820) licensed intervention against revolutions."),
+Q("socialism","How did the 1848 national workshops connect to Louis Blanc's ideas?",
+ "They were a watered-down version of his government-funded workshops","They followed Proudhon's plan to abolish the state","They put Marx's proletarian revolution into practice in Paris","They copied Owen's model communities in Britain",
+ "Blanc wanted workshops and a right to work; the compromise was a relief program."),
+Q("romanticism","Which painter is linked to romantic sympathy for the Greek revolt?",
+ "Eugene Delacroix","William Wordsworth","Victor Hugo","Germaine de Stael",
+ "Delacroix painted the Massacre at Chios."),
+Q("britain","The Anti-Corn Law League is best described as",
+ "a mass free-trade campaign founded in Manchester","a Tory group in Parliament defending landlords' grain profits","a workers' union outlawed under laissez faire","an Irish movement for home rule",
+ "Manufacturers led a broad urban campaign for repeal and cheaper food."),
 ]
 
 CH = dict(id=21, title=TITLE, intro=INTRO, sections=SECTIONS, terms=TERMS, finalTopics=FINAL_TOPICS, questions=QUESTIONS)

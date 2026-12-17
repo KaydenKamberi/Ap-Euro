@@ -1,6 +1,6 @@
 {
- "title": "Toward a New Worldview",
- "intro": "For centuries Europeans trusted Aristotle and the Bible to explain the universe. Between 1540 and 1789, scientists and philosophers flipped that script: first the [[natphil|Scientific Revolution]] explained nature with math and experiments, then the [[enlightenment|Enlightenment]] used reason to rethink society, government, and religion.",
+ "title": "Toward a New Worldview (1540-1789)",
+ "intro": "The Scientific Revolution replaced Aristotle's earth-centered universe with Newton's universe of laws. Then the Enlightenment asked: if reason can explain nature, can it fix society too?",
  "finalTopics": [
   {
    "id": "sci",
@@ -50,37 +50,37 @@
  ],
  "sections": [
   {
-   "heading": "Out with Aristotle: the old view",
+   "heading": "The old view and natural philosophy",
    "icon": "book",
-   "text": "Before about 1540, Europeans relied on the Greek philosopher Aristotle (adapted to Christian theology) and on Ptolemy's astronomy. In this view the **earth sat motionless at the center** of the universe and the sun, moon and planets moved in circles around it. Those who studied nature called themselves **\"natural philosophers\"** ([[natphil|natural philosophy]]). The Renaissance helped by reviving ancient texts, funding investigations, and encouraging realism in art.",
+   "text": "- Before about 1540: **Aristotle** (adapted to Christianity) and **Ptolemy**: a **motionless earth at the center**, heavenly bodies moving in perfect circles.\n- Scholars of nature called themselves [[natphil|natural philosophers]]; they leaned on ancient authority more than on testing.\n- The Renaissance helped: revived ancient texts, funded research, encouraged realism in art.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Copernicus and Kepler: the earth moves",
+   "heading": "Copernicus and Kepler",
    "icon": "globe",
-   "text": "The Polish astronomer Nicolaus Copernicus proposed the [[copernican|Copernican hypothesis]]: the **sun** is at the center, and the earth is just another planet that spins and circles it. He worked on it from 1506 to 1530 but only published On the Revolutions of the Heavenly Spheres in **1543**, the year he died. The Catholic Church did not officially declare it false until 1616.\n\nTycho Brahe collected very precise observations of the heavens. His assistant Johannes [[kepler|Kepler]] (1571-1630) used them to prove that **planets move in ellipses**, not perfect circles, and he created three laws of planetary motion (first two published in 1609), abandoning the old epicycles.",
+   "text": "- **Copernicus** (Polish) worked on his idea for decades: On the Revolutions of the Heavenly Spheres. The the [[copernican|Copernican hypothesis]] put the **sun at the center**, but he kept **circular** orbits; earth spins and orbits. Published in **1543**, the year he died. The Church declared it false only in **1616**.\n- **Tycho Brahe** gathered precise observations but did not draw the big conclusion himself.\n- His assistant [[kepler|Kepler]] used that data: planets move in **ellipses**, not circles; **three laws of planetary motion** (first two in 1609), dropping the old epicycles.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Galileo: experiments and the telescope",
+   "heading": "Galileo and the experimental method",
    "icon": "star",
-   "text": "[[galileo|Galileo Galilei]] pioneered the [[expmethod|experimental method]]: instead of guessing what should happen, do **controlled experiments** to see what actually happens. He formulated the **law of inertia** (a body in motion stays in motion unless acted on). With a telescope he built (magnifying about 30 times), he saw things that supported Copernicus, such as mountains on the moon and moons around Jupiter.\n\nHis 1632 Dialogue on the Two Chief Systems of the World went too far for the Church. Under threat from the Inquisition, the aging Galileo was forced to recant (\"renouncing and cursing\" his Copernican errors).",
+   "text": "- [[galileo|Galileo]] pioneered the [[expmethod|experimental method]]: **controlled experiments** instead of guessing.\n- Formulated the **law of inertia**: a body in motion stays in motion unless something acts on it.\n- Built a **telescope** (about 30x): mountains on the moon, **moons of Jupiter**, evidence for Copernicus.\n- His 1632 **Dialogue on the Two Chief Systems of the World** openly favored Copernicus and angered the Church; under the **Inquisition** he was forced to **recant**.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Newton ties it all together",
+   "heading": "Newton ties it together",
    "icon": "bulb",
-   "text": "The English scientist [[newton|Isaac Newton]] (1642-1727) united experiments and mathematics. In his Principia Mathematica (Mathematical Principles of Natural Philosophy) he set out **three laws of motion** and the [[gravity|law of universal gravitation]]: every object in the universe attracts every other object. His synthesis explained both earth and sky and ruled science until Einstein in the twentieth century. Newton was also a devout (but unorthodox) Christian and fascinated by alchemy.",
+   "text": "- [[newton|Isaac Newton]] (English) united **experiment and mathematics** in the **Principia**.\n- **Three laws of motion** plus the [[gravity|law of universal gravitation]]: every object attracts every other object.\n- One set of laws for **earth and sky**; ruled science until **Einstein** in the twentieth century.\n- A devout (unorthodox) Christian, also fascinated by alchemy.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Bacon vs. Descartes: how to find truth",
    "icon": "brain",
-   "text": "Two thinkers shaped the scientific method. Francis Bacon championed [[empiricism|empiricism]]: collect lots of facts through experience and experiments and reason **from the particular to the general (induction)**. Rene Descartes, a French mathematician who invented analytic geometry, started with doubt and used **deductive** reasoning from basic principles. His [[dualism|Cartesian dualism]] split reality into mind (thought) and matter (a machine of matter in motion). Each approach alone had flaws, but the modern scientific method combines them.\n\nOther advances: Vesalius's anatomy (1543) and William Harvey's discovery that the heart pumps blood in circulation. Scientists formed societies like England's Royal Society, which published results in the Philosophical Transactions.",
+   "text": "- **Francis Bacon** (English): [[empiricism|empiricism]]: gather facts by experience and experiment; reason **from particular to general (induction)**.\n- **Rene Descartes** (French mathematician, analytic geometry): begin with **doubt**; reason **deductively** from first principles.\n- [[dualism|Cartesian dualism]]: **mind** and **matter** are separate; matter is a machine in motion.\n- The modern scientific method **combines** both.\n- Also: **Vesalius** (human anatomy, 1543); **Harvey** (the heart pumps blood in circulation); England's **Royal Society**, which published results in the Philosophical Transactions.",
    "extra": false,
    "images": [
     {
@@ -90,16 +90,9 @@
    ]
   },
   {
-   "heading": "The Enlightenment begins: Locke and reason",
-   "icon": "scroll",
-   "text": "The Scientific Revolution inspired the [[enlightenment|Enlightenment]]: if reason could explain nature, maybe it could improve society too. Enlightenment thinkers prized [[rationalism|rationalism]], progress, and individual rights.\n\nJohn Locke's Essay Concerning Human Understanding (1690) argued that all ideas come from **experience** (sensory impressions), not from inborn ideas. Together with Newton's Principia, it was one of the Enlightenment's two great inspirations. David Hume later pushed this idea further, arguing the mind is just a bundle of impressions.",
-   "extra": false,
-   "images": []
-  },
-  {
-   "heading": "The philosophes: Voltaire, Montesquieu, Rousseau",
+   "heading": "The philosophes and Locke",
    "icon": "hat",
-   "text": "The [[philosophes|philosophes]] (French for \"philosophers\") were the leading Enlightenment thinkers, centered in France. They aimed their message at educated elites, the \"Republic of Letters.\" Most were **reformers, not revolutionaries.**\n\n- [[montesquieu|Montesquieu]] wrote The Persian Letters (1721), the first major French Enlightenment work, then studied how history and geography shape governments and which conditions protect liberty and prevent tyranny.\n- [[voltaire|Voltaire]] (1694-1778) used wit against cruelty and superstition and hated religious intolerance. His companion Emilie du Chatelet translated Newton's Principia into French. His novel Candide (1759) mocked Leibniz's idea that this is \"the best of all possible worlds.\"\n- [[rousseau|Jean-Jacques Rousseau]] (1712-1778) loved individual freedom but **attacked rationalism and civilization** for corrupting people. His idea of the \"general will\" influenced the American and French Revolutions. He wanted rigid gender roles, and he foreshadowed the romantic reaction.\n- Cesare Beccaria of Italy pushed for humane criminal justice. Immanuel Kant was Germany's greatest philosopher.",
+   "text": "- The [[enlightenment|Enlightenment]] applied [[rationalism|reason]] to society. Its two great inspirations: Newton's Principia and **Locke's Essay** (1690): all ideas come from **experience** (sensory impressions), not inborn ideas. **David Hume** went further: the mind is just a bundle of impressions.\n- [[philosophes|Philosophes]]: French thinkers writing for educated elites (the \"Republic of Letters\"); **reformers, not revolutionaries**.\n- [[montesquieu|Montesquieu]]: The Persian Letters (1721), the first major French Enlightenment work; studied how history and geography shape governments, and what **protects liberty from tyranny**.\n- [[voltaire|Voltaire]]: wit against **religious intolerance** and cruelty; Candide mocked Leibniz's \"best of all possible worlds.\" Partner **Emilie du Chatelet** translated Newton.\n- [[rousseau|Rousseau]]: prized freedom but **attacked reason and civilization** as corrupting; his **general will** influenced the **American and French Revolutions**; rigid gender roles; foreshadowed romanticism.\n- The philosophes mostly **ignored peasants and laborers**; the Encyclopedia even held mixed views on slavery.\n- **Beccaria** (Italy): humane criminal justice. **Kant**: Germany's greatest philosopher.",
    "extra": false,
    "images": [
     {
@@ -109,9 +102,9 @@
    ]
   },
   {
-   "heading": "How ideas spread: salons, coffeehouses and the Encyclopedia",
+   "heading": "How ideas spread: salons and the Encyclopedia",
    "icon": "coin",
-   "text": "New institutions spread Enlightenment ideas. The [[salon|salon]] was a regular gathering in the elegant drawing room of a wealthy host, often a woman, where writers, artists, nobles and officials talked ideas. The [[publicsphere|public sphere]] was an idealized space where people discussed political and economic issues as individuals. Coffeehouses spread news and ideas. A \"reading revolution\" brought more people more reading material. Elite women also shaped the [[rococo|rococo]] style (soft pastels and ornate interiors).\n\nThe biggest project was the [[encyclopedia|Encyclopedia]], edited by Denis Diderot and Jean d'Alembert and published from 1751 to 1772 with 72,000 articles by scientists, writers and skilled workers. It survived resistance from the French government and the Catholic Church.",
+   "text": "- [[salon|Salons]] (e.g., Madame Geoffrin's): regular gatherings in a wealthy host's drawing room, **often hosted by women**, mixing writers, nobles and officials.\n- The [[publicsphere|public sphere]]: an idealized space where individuals debated public issues; **coffeehouses** spread news, and a \"reading revolution\" brought more people more books and papers.\n- Elite women also shaped the [[rococo|rococo]] style: soft pastels, ornate interiors.\n- The [[encyclopedia|Encyclopedia]] (Diderot and d'Alembert, 1751-1772): 72,000 articles by scientists, writers and skilled workers; survived opposition from the **French government and the Church**.",
    "extra": false,
    "images": [
     {
@@ -121,24 +114,17 @@
    ]
   },
   {
-   "heading": "Enlightened absolutism",
+   "heading": "Enlightened absolutism and Poland",
    "icon": "crown",
-   "text": "Some monarchs tried to use Enlightenment ideas to build stronger states: [[enlabs|enlightened absolutism]]. They kept absolute power but promoted reforms.\n\n- **Frederick the Great** of Prussia (r. 1740-1786) invaded Maria Theresa's rich province of Silesia in 1740. The Seven Years' War made him think about humane policies. He condemned serfdom in theory but did not end it. His state-building drew on [[cameralism|cameralism]], a German approach stressing rational management of the state's resources.\n- **Catherine the Great** of Russia, a German princess, cultivated the philosophes and began moderate reforms, but Pugachev's peasant rebellion scared her. After 1775 she gave nobles absolute control of their serfs and extended serfdom. Her greatest coup was the **partition of Poland**: Russia, Prussia and Austria divided it in 1772, 1793 and 1795, so Poland disappeared.\n- **Joseph II** of Austria (sole ruler from 1780) pushed change from above.\nThey combined old-fashioned state-building with Enlightenment culture.",
+   "text": "- [[enlabs|Enlightened absolutism]]: absolute monarchs used Enlightenment ideas to **strengthen their states**, keeping full power. Reforms stopped where they **threatened the nobles**.\n- **Frederick the Great** (Prussia): seized **Silesia** from Maria Theresa (1740); condemned serfdom **in theory** but kept it; the Seven Years' War pushed him toward more humane policies; used [[cameralism|cameralism]], rational management of state resources.\n- **Catherine the Great** (Russia), a German-born princess: courted the philosophes and began moderate reforms; after **Pugachev's rebellion** gave nobles total control of serfs and **expanded serfdom**.\n- **Partition of Poland** (1772, 1793, 1795): **Russia, Prussia and Austria** divided it until it vanished.\n- **Joseph II** (Austria, sole ruler from 1780): pushed sweeping change from above.",
    "extra": false,
    "images": []
   },
   {
    "heading": "The Jewish Enlightenment",
    "icon": "star",
-   "text": "The [[haskalah|Haskalah]] was a Jewish Enlightenment movement led by Prussian philosopher [[mendelssohn|Moses Mendelssohn]] (1729-1786). He argued reason could complement and strengthen religion and built a bridge from the ghetto to the wider culture. Frederick the Great opposed general Jewish emancipation, and Catherine the Great established the Pale of Settlement in 1791, restricting where most Jews could live.",
+   "text": "- The [[haskalah|Haskalah]], led by Prussian philosopher [[mendelssohn|Moses Mendelssohn]]: reason can **strengthen** religion; a bridge from the ghetto to wider culture.\n- **Frederick the Great** opposed general Jewish emancipation, even in \"enlightened\" Prussia.\n- **Catherine the Great** created the **Pale of Settlement** (1791), limiting where most Jews could live.",
    "extra": false,
-   "images": []
-  },
-  {
-   "heading": "Race and the Enlightenment (extra)",
-   "icon": "globe",
-   "text": "The philosophes did not direct their message at peasants and laborers. They also debated race: the Encyclopedia had mixed views on slavery, with one article calling it indispensable and others defending everyone's natural right to freedom.",
-   "extra": true,
    "images": []
   }
  ],
@@ -147,208 +133,208 @@
    "id": "natphil",
    "name": "Natural philosophy",
    "icon": "book",
-   "what": "The old name for the study of nature, which became modern science.",
-   "who": "Scientists such as Copernicus, Galileo, Newton.",
-   "why": "Medieval scholars used authority; now people used experiments and mathematics.",
-   "outcome": "Produced the Scientific Revolution.",
-   "whyItMatters": "Key term.",
+   "what": "The old name for the study of nature.",
+   "who": "Copernicus, Galileo, Newton called themselves natural philosophers.",
+   "why": "Based on Aristotle's earth-centered universe.",
+   "outcome": "Became modern science.",
+   "whyItMatters": "Earth at the center, perfect circles.",
    "onFinal": true
   },
   {
    "id": "copernican",
    "name": "Copernican hypothesis",
    "icon": "globe",
-   "what": "The idea that the sun, not the earth, is the center of the universe.",
-   "who": "Nicolaus Copernicus (published 1543).",
-   "why": "Ptolemy's earth-centered model could not explain things well.",
-   "outcome": "Church declared it false in 1616, but it started the Scientific Revolution.",
-   "whyItMatters": "The starting point.",
+   "what": "Sun, not earth, at the center.",
+   "who": "Nicolaus Copernicus (Polish).",
+   "why": "Ptolemy's model was messy.",
+   "outcome": "Published 1543; Church condemned it in 1616.",
+   "whyItMatters": "Sun-centered but still circular orbits.",
    "onFinal": true
   },
   {
    "id": "kepler",
    "name": "Johannes Kepler",
    "icon": "star",
-   "what": "German astronomer who showed planets orbit in ellipses.",
-   "who": "Kepler, using Tycho Brahe's data.",
-   "why": "Observations didn't fit circles.",
-   "outcome": "Created three laws of planetary motion (first two in 1609).",
-   "whyItMatters": "Builds on Copernicus.",
+   "what": "Astronomer who proved elliptical orbits.",
+   "who": "Used Tycho Brahe's data.",
+   "why": "Data didn't fit circles.",
+   "outcome": "Three laws of planetary motion.",
+   "whyItMatters": "Ellipses: Kepler, not Copernicus or Galileo.",
    "onFinal": true
   },
   {
    "id": "galileo",
    "name": "Galileo Galilei",
    "icon": "bulb",
-   "what": "Italian scientist who used the telescope and experiments.",
-   "who": "Galileo; opposed by the Church.",
-   "why": "He wanted to test ideas by controlled experiments.",
-   "outcome": "His 1632 Dialogue led to him being forced to recant.",
-   "whyItMatters": "Famous conflict between science and the Church.",
+   "what": "Italian scientist of experiments and the telescope.",
+   "who": "Opposed by the Church.",
+   "why": "Wanted to test ideas by experiment.",
+   "outcome": "Law of inertia; forced to recant after the 1632 Dialogue.",
+   "whyItMatters": "Telescope plus Inquisition.",
    "onFinal": true
   },
   {
    "id": "expmethod",
    "name": "Experimental method",
    "icon": "bulb",
-   "what": "The approach of testing ideas through controlled experiments.",
+   "what": "Testing ideas by controlled experiments.",
    "who": "Galileo.",
-   "why": "Pioneered to find out what actually happens.",
-   "outcome": "Became the foundation of modern science.",
-   "whyItMatters": "Key term.",
+   "why": "Find what actually happens.",
+   "outcome": "Foundation of modern science.",
+   "whyItMatters": "Galileo's method.",
    "onFinal": true
   },
   {
    "id": "newton",
    "name": "Isaac Newton",
    "icon": "star",
-   "what": "English scientist who united experiment and mathematics.",
-   "who": "Newton; Principia Mathematica.",
-   "why": "He answered how the heavens and earth follow the same laws.",
-   "outcome": "His laws of motion and gravitation dominated science until Einstein.",
-   "whyItMatters": "Most important figure.",
+   "what": "English scientist; author of the Principia.",
+   "who": "Newton.",
+   "why": "Wanted one set of laws for earth and sky.",
+   "outcome": "Laws of motion and gravitation; ruled until Einstein.",
+   "whyItMatters": "The great synthesis.",
    "onFinal": true
   },
   {
    "id": "gravity",
    "name": "Law of universal gravitation",
    "icon": "globe",
-   "what": "Newton's law that all objects in the universe attract one another.",
+   "what": "Every object attracts every other object.",
    "who": "Newton.",
-   "why": "Explained planets' orbits and falling objects.",
-   "outcome": "Gave a mathematical basis for the universe.",
-   "whyItMatters": "Key term.",
+   "why": "Explained orbits and falling objects.",
+   "outcome": "Math basis for the universe.",
+   "whyItMatters": "Newton, not Kepler.",
    "onFinal": true
   },
   {
    "id": "empiricism",
    "name": "Empiricism",
    "icon": "book",
-   "what": "Theory that knowledge comes from experience and observation, reasoning from facts to general principles.",
+   "what": "Knowledge from experience; induction from particular to general.",
    "who": "Francis Bacon.",
-   "why": "Reaction against reliance on authority and pure theory.",
-   "outcome": "Helped shape the modern scientific method.",
-   "whyItMatters": "Contrast with Descartes.",
+   "why": "Against reliance on authority.",
+   "outcome": "Half of the modern scientific method.",
+   "whyItMatters": "Bacon = induction; Descartes = deduction.",
    "onFinal": true
   },
   {
    "id": "dualism",
    "name": "Cartesian dualism",
    "icon": "brain",
-   "what": "Descartes's idea that mind and matter are separate things.",
+   "what": "Mind and matter are separate.",
    "who": "Rene Descartes.",
-   "why": "He believed God gave humans reason and that nature is matter in motion.",
-   "outcome": "Inspired a mechanistic view of the universe.",
-   "whyItMatters": "Key term.",
+   "why": "Doubt, then deduction from first principles.",
+   "outcome": "Mechanistic view of nature.",
+   "whyItMatters": "Descartes also invented analytic geometry.",
    "onFinal": true
   },
   {
    "id": "enlightenment",
    "name": "Enlightenment",
    "icon": "bulb",
-   "what": "18th-century movement applying reason to society, politics and religion.",
-   "who": "The philosophes and their audience.",
-   "why": "Inspired by the Scientific Revolution.",
-   "outcome": "Spread ideas of reason, progress and tolerance and influenced revolutions.",
-   "whyItMatters": "The big movement of the chapter.",
+   "what": "18th-century use of reason to reform society.",
+   "who": "The philosophes.",
+   "why": "Inspired by Newton and Locke.",
+   "outcome": "Spread reason, progress, tolerance.",
+   "whyItMatters": "Reform, not revolution, for most.",
    "onFinal": true
   },
   {
    "id": "rationalism",
    "name": "Rationalism",
    "icon": "brain",
-   "what": "The belief that reason is the primary source of knowledge.",
+   "what": "Reason as the main source of knowledge.",
    "who": "Enlightenment thinkers.",
    "why": "Faith in human reason.",
-   "outcome": "Shaped the Enlightenment worldview.",
-   "whyItMatters": "Key term.",
+   "outcome": "Shaped the Enlightenment.",
+   "whyItMatters": "Rousseau rejected it.",
    "onFinal": true
   },
   {
    "id": "philosophes",
    "name": "Philosophes",
    "icon": "quill",
-   "what": "French word for philosophers; the leading Enlightenment thinkers.",
+   "what": "Leading French Enlightenment thinkers.",
    "who": "Voltaire, Montesquieu, Diderot, Rousseau.",
-   "why": "Wanted to apply reason to improve society.",
-   "outcome": "Reformers, not revolutionaries; spread ideas through salons and the Encyclopedia.",
-   "whyItMatters": "Key term.",
+   "why": "Apply reason to improve society.",
+   "outcome": "Wrote for educated elites; reformers.",
+   "whyItMatters": "Not aimed at peasants.",
    "onFinal": true
   },
   {
    "id": "montesquieu",
    "name": "Montesquieu",
    "icon": "scroll",
-   "what": "French philosophe who wrote The Persian Letters (1721) and studied forms of government.",
-   "who": "Montesquieu.",
-   "why": "He wanted to understand what promotes liberty and prevents tyranny.",
-   "outcome": "Showed governments are shaped by history and geography.",
-   "whyItMatters": "Political thinker.",
-   "onFinal": false
+   "what": "French philosophe.",
+   "who": "The Persian Letters (1721).",
+   "why": "Wanted to know what protects liberty.",
+   "outcome": "Governments shaped by history and geography.",
+   "whyItMatters": "Liberty vs tyranny.",
+   "onFinal": true
   },
   {
    "id": "voltaire",
    "name": "Voltaire",
    "icon": "quill",
-   "what": "The most famous philosophe (1694-1778).",
-   "who": "Voltaire; Madame du Chatelet.",
-   "why": "He used wit against cruelty and religious intolerance.",
-   "outcome": "Reformer not revolutionary; wrote Candide.",
-   "whyItMatters": "Most representative philosophe.",
+   "what": "Most famous philosophe (1694-1778).",
+   "who": "Partner Emilie du Chatelet.",
+   "why": "Hated religious intolerance and cruelty.",
+   "outcome": "Candide mocked Leibniz.",
+   "whyItMatters": "Wit and tolerance; a reformer.",
    "onFinal": true
   },
   {
    "id": "rousseau",
    "name": "Jean-Jacques Rousseau",
    "icon": "heart",
-   "what": "Swiss-born philosophe who attacked rationalism and civilization.",
+   "what": "Philosophe who attacked reason and civilization.",
    "who": "Rousseau.",
-   "why": "He valued individual freedom and feared society corrupts.",
-   "outcome": "Idea of the 'general will' influenced the American and French Revolutions.",
-   "whyItMatters": "Foreshadowed romanticism.",
+   "why": "Feared society corrupts people.",
+   "outcome": "General will; influenced revolutions.",
+   "whyItMatters": "Foreshadowed romanticism; wanted rigid gender roles.",
    "onFinal": true
   },
   {
    "id": "salon",
    "name": "Salon",
    "icon": "castle",
-   "what": "A regular gathering in a wealthy person's drawing room to discuss ideas.",
-   "who": "Hosts such as Madame Geoffrin; writers, artists, nobles.",
-   "why": "Evolved from earlier gatherings of the precieuses.",
-   "outcome": "Spread Enlightenment ideas; elite women played a role.",
-   "whyItMatters": "Institution spreading ideas.",
+   "what": "Gatherings in a wealthy host's drawing room.",
+   "who": "Often hosted by elite women.",
+   "why": "Grew from earlier elite gatherings.",
+   "outcome": "Spread Enlightenment ideas.",
+   "whyItMatters": "Women's key role.",
    "onFinal": true
   },
   {
    "id": "publicsphere",
    "name": "Public sphere",
    "icon": "coin",
-   "what": "An idealized space where individuals discuss society, economics and politics.",
-   "who": "Educated readers, coffeehouse customers.",
-   "why": "New reading culture and newspapers.",
+   "what": "Idealized space for public debate by individuals.",
+   "who": "Readers, coffeehouse patrons.",
+   "why": "Reading revolution, newspapers.",
    "outcome": "Shaped public opinion.",
-   "whyItMatters": "Concept.",
-   "onFinal": false
+   "whyItMatters": "A concept, not a building.",
+   "onFinal": true
   },
   {
    "id": "rococo",
    "name": "Rococo",
    "icon": "star",
-   "what": "An art style of soft pastels, ornate interiors and sentimental scenes.",
+   "what": "Style of pastels and ornate interiors.",
    "who": "Elite women patrons.",
-   "why": "Taste of salon society.",
+   "why": "Salon society's taste.",
    "outcome": "Dominated 18th-century taste.",
-   "whyItMatters": "Art style.",
-   "onFinal": false
+   "whyItMatters": "Soft and ornate, unlike baroque drama.",
+   "onFinal": true
   },
   {
    "id": "encyclopedia",
    "name": "The Encyclopedia",
    "icon": "book",
-   "what": "A huge Enlightenment reference work (1751-1772) with 72,000 articles.",
+   "what": "Enlightenment reference work (1751-1772).",
    "who": "Diderot and d'Alembert.",
-   "why": "To spread knowledge and reason.",
-   "outcome": "Survived opposition from the French government and the Church.",
+   "why": "Spread knowledge and reason.",
+   "outcome": "72,000 articles; survived government and Church opposition.",
    "whyItMatters": "Symbol of the Enlightenment.",
    "onFinal": true
   },
@@ -356,488 +342,600 @@
    "id": "enlabs",
    "name": "Enlightened absolutism",
    "icon": "crown",
-   "what": "Rule by absolute monarchs who adopted Enlightenment ideas to strengthen the state.",
+   "what": "Absolute rulers using Enlightenment ideas.",
    "who": "Frederick the Great, Catherine the Great, Joseph II.",
-   "why": "Wanted efficient, rational states.",
-   "outcome": "Combined state-building with reform; limits when nobles' power was threatened.",
-   "whyItMatters": "Key term.",
+   "why": "Efficient, rational states.",
+   "outcome": "Reforms stopped where nobles' power was threatened.",
+   "whyItMatters": "Stronger state, not limited power.",
    "onFinal": true
   },
   {
    "id": "cameralism",
    "name": "Cameralism",
    "icon": "scroll",
-   "what": "German approach to managing the state's resources rationally.",
-   "who": "German rulers such as Frederick the Great.",
-   "why": "Shared the Enlightenment's rationality and utilitarianism.",
-   "outcome": "Shaped Prussian state-building.",
-   "whyItMatters": "Key term.",
-   "onFinal": false
+   "what": "German rational management of state resources.",
+   "who": "Frederick the Great.",
+   "why": "Rational, useful government.",
+   "outcome": "Shaped Prussia.",
+   "whyItMatters": "German, not French.",
+   "onFinal": true
   },
   {
    "id": "haskalah",
    "name": "Haskalah",
    "icon": "book",
-   "what": "The Jewish Enlightenment movement.",
-   "who": "Moses Mendelssohn and Jewish thinkers.",
-   "why": "Wanted to blend Jewish life with modern reason.",
-   "outcome": "Loosened rabbinic controls and increased contact with Christians.",
-   "whyItMatters": "Key term.",
+   "what": "The Jewish Enlightenment.",
+   "who": "Moses Mendelssohn.",
+   "why": "Blend Jewish life with reason.",
+   "outcome": "More contact with Christian society.",
+   "whyItMatters": "Jewish, not Protestant, reform.",
    "onFinal": true
   },
   {
    "id": "mendelssohn",
    "name": "Moses Mendelssohn",
    "icon": "quill",
-   "what": "Prussian Jewish philosopher (1729-1786), leader of the Haskalah.",
-   "who": "Mendelssohn.",
-   "why": "Believed reason complements religion.",
-   "outcome": "Built a bridge from the ghetto to the wider culture.",
-   "whyItMatters": "Leader.",
-   "onFinal": false
+   "what": "Prussian Jewish philosopher (1729-1786).",
+   "who": "Leader of the Haskalah.",
+   "why": "Reason complements religion.",
+   "outcome": "Bridge from the ghetto.",
+   "whyItMatters": "Reason strengthens faith.",
+   "onFinal": true
   }
  ],
  "questions": [
   {
    "type": "mc",
    "topic": "sci",
-   "prompt": "Before the Scientific Revolution, what did most Europeans believe about the universe?",
+   "prompt": "Before about 1540, most Europeans pictured the universe as",
    "options": [
-    "The earth was moving",
-    "The sun was at the center",
-    "The earth was at the center, with the sun and planets moving around it",
-    "The universe was infinite and empty"
+    "a motionless earth at the center, with planets moving in ellipses",
+    "a motionless sun at the center, with planets moving in circles",
+    "a moving earth circling a sun fixed at the center of the stars",
+    "a motionless earth at the center, with bodies moving in circles"
    ],
-   "answer": 2,
-   "explanation": "This view came from Aristotle and Ptolemy.",
+   "answer": 3,
+   "explanation": "The Aristotle-Ptolemy model: earth fixed at the center, perfect circles.",
    "id": "c16q1"
   },
   {
    "type": "mc",
    "topic": "sci",
-   "prompt": "What did people who studied nature call themselves?",
+   "prompt": "Before the Scientific Revolution, people who studied nature called themselves",
    "options": [
-    "Theologians",
-    "Scientists",
-    "Natural philosophers",
-    "Alchemists"
+    "empiricists and rationalists",
+    "philosophes",
+    "natural philosophers",
+    "cameralists"
    ],
    "answer": 2,
-   "explanation": "The word 'scientist' came later.",
+   "explanation": "Philosophes came later, in the Enlightenment.",
    "id": "c16q2"
   },
   {
    "type": "mc",
    "topic": "sci",
-   "prompt": "How did early modern natural philosophers differ from medieval scholars?",
+   "prompt": "How did the Renaissance help bring about the Scientific Revolution?",
    "options": [
-    "They relied on the Bible only",
-    "They ignored nature",
-    "They performed experiments and used complex mathematics",
-    "They relied on classical authors"
+    "It replaced the Church with scientific academies",
+    "It proved the earth orbited the sun",
+    "It banned Aristotle from the universities",
+    "It revived ancient texts and funded research"
    ],
-   "answer": 2,
-   "explanation": "Medieval scholars looked to authoritative texts.",
+   "answer": 3,
+   "explanation": "It also encouraged realism in art.",
    "id": "c16q3"
   },
   {
    "type": "mc",
    "topic": "sci",
-   "prompt": "Which Renaissance trend helped scientific progress?",
+   "prompt": "Whose ideas, adapted to Christian theology, dominated thinking about nature before 1540?",
    "options": [
-    "The decline of universities",
-    "Patrons funding investigations and artists' turn toward realism",
-    "Religious wars",
-    "The Black Death"
+    "Copernicus and his student Kepler",
+    "Aristotle and Ptolemy",
+    "Plato and Galileo",
+    "Bacon and Descartes"
    ],
    "answer": 1,
-   "explanation": "The Renaissance supported inquiry and observation.",
+   "explanation": "Aristotle's physics plus Ptolemy's astronomy.",
    "id": "c16q4"
   },
   {
    "type": "mc",
    "topic": "coper",
-   "prompt": "What is the Copernican hypothesis?",
+   "prompt": "What did Copernicus propose?",
    "options": [
-    "The sun is the center of the universe and the earth moves around it",
-    "The planets are fixed",
-    "The earth is the center",
-    "The universe is a machine"
+    "Planets orbit the sun in ellipses, not circles",
+    "All objects in the universe attract one another",
+    "The sun is at the center, and the earth orbits it",
+    "The earth is at the center, and the sun orbits it yearly"
    ],
-   "answer": 0,
-   "explanation": "Published in 1543 in On the Revolutions of the Heavenly Spheres.",
+   "answer": 2,
+   "explanation": "Ellipses = Kepler; gravitation = Newton.",
    "id": "c16q5"
   },
   {
    "type": "mc",
    "topic": "coper",
-   "prompt": "When did the Catholic Church officially declare the Copernican hypothesis false?",
+   "prompt": "Kepler's key discovery was that",
    "options": [
-    "1700",
-    "1543",
-    "1616",
-    "1517"
+    "the earth is at the center",
+    "planets move in ellipses",
+    "Jupiter has moons",
+    "planets move in perfect circles"
    ],
-   "answer": 2,
-   "explanation": "It had drawn little attention at first.",
+   "answer": 1,
+   "explanation": "Jupiter's moons = Galileo.",
    "id": "c16q6"
   },
   {
    "type": "mc",
    "topic": "coper",
-   "prompt": "What did Kepler discover about planetary orbits?",
+   "prompt": "Whose observations did Kepler use to prove his laws?",
    "options": [
-    "They are squares",
-    "They are straight lines",
-    "They are ellipses, not circles",
-    "They are random"
+    "Copernicus's own sky charts",
+    "Ptolemy's",
+    "Galileo's",
+    "Tycho Brahe's"
    ],
-   "answer": 2,
-   "explanation": "He formulated three laws of planetary motion.",
+   "answer": 3,
+   "explanation": "Brahe collected precise data; Kepler, his assistant, drew the conclusions.",
    "id": "c16q7"
   },
   {
    "type": "mc",
    "topic": "coper",
-   "prompt": "Whose precise observations did Kepler use?",
+   "prompt": "When did the Catholic Church officially declare Copernicus's theory false?",
    "options": [
-    "Galileo",
-    "Copernicus",
-    "Newton",
-    "Tycho Brahe"
+    "1632, the year of Galileo's Dialogue",
+    "1616, long after it was published",
+    "1687, when Newton's Principia appeared",
+    "1543, the year it was published"
    ],
-   "answer": 3,
-   "explanation": "Brahe worked under Rudolph II in Prague.",
+   "answer": 1,
+   "explanation": "Copernicus published in 1543; the Church acted in 1616.",
    "id": "c16q8"
   },
   {
    "type": "match",
    "topic": "coper",
-   "prompt": "Match each astronomer with his contribution:",
+   "prompt": "Match each scientist to his contribution:",
    "pairs": [
     [
      "Copernicus",
-     "Sun-centered hypothesis"
-    ],
-    [
-     "Tycho Brahe",
-     "Precise observations of the heavens"
+     "Sun-centered universe"
     ],
     [
      "Kepler",
-     "Planets move in ellipses"
+     "Elliptical orbits"
     ],
     [
      "Galileo",
-     "Telescope observations supporting Copernicus"
+     "Law of inertia and the telescope"
+    ],
+    [
+     "Newton",
+     "Universal gravitation"
     ]
    ],
-   "explanation": "These scientists built on each other's work.",
+   "explanation": "The four giants are easy to mix up.",
    "id": "c16q9"
   },
   {
    "type": "mc",
-   "topic": "gal",
-   "prompt": "What was Galileo's experimental method?",
+   "topic": "coper",
+   "prompt": "Which statement about Tycho Brahe is accurate?",
    "options": [
-    "Praying",
-    "Conducting controlled experiments to see what actually happens",
-    "Using only mathematics",
-    "Reading Aristotle"
+    "He was forced by the Inquisition to recant",
+    "He gathered precise data but drew no big conclusion",
+    "He proved that planets move in ellipses",
+    "He published the sun-centered theory in 1543"
    ],
    "answer": 1,
-   "explanation": "He did not just speculate.",
+   "explanation": "Kepler used Brahe's data.",
    "id": "c16q10"
   },
   {
    "type": "mc",
-   "topic": "gal",
-   "prompt": "What did Galileo's telescope reveal?",
+   "topic": "coper",
+   "prompt": "What was the main difference between Copernicus's and Kepler's models?",
    "options": [
-    "Evidence for Ptolemy",
-    "Evidence supporting the Copernican theory",
-    "New oceans",
-    "The earth's shape"
+    "Kepler put the earth back at the motionless center of the universe",
+    "Kepler proved Copernicus wrong about the sun",
+    "Kepler replaced Copernicus's circular orbits with ellipses",
+    "Kepler added gravity to explain why planets move"
    ],
-   "answer": 1,
-   "explanation": "He observed features like mountains on the moon.",
+   "answer": 2,
+   "explanation": "Both were sun-centered; Kepler dropped perfect circles.",
    "id": "c16q11"
   },
   {
    "type": "mc",
    "topic": "gal",
-   "prompt": "What happened to Galileo after his 1632 Dialogue?",
+   "prompt": "Galileo's experimental method meant",
    "options": [
-    "He moved to England",
-    "He was forced to recant his Copernican views",
-    "He was executed",
-    "He was made a cardinal"
+    "doubting everything and reasoning from first principles",
+    "running controlled experiments to see what happens",
+    "relying on ancient authorities like Aristotle",
+    "gathering many facts and reasoning to general rules"
    ],
    "answer": 1,
-   "explanation": "Threatened by the Inquisition, he recanted.",
+   "explanation": "Fact-gathering = Bacon; doubt and deduction = Descartes.",
    "id": "c16q12"
   },
   {
    "type": "mc",
    "topic": "gal",
-   "prompt": "What is the law of inertia?",
+   "prompt": "Which law did Galileo formulate?",
    "options": [
-    "The earth stands still",
-    "Heat rises",
-    "Objects fall equally",
-    "A body in motion stays in motion unless acted on"
+    "The law of universal gravitation",
+    "The law of inertia",
+    "The law of supply and demand",
+    "The three laws of planetary motion"
    ],
-   "answer": 3,
-   "explanation": "Galileo formulated it.",
+   "answer": 1,
+   "explanation": "Gravitation = Newton; planetary motion = Kepler.",
    "id": "c16q13"
   },
   {
    "type": "mc",
-   "topic": "new",
-   "prompt": "What is the law of universal gravitation?",
+   "topic": "gal",
+   "prompt": "Which observation through Galileo's telescope supported Copernicus?",
    "options": [
-    "Only the earth attracts objects",
-    "Gravity is magic",
-    "All objects in the universe attract one another",
-    "Planets repel each other"
+    "Moons orbiting Jupiter",
+    "Comets orbiting the sun",
+    "The earth's spin on its axis",
+    "Planets moving in ellipses"
    ],
-   "answer": 2,
-   "explanation": "Newton explained both earth and sky with the same law.",
+   "answer": 0,
+   "explanation": "He also saw mountains on the moon.",
    "id": "c16q14"
   },
   {
    "type": "mc",
-   "topic": "new",
-   "prompt": "What was the title of Newton's great work?",
+   "topic": "gal",
+   "prompt": "Why did the Church act against Galileo?",
    "options": [
-    "Leviathan",
-    "Novum Organum",
-    "Candide",
-    "Principia Mathematica"
+    "His 1632 Dialogue openly supported the sun-centered system",
+    "He published Copernicus's book after its ban",
+    "He sided publicly with the Protestant reformers in the German states",
+    "He denied that God created the universe"
    ],
-   "answer": 3,
-   "explanation": "It laid down three laws of motion.",
+   "answer": 0,
+   "explanation": "Under threat from the Inquisition, he recanted.",
    "id": "c16q15"
   },
   {
    "type": "mc",
-   "topic": "new",
-   "prompt": "How long did Newton's synthesis dominate science?",
+   "topic": "gal",
+   "prompt": "What happened to Galileo after the Inquisition's trial?",
    "options": [
-    "Until Galileo",
-    "Until 1700",
-    "Until Darwin",
-    "Until Einstein in the twentieth century"
+    "He fled to Protestant England",
+    "He was named to the Royal Society",
+    "He was burned at the stake as a heretic in Rome",
+    "He was forced to recant his Copernican views"
    ],
    "answer": 3,
-   "explanation": "It was considered the last word for centuries.",
+   "explanation": "He renounced and cursed his 'errors'.",
    "id": "c16q16"
   },
   {
    "type": "mc",
-   "topic": "new",
-   "prompt": "What was Newton also fascinated by besides physics?",
+   "topic": "gal",
+   "prompt": "Galileo is linked most closely to which method?",
    "options": [
-    "Astrology only",
-    "Alchemy",
-    "Painting",
-    "Chemistry only"
+    "Ancient authority",
+    "Induction from collected facts",
+    "Deduction from first principles",
+    "Experiment"
    ],
-   "answer": 1,
-   "explanation": "He wrote encoded alchemy journals.",
+   "answer": 3,
+   "explanation": "Bacon = induction; Descartes = deduction.",
    "id": "c16q17"
   },
   {
    "type": "mc",
-   "topic": "meth",
-   "prompt": "What is empiricism?",
+   "topic": "new",
+   "prompt": "What was Newton's great achievement?",
    "options": [
-    "Knowledge from pure reason only",
-    "Knowledge from experience and observation, reasoning from specific facts",
-    "Knowledge from kings",
-    "Knowledge from the Bible"
+    "A telescope showing mountains on the moon",
+    "Proof that planets move in ellipses using Brahe's data",
+    "One set of mathematical laws for both earth and heavens",
+    "A method of doubting everything and reasoning deductively"
    ],
-   "answer": 1,
-   "explanation": "Francis Bacon championed it.",
+   "answer": 2,
+   "explanation": "The Principia: laws of motion plus universal gravitation.",
    "id": "c16q18"
   },
   {
    "type": "mc",
-   "topic": "meth",
-   "prompt": "What kind of reasoning did Descartes favor?",
+   "topic": "new",
+   "prompt": "Newton's law of universal gravitation states that",
    "options": [
-    "Faith",
-    "Observation only",
-    "Inductive experiments only",
-    "Deductive mathematical reasoning"
+    "every object attracts every other object",
+    "planets move in ellipses around the sun",
+    "only the sun attracts the planets",
+    "heavy objects fall faster than light ones"
    ],
-   "answer": 3,
-   "explanation": "He also invented analytic geometry.",
+   "answer": 0,
+   "explanation": "Ellipses were Kepler's discovery.",
    "id": "c16q19"
   },
   {
    "type": "mc",
-   "topic": "meth",
-   "prompt": "What is Cartesian dualism?",
+   "topic": "new",
+   "prompt": "How long did Newton's system dominate science?",
    "options": [
-    "Two types of government",
-    "The union of church and state",
-    "The separation of mind and matter",
-    "A belief in two gods"
+    "Until Darwin and evolution in the nineteenth century",
+    "Until the Encyclopedia in 1751",
+    "Until Kepler revised it in 1609",
+    "Until Einstein in the twentieth century"
    ],
-   "answer": 2,
-   "explanation": "Matter is a machine in motion.",
+   "answer": 3,
+   "explanation": "Kepler came before Newton.",
    "id": "c16q20"
   },
   {
    "type": "mc",
-   "topic": "meth",
-   "prompt": "How did the modern scientific method develop?",
+   "topic": "new",
+   "prompt": "Newton combined which two approaches?",
    "options": [
-    "By combining Bacon's experiments and Descartes's math reasoning",
-    "From Aristotle alone",
-    "From magic",
-    "From the Church"
+    "Induction and ancient authority",
+    "Observation and astrology",
+    "Experiment and mathematics",
+    "Faith and alchemy only"
    ],
-   "answer": 0,
-   "explanation": "Neither approach alone was sufficient.",
+   "answer": 2,
+   "explanation": "He was also religious and interested in alchemy, but his science united experiment with math.",
    "id": "c16q21"
   },
   {
-   "type": "match",
-   "topic": "meth",
-   "prompt": "Match each thinker with his approach:",
-   "pairs": [
-    [
-     "Francis Bacon",
-     "Inductive empiricism"
-    ],
-    [
-     "Rene Descartes",
-     "Deductive reasoning and dualism"
-    ],
-    [
-     "John Locke",
-     "All ideas come from experience"
-    ],
-    [
-     "William Harvey",
-     "Showed the heart pumps blood in circulation"
-    ]
+   "type": "mc",
+   "topic": "new",
+   "prompt": "What is the name of Newton's great work?",
+   "options": [
+    "Dialogue on the Two Chief Systems",
+    "On the Revolutions of the Heavenly Spheres",
+    "Principia Mathematica",
+    "Essay Concerning Human Understanding"
    ],
-   "explanation": "Different approaches shaped science and philosophy.",
+   "answer": 2,
+   "explanation": "The others are Galileo's, Copernicus's and Locke's.",
    "id": "c16q22"
   },
   {
    "type": "mc",
-   "topic": "phil",
-   "prompt": "Who were the philosophes?",
+   "topic": "meth",
+   "prompt": "Francis Bacon argued that knowledge should be built by",
    "options": [
-    "Greek philosophers",
-    "German princes",
-    "Leading Enlightenment thinkers, centered in France",
-    "Catholic priests"
+    "collecting facts and reasoning from particular to general",
+    "doubting everything and then reasoning from first principles",
+    "studying ancient authorities like Aristotle",
+    "running controlled experiments on falling objects"
    ],
-   "answer": 2,
-   "explanation": "They applied reason to society.",
+   "answer": 0,
+   "explanation": "Bacon = empiricism and induction.",
    "id": "c16q23"
   },
   {
    "type": "mc",
-   "topic": "phil",
-   "prompt": "What did John Locke argue in his Essay Concerning Human Understanding?",
+   "topic": "meth",
+   "prompt": "Descartes's method began with",
    "options": [
-    "Reason is useless",
-    "People have inborn ideas",
-    "All ideas come from experience",
-    "The king is divine"
+    "doubt, then induction from many observations",
+    "faith, then deduction from scripture",
+    "doubt, then deduction from basic principles",
+    "observation, then experiments with a telescope"
    ],
    "answer": 2,
-   "explanation": "It was a dominant inspiration of the Enlightenment.",
+   "explanation": "Descartes reasoned deductively.",
    "id": "c16q24"
   },
   {
    "type": "mc",
-   "topic": "phil",
-   "prompt": "What did Voltaire especially hate?",
+   "topic": "meth",
+   "prompt": "Cartesian dualism divides reality into",
    "options": [
-    "Newton",
-    "Science",
-    "Reading",
-    "Religious intolerance"
+    "faith and reason",
+    "earth and heavens",
+    "nobles and commoners",
+    "mind and matter"
    ],
    "answer": 3,
-   "explanation": "He saw it leading to fanaticism.",
+   "explanation": "Matter is a machine in motion; mind is separate.",
    "id": "c16q25"
   },
   {
    "type": "mc",
-   "topic": "phil",
-   "prompt": "Which Voltaire work mocked Leibniz's optimism?",
+   "topic": "meth",
+   "prompt": "How does the modern scientific method relate to Bacon and Descartes?",
    "options": [
-    "The Encyclopedia",
-    "Candide",
-    "The Social Contract",
-    "The Persian Letters"
+    "It follows Bacon and rejects all of Descartes's mathematics",
+    "It combines Bacon's induction with Descartes's deduction",
+    "It follows Descartes and rejects experiments",
+    "It replaces both with Aristotle's logic"
    ],
    "answer": 1,
-   "explanation": "It mocked the idea of 'the best of all possible worlds.'",
+   "explanation": "Each alone had flaws.",
    "id": "c16q26"
   },
   {
-   "type": "mc",
-   "topic": "phil",
-   "prompt": "How did Rousseau differ from other Enlightenment thinkers?",
-   "options": [
-    "He was a scientist",
-    "He supported absolutism",
-    "He attacked rationalism and civilization as destroying the individual",
-    "He loved reason most"
+   "type": "match",
+   "topic": "meth",
+   "prompt": "Match each thinker to his approach or idea:",
+   "pairs": [
+    [
+     "Francis Bacon",
+     "Induction from collected facts"
+    ],
+    [
+     "Rene Descartes",
+     "Deduction starting from doubt"
+    ],
+    [
+     "Galileo",
+     "Controlled experiments"
+    ],
+    [
+     "John Locke",
+     "All ideas come from experience"
+    ]
    ],
-   "answer": 2,
-   "explanation": "His 'general will' influenced revolutions.",
+   "explanation": "Four approaches to knowledge.",
    "id": "c16q27"
   },
   {
    "type": "mc",
-   "topic": "phil",
-   "prompt": "What did Montesquieu study?",
+   "topic": "meth",
+   "prompt": "Which discovery belongs to William Harvey?",
    "options": [
-    "How history and geography shape forms of government and what protects liberty",
-    "The circulation of blood",
-    "The movement of planets",
-    "Algebra"
+    "Analytic geometry",
+    "The heart pumps blood in circulation",
+    "The structure of human anatomy in 1543",
+    "The law of inertia"
    ],
-   "answer": 0,
-   "explanation": "He wrote The Persian Letters (1721).",
+   "answer": 1,
+   "explanation": "Anatomy = Vesalius; inertia = Galileo; analytic geometry = Descartes.",
    "id": "c16q28"
   },
   {
    "type": "mc",
-   "topic": "phil",
-   "prompt": "Who translated Newton's Principia into French?",
+   "topic": "meth",
+   "prompt": "Descartes is also credited with inventing",
    "options": [
-    "Voltaire",
-    "Madame du Chatelet",
-    "Diderot",
-    "Rousseau"
+    "analytic geometry",
+    "the law of inertia",
+    "the telescope",
+    "the Royal Society"
+   ],
+   "answer": 0,
+   "explanation": "He was a mathematician.",
+   "id": "c16q29"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "According to Locke's Essay Concerning Human Understanding, ideas come from",
+   "options": [
+    "experience and sensory impressions",
+    "deduction from first principles about God",
+    "inborn ideas placed by God",
+    "the general will of the people"
+   ],
+   "answer": 0,
+   "explanation": "Locke rejected inborn ideas.",
+   "id": "c16q30"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "The Enlightenment's two great inspirations were",
+   "options": [
+    "Copernicus's book and the Encyclopedia",
+    "Newton's Principia and Rousseau's general will",
+    "Descartes's dualism and Voltaire's Candide",
+    "Newton's Principia and Locke's Essay"
+   ],
+   "answer": 3,
+   "explanation": "Both showed reason and experience could explain the world.",
+   "id": "c16q31"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "Which best describes most philosophes?",
+   "options": [
+    "Reformers writing for peasants and laborers",
+    "Revolutionaries writing for peasants",
+    "Reformers writing for educated elites",
+    "Revolutionaries writing for kings"
+   ],
+   "answer": 2,
+   "explanation": "Reformers, not revolutionaries; aimed at the Republic of Letters.",
+   "id": "c16q32"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "Montesquieu is best known for studying",
+   "options": [
+    "how wit could defeat religious intolerance",
+    "what conditions protect liberty and prevent tyranny",
+    "how reason can strengthen Jewish faith",
+    "how the general will of the people should guide government"
    ],
    "answer": 1,
-   "explanation": "She was Voltaire's companion and a scientist.",
-   "id": "c16q29"
+   "explanation": "General will = Rousseau; wit = Voltaire; reason and faith = Mendelssohn.",
+   "id": "c16q33"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "What was Voltaire's chief target?",
+   "options": [
+    "Absolute monarchy in all of its forms",
+    "Reason and civilization",
+    "The Copernican hypothesis",
+    "Religious intolerance and cruelty"
+   ],
+   "answer": 3,
+   "explanation": "Rousseau attacked reason and civilization.",
+   "id": "c16q34"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "Which philosophe attacked rationalism and civilization as corrupting?",
+   "options": [
+    "Diderot",
+    "Rousseau",
+    "Montesquieu",
+    "Voltaire"
+   ],
+   "answer": 1,
+   "explanation": "Rousseau foreshadowed romanticism.",
+   "id": "c16q35"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "Rousseau's idea of the general will most influenced",
+   "options": [
+    "the Scientific Revolution and Newton",
+    "the partition of Poland",
+    "the American and French Revolutions",
+    "the Haskalah"
+   ],
+   "answer": 2,
+   "explanation": "It became a revolutionary idea.",
+   "id": "c16q36"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "Voltaire's Candide mocked which idea?",
+   "options": [
+    "Newton's law of universal gravitation",
+    "Locke's idea of experience",
+    "Rousseau's general will",
+    "Leibniz's 'best of all possible worlds'"
+   ],
+   "answer": 3,
+   "explanation": "Candide satirized optimism.",
+   "id": "c16q37"
   },
   {
    "type": "match",
    "topic": "phil",
-   "prompt": "Match each philosophe with a work or idea:",
+   "prompt": "Match each philosophe to the right work or idea:",
    "pairs": [
-    [
-     "Voltaire",
-     "Candide"
-    ],
     [
      "Montesquieu",
      "The Persian Letters"
+    ],
+    [
+     "Voltaire",
+     "Candide"
     ],
     [
      "Rousseau",
@@ -848,478 +946,338 @@
      "The Encyclopedia"
     ]
    ],
-   "explanation": "These are key Enlightenment names.",
-   "id": "c16q30"
+   "explanation": "Classic matching set.",
+   "id": "c16q38"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "Who translated Newton's Principia into French?",
+   "options": [
+    "Madame Geoffrin",
+    "Emilie du Chatelet",
+    "Catherine the Great",
+    "Maria Theresa"
+   ],
+   "answer": 1,
+   "explanation": "Voltaire's companion.",
+   "id": "c16q39"
+  },
+  {
+   "type": "mc",
+   "topic": "phil",
+   "prompt": "What were Rousseau's views on women?",
+   "options": [
+    "He wanted rigid separate gender roles",
+    "He ignored women entirely in his writing",
+    "He demanded equal education for women",
+    "He wanted women to host salons"
+   ],
+   "answer": 0,
+   "explanation": "His ideas on gender were conservative.",
+   "id": "c16q40"
   },
   {
    "type": "mc",
    "topic": "inst",
    "prompt": "What was a salon?",
    "options": [
-    "A court",
-    "A university",
-    "A coffee shop",
-    "A regular gathering in a wealthy person's drawing room to discuss ideas"
+    "A Paris printing shop that secretly published the Encyclopedia",
+    "A royal academy of sciences",
+    "A coffeehouse open to any paying customer",
+    "A regular gathering in a wealthy host's drawing room"
    ],
    "answer": 3,
-   "explanation": "Elite women often hosted them.",
-   "id": "c16q31"
+   "explanation": "Salons were often hosted by women.",
+   "id": "c16q41"
   },
   {
    "type": "mc",
    "topic": "inst",
-   "prompt": "What was the Encyclopedia?",
+   "prompt": "Who edited the Encyclopedia?",
    "options": [
-    "A law code",
-    "A novel",
-    "A Bible",
-    "A huge reference work with 72,000 articles published 1751-1772"
-   ],
-   "answer": 3,
-   "explanation": "Edited by Diderot and d'Alembert.",
-   "id": "c16q32"
-  },
-  {
-   "type": "mc",
-   "topic": "inst",
-   "prompt": "What was the public sphere?",
-   "options": [
-    "A royal court",
-    "A church",
-    "A battlefield",
-    "An idealized space where individuals discussed society and politics"
-   ],
-   "answer": 3,
-   "explanation": "Coffeehouses and the press helped create it.",
-   "id": "c16q33"
-  },
-  {
-   "type": "mc",
-   "topic": "inst",
-   "prompt": "Which art style did elite women favor?",
-   "options": [
-    "Gothic",
-    "Romanesque",
-    "Baroque",
-    "Rococo"
-   ],
-   "answer": 3,
-   "explanation": "Soft pastels and ornate interiors.",
-   "id": "c16q34"
-  },
-  {
-   "type": "mc",
-   "topic": "abs",
-   "prompt": "What is enlightened absolutism?",
-   "options": [
-    "A republic",
-    "Absolute rule combined with Enlightenment-inspired reforms",
-    "Rule by parliament",
-    "Rule by philosophers"
+    "Locke and Newton",
+    "Diderot and d'Alembert",
+    "Voltaire and Rousseau",
+    "Montesquieu and Diderot"
    ],
    "answer": 1,
-   "explanation": "Rulers wanted strong, efficient states.",
-   "id": "c16q35"
+   "explanation": "Published 1751-1772.",
+   "id": "c16q42"
   },
   {
    "type": "mc",
-   "topic": "abs",
-   "prompt": "Which ruler invaded Silesia in 1740?",
+   "topic": "inst",
+   "prompt": "Who opposed the Encyclopedia?",
    "options": [
-    "Frederick the Great of Prussia",
-    "Joseph II",
-    "Catherine the Great",
-    "Louis XV"
-   ],
-   "answer": 0,
-   "explanation": "It began the War of the Austrian Succession.",
-   "id": "c16q36"
-  },
-  {
-   "type": "mc",
-   "topic": "abs",
-   "prompt": "What event made Catherine the Great stop her reforms?",
-   "options": [
-    "The French Revolution",
-    "Pugachev's rebellion",
-    "The partition of Poland",
-    "The Seven Years' War"
-   ],
-   "answer": 1,
-   "explanation": "After 1775 she gave nobles control of serfs.",
-   "id": "c16q37"
-  },
-  {
-   "type": "mc",
-   "topic": "abs",
-   "prompt": "What was the partition of Poland?",
-   "options": [
-    "Poland divided itself",
-    "Poland won independence",
-    "Russia, Prussia and Austria divided Poland in 1772, 1793 and 1795",
-    "France took Poland"
+    "The philosophes and the salons",
+    "The Royal Society",
+    "The French government and the Catholic Church",
+    "Frederick the Great and Catherine the Great of Russia"
    ],
    "answer": 2,
-   "explanation": "Poland ceased to exist.",
-   "id": "c16q38"
+   "explanation": "It survived their resistance.",
+   "id": "c16q43"
+  },
+  {
+   "type": "mc",
+   "topic": "inst",
+   "prompt": "The public sphere was",
+   "options": [
+    "a salon open only to noblewomen",
+    "a royal council of philosophes that set Enlightenment policy",
+    "a German system of state management",
+    "an idealized space where individuals debated public issues"
+   ],
+   "answer": 3,
+   "explanation": "Cameralism was the German system.",
+   "id": "c16q44"
+  },
+  {
+   "type": "mc",
+   "topic": "inst",
+   "prompt": "What role did elite women play in the Enlightenment?",
+   "options": [
+    "They wrote most of the Encyclopedia's articles themselves",
+    "They led the Inquisition's trials",
+    "They hosted salons and shaped rococo taste",
+    "They ran the Royal Society"
+   ],
+   "answer": 2,
+   "explanation": "Salons and rococo reflected women's influence.",
+   "id": "c16q45"
+  },
+  {
+   "type": "mc",
+   "topic": "inst",
+   "prompt": "The rococo style is best described as",
+   "options": [
+    "soft pastels and ornate interiors",
+    "grand drama and bold contrasts",
+    "plain, simple classical forms",
+    "dark, realistic scenes of peasants at work"
+   ],
+   "answer": 0,
+   "explanation": "Rococo was soft and elegant.",
+   "id": "c16q46"
+  },
+  {
+   "type": "match",
+   "topic": "inst",
+   "prompt": "Match each institution to its description:",
+   "pairs": [
+    [
+     "Salon",
+     "Drawing-room gathering, often hosted by women"
+    ],
+    [
+     "Coffeehouse",
+     "Public place to share news"
+    ],
+    [
+     "Encyclopedia",
+     "72,000-article reference work"
+    ],
+    [
+     "Royal Society",
+     "English scientific society"
+    ]
+   ],
+   "explanation": "How ideas spread.",
+   "id": "c16q47"
   },
   {
    "type": "mc",
    "topic": "abs",
-   "prompt": "Which monarch ruled Austria alone from 1780 and pushed change from above?",
+   "prompt": "Enlightened absolutism meant that rulers",
    "options": [
-    "Maria Theresa",
-    "Joseph II",
-    "Frederick II",
-    "Peter I"
+    "shared real power with elected national assemblies",
+    "used Enlightenment ideas to strengthen their own states",
+    "freed all serfs to follow reason",
+    "gave up power to the philosophes"
    ],
    "answer": 1,
-   "explanation": "He was coregent from 1765.",
-   "id": "c16q39"
+   "explanation": "They kept absolute power.",
+   "id": "c16q48"
+  },
+  {
+   "type": "mc",
+   "topic": "abs",
+   "prompt": "What was Frederick the Great's position on serfdom?",
+   "options": [
+    "He condemned it in theory but did not end it",
+    "He ignored the issue completely",
+    "He abolished it across Prussia",
+    "He extended it after a frightening peasant revolt"
+   ],
+   "answer": 0,
+   "explanation": "Catherine extended serfdom after Pugachev.",
+   "id": "c16q49"
+  },
+  {
+   "type": "mc",
+   "topic": "abs",
+   "prompt": "Why did Catherine the Great tighten serfdom after 1775?",
+   "options": [
+    "Her nobles had rebelled in Moscow",
+    "The philosophes urged her to",
+    "Pugachev's peasant rebellion frightened her",
+    "Prussia demanded it as part of the partition of Poland"
+   ],
+   "answer": 2,
+   "explanation": "She gave nobles total control of serfs.",
+   "id": "c16q50"
+  },
+  {
+   "type": "mc",
+   "topic": "abs",
+   "prompt": "Which states partitioned Poland?",
+   "options": [
+    "Russia, Austria and the Ottomans",
+    "Russia, Prussia and Sweden",
+    "Prussia, Austria and France",
+    "Russia, Prussia and Austria"
+   ],
+   "answer": 3,
+   "explanation": "Three partitions: 1772, 1793, 1795.",
+   "id": "c16q51"
+  },
+  {
+   "type": "mc",
+   "topic": "abs",
+   "prompt": "Cameralism was",
+   "options": [
+    "Descartes's method of deduction",
+    "a French style of salon conversation",
+    "a German approach to managing state resources rationally",
+    "a Russian law that bound serfs to the nobles for life"
+   ],
+   "answer": 2,
+   "explanation": "Frederick drew on cameralism.",
+   "id": "c16q52"
+  },
+  {
+   "type": "mc",
+   "topic": "abs",
+   "prompt": "Which territory did Frederick the Great seize from Maria Theresa?",
+   "options": [
+    "Poland",
+    "Hungary and Croatia",
+    "Bohemia",
+    "Silesia"
+   ],
+   "answer": 3,
+   "explanation": "He invaded in 1740.",
+   "id": "c16q53"
   },
   {
    "type": "match",
    "topic": "abs",
-   "prompt": "Match each enlightened ruler with an event:",
+   "prompt": "Match each ruler to a key action:",
    "pairs": [
     [
      "Frederick the Great",
-     "Invaded Silesia"
+     "Seized Silesia"
     ],
     [
      "Catherine the Great",
-     "Faced Pugachev's rebellion"
+     "Created the Pale of Settlement"
     ],
     [
      "Joseph II",
-     "Pushed reforms in Austria"
+     "Radical reforms from above"
     ],
     [
      "Maria Theresa",
      "Lost Silesia to Prussia"
     ]
    ],
-   "explanation": "They shaped enlightened absolutism.",
-   "id": "c16q40"
+   "explanation": "Enlightened absolutists and their rivals.",
+   "id": "c16q54"
+  },
+  {
+   "type": "mc",
+   "topic": "abs",
+   "prompt": "What limited the reforms of enlightened absolutists?",
+   "options": [
+    "The Church controlled their armies",
+    "They were overthrown by revolutions",
+    "The philosophes refused to advise or correspond with them",
+    "They stopped where reforms threatened nobles' power"
+   ],
+   "answer": 3,
+   "explanation": "Catherine's turn after Pugachev shows this.",
+   "id": "c16q55"
+  },
+  {
+   "type": "mc",
+   "topic": "jew",
+   "prompt": "Which pair correctly links an Enlightenment ruler to policy toward Jews?",
+   "options": [
+    "Catherine the Great: full emancipation",
+    "Catherine the Great: Pale of Settlement",
+    "Joseph II: Pale of Settlement",
+    "Frederick the Great: Pale of Settlement"
+   ],
+   "answer": 1,
+   "explanation": "Catherine created the Pale (1791); Frederick opposed general emancipation.",
+   "id": "c16q56"
+  },
+  {
+   "type": "mc",
+   "topic": "jew",
+   "prompt": "Moses Mendelssohn argued that",
+   "options": [
+    "reason could strengthen religious faith",
+    "the state should abolish religion",
+    "Jews should stay separate from Christian society",
+    "reason should replace religious faith"
+   ],
+   "answer": 0,
+   "explanation": "He built a bridge from the ghetto to wider culture.",
+   "id": "c16q57"
   },
   {
    "type": "mc",
    "topic": "jew",
    "prompt": "What was the Haskalah?",
    "options": [
-    "A Russian revolt",
-    "A French salon",
+    "A Russian law limiting Jewish settlement",
+    "A German method of state management",
     "The Jewish Enlightenment",
-    "A Prussian law"
+    "A Prussian law freeing the Jews"
    ],
    "answer": 2,
-   "explanation": "Led by Moses Mendelssohn.",
-   "id": "c16q41"
-  },
-  {
-   "type": "mc",
-   "topic": "jew",
-   "prompt": "Who was Moses Mendelssohn?",
-   "options": [
-    "A Prussian Jewish philosopher who led the Haskalah",
-    "A German composer",
-    "A French philosophe",
-    "A Russian tsar"
-   ],
-   "answer": 0,
-   "explanation": "He believed reason complements religion.",
-   "id": "c16q42"
+   "explanation": "The Pale of Settlement was the Russian law.",
+   "id": "c16q58"
   },
   {
    "type": "mc",
    "topic": "jew",
    "prompt": "What was the Pale of Settlement?",
    "options": [
-    "A Jewish university",
-    "A Prussian province",
-    "A territory where most Jews in Russia were required to live",
-    "A Roman province"
+    "Mendelssohn's school for Jewish youth",
+    "Frederick the Great's grant of full Jewish emancipation in Prussia",
+    "Catherine the Great's limit on where most Jews could live",
+    "The area of Poland given to Austria"
    ],
    "answer": 2,
-   "explanation": "Established by Catherine the Great in 1791.",
-   "id": "c16q43"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did William Harvey discover?",
-   "options": [
-    "That the heart pumps blood in circulation",
-    "The telescope",
-    "Gravity",
-    "The earth's orbit"
-   ],
-   "answer": 0,
-   "explanation": "He was an English physician.",
-   "id": "c16q44"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Who published an anatomy masterpiece in 1543?",
-   "options": [
-    "Bacon",
-    "Harvey",
-    "Vesalius",
-    "Newton"
-   ],
-   "answer": 2,
-   "explanation": "The same year as Copernicus's work.",
-   "id": "c16q45"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was the Royal Society of England?",
-   "options": [
-    "A court",
-    "A church",
-    "A scientific society that published the Philosophical Transactions",
-    "A parliament"
-   ],
-   "answer": 2,
-   "explanation": "It spread scientific work.",
-   "id": "c16q46"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was the 'Republic of Letters'?",
-   "options": [
-    "A government",
-    "An imaginary transnational realm of the well educated",
-    "A school",
-    "A printing guild"
-   ],
-   "answer": 1,
-   "explanation": "The philosophes wanted to reach it.",
-   "id": "c16q47"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Who is the greatest German philosopher of the Enlightenment?",
-   "options": [
-    "Leibniz",
-    "Frederick",
-    "Mendelssohn",
-    "Immanuel Kant"
-   ],
-   "answer": 3,
-   "explanation": "He taught in East Prussia.",
-   "id": "c16q48"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which Italian philosophe pushed for humane criminal justice?",
-   "options": [
-    "Montesquieu",
-    "Spinoza",
-    "Galileo",
-    "Cesare Beccaria"
-   ],
-   "answer": 3,
-   "explanation": "He was a nobleman educated at Pavia.",
-   "id": "c16q49"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which empress cultivated the philosophes?",
-   "options": [
-    "Elizabeth I",
-    "Maria Theresa",
-    "Queen Anne",
-    "Catherine the Great"
-   ],
-   "answer": 3,
-   "explanation": "She was a German princess.",
-   "id": "c16q50"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did cameralism emphasize?",
-   "options": [
-    "Rationality, progress and utility in managing the state",
-    "Free trade",
-    "Absolute faith",
-    "Revolution"
-   ],
-   "answer": 0,
-   "explanation": "It resembled the Enlightenment in its emphasis.",
-   "id": "c16q51"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was true of most philosophes politically?",
-   "options": [
-    "They were republican revolutionaries",
-    "They were reformers, not revolutionaries",
-    "They supported absolute rule",
-    "They were conservatives"
-   ],
-   "answer": 1,
-   "explanation": "Voltaire exemplified this.",
-   "id": "c16q52"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which scientist built a telescope that magnified objects about 30 times?",
-   "options": [
-    "Newton",
-    "Kepler",
-    "Galileo",
-    "Copernicus"
-   ],
-   "answer": 2,
-   "explanation": "Other telescopes of the time magnified only three times.",
-   "id": "c16q53"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did Leibniz believe?",
-   "options": [
-    "That matter does not exist",
-    "That God does not exist",
-    "That revolutions are good",
-    "That ours is the best of all possible worlds"
-   ],
-   "answer": 3,
-   "explanation": "Voltaire ridiculed this.",
-   "id": "c16q54"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was one effect of coffeehouses?",
-   "options": [
-    "They banned books",
-    "They spread news and ideas",
-    "They taught Latin",
-    "They trained soldiers"
-   ],
-   "answer": 1,
-   "explanation": "They shared information in an age when newspapers were scarce.",
-   "id": "c16q55"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did Rousseau's views on gender roles look like?",
-   "options": [
-    "He wanted women rulers",
-    "He ignored gender",
-    "He called for a rigid division of gender roles",
-    "He supported equality"
-   ],
-   "answer": 2,
-   "explanation": "He rejected the sophisticated life of elite women.",
-   "id": "c16q56"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Who ruled Russia and extended serfdom into Ukraine?",
-   "options": [
-    "Alexander I",
-    "Peter the Great",
-    "Catherine the Great",
-    "Nicholas I"
-   ],
-   "answer": 2,
-   "explanation": "After 1775 she gave nobles absolute control of serfs.",
-   "id": "c16q57"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did the Seven Years' War do for Frederick II?",
-   "options": [
-    "Ended his reign",
-    "Tempered his interest in expansion and made him consider humane policies",
-    "Made him a republican",
-    "Gave him Silesia"
-   ],
-   "answer": 1,
-   "explanation": "He hoped humane policies would strengthen the state.",
-   "id": "c16q58"
-  },
-  {
-   "type": "mc",
-   "topic": "new",
-   "prompt": "What did Newton's three laws of motion explain?",
-   "options": [
-    "Human anatomy",
-    "The tides only",
-    "Motion and mechanics using mathematical laws",
-    "The structure of atoms"
-   ],
-   "answer": 2,
-   "explanation": "They appeared in the Principia.",
+   "explanation": "Created in 1791.",
    "id": "c16q59"
   },
   {
    "type": "mc",
-   "topic": "gal",
-   "prompt": "Why was Galileo's support for Copernicus dangerous?",
+   "topic": "jew",
+   "prompt": "How did Frederick the Great treat Jewish emancipation?",
    "options": [
-    "Copernicus was a king",
-    "It challenged the Church's interpretation of scripture and he faced the Inquisition",
-    "Telescopes were banned",
-    "Newton opposed it"
+    "He opposed general emancipation",
+    "He granted full emancipation",
+    "He made Mendelssohn a minister",
+    "He created the Pale of Settlement"
    ],
-   "answer": 1,
-   "explanation": "He recanted after his 1632 Dialogue.",
+   "answer": 0,
+   "explanation": "Catherine created the Pale.",
    "id": "c16q60"
-  },
-  {
-   "type": "match",
-   "topic": "inst",
-   "prompt": "Match each institution or idea with what it did:",
-   "pairs": [
-    [
-     "Salon",
-     "Elegant gatherings hosted in private drawing rooms"
-    ],
-    [
-     "Encyclopedia",
-     "72,000 articles published 1751-1772"
-    ],
-    [
-     "Coffeehouse",
-     "Place to spread news and ideas"
-    ],
-    [
-     "Rococo",
-     "Elite style with pastels and ornate interiors"
-    ]
-   ],
-   "explanation": "New institutions spread Enlightenment ideas.",
-   "id": "c16q61"
-  },
-  {
-   "type": "mc",
-   "topic": "sci",
-   "prompt": "Which ancient thinker's ideas about motion and matter dominated until the mid-1500s?",
-   "options": [
-    "Archimedes",
-    "Socrates",
-    "Plato",
-    "Aristotle"
-   ],
-   "answer": 3,
-   "explanation": "His views were adapted to Christian theology.",
-   "id": "c16q62"
   }
  ]
 }

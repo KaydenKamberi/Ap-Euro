@@ -1,6 +1,6 @@
 {
- "title": "Absolutism and Constitutionalism",
- "intro": "The 1600s were a century of crisis, war and revolt. Most states answered with [[absolutism|absolutism]]: kings with nearly total power, like France's Louis XIV. A few, England and the Dutch Republic, went the other way and built [[constitutionalism|constitutional states]] where power was shared.",
+ "title": "Absolutism and Constitutionalism (1589-1725)",
+ "intro": "The 1600s were a century of war, money trouble and revolt. Rulers answered by building bigger armies and bureaucracies. Some became absolute monarchs; in England and the Dutch Republic, power was shared with Parliament or the estates.",
  "finalTopics": [
   {
    "id": "abs",
@@ -25,7 +25,7 @@
   {
    "id": "pr",
    "name": "Prussia and Austria",
-   "term": "absolutism"
+   "term": "elector"
   },
   {
    "id": "rus",
@@ -40,49 +40,49 @@
   {
    "id": "hl",
    "name": "Hobbes and Locke",
-   "term": "constitutionalism"
+   "term": "locke"
   }
  ],
  "sections": [
   {
-   "heading": "Crisis and rebuilding",
+   "heading": "Absolutism vs. constitutionalism",
    "icon": "fire",
-   "text": "The seventeenth century was full of wars, economic trouble and rebellions. Rulers needed money and armies, so many states built bigger bureaucracies and armies. Traditionally, historians divide Europe into **absolutist** states (France, Spain, central Europe, Russia) and **constitutionalist** states (England, the Dutch Republic). Absolutism meant the monarch held sovereignty; constitutionalism put sovereignty in the hands of privileged groups such as Parliament or the estates.",
+   "text": "- Wars, economic trouble and revolts pushed states to build **bigger armies and bureaucracies**.\n- [[absolutism|Absolutism]]: the **monarch holds sovereignty** (France, Spain, central Europe, Russia).\n- [[constitutionalism|Constitutionalism]]: sovereignty shared with **privileged groups** such as **Parliament or the estates** (England, the Dutch Republic).\n- Constitutional did **not** mean democratic: power went to elites, not the whole people.\n- Both types built states that could tax more, field larger armies and control their nobles; the difference was **who held final authority**.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Thirty Years' War and the Peace of Westphalia",
+   "heading": "The Thirty Years' War and the Peace of Westphalia",
    "icon": "swords",
-   "text": "The Holy Roman Empire was a loose confederation of hundreds of states under an elected emperor. The Thirty Years' War (1618-1648) started as a religious fight but became a power struggle: the Spanish Habsburgs backed their Austrian cousins, while Catholic France under Cardinal Richelieu paid Protestant Sweden to weaken the Habsburgs. The [[westphalia|Peace of Westphalia]] (1648) ended it and was a turning point in European history. France emerged as the strongest power; the empire was left weak and divided.",
+   "text": "- The **Holy Roman Empire**: a loose confederation of hundreds of states under an **elected** emperor.\n- The **Thirty Years' War** (1618-1648) began as a **religious** war and became a **power struggle**.\n- The Spanish Habsburgs backed their Austrian cousins; **Catholic France** (Richelieu) paid **Protestant Sweden** to weaken the Habsburgs.\n- [[westphalia|Peace of Westphalia]] (1648): a turning point. **France** became the strongest power; the **empire was left weak and divided**.\n- Spain recognized **Dutch independence** in 1648.\n- Don't confuse: **Westphalia (1648)** made France the top power; **Utrecht (1713)** later **limited** France.",
    "extra": false,
    "images": []
   },
   {
    "heading": "France: Richelieu, Mazarin and the Fronde",
    "icon": "crown",
-   "text": "Cardinal [[richelieu|Richelieu]] became first minister in 1628 and strengthened the French state with royal **intendants** (agents of the crown), crushed Protestant political power, and fought the Habsburgs. His successor Cardinal Mazarin ruled for the child-king Louis XIV. In 1648-1653 the [[fronde|Fronde]], a series of noble rebellions and popular riots, shook France. The violence left the French wishing for peace and a strong monarch.",
+   "text": "- Cardinal [[richelieu|Richelieu]] (first minister from 1628, under Louis XIII) used royal **intendants**, **crushed Protestant political power**, and fought the Habsburgs.\n- **Mazarin** ruled for the child-king Louis XIV.\n- The [[fronde|Fronde]] (1648-1653): **noble rebellions and popular riots** against royal power and taxes.\n- Result: the French **longed for peace and a strong king**, which helped Louis XIV. \n- Don't confuse the cardinals: **Richelieu** built the state under Louis XIII; **Mazarin** governed during Louis XIV's childhood and the Fronde.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Louis XIV: the Sun King",
+   "heading": "Louis XIV, Versailles and Colbert",
    "icon": "star",
-   "text": "[[louis|Louis XIV]] (r. 1643-1715) is the epitome of the absolute monarch. He built the giant palace of [[versailles|Versailles]] and made nobles live at court under his eye, so French culture dominated Europe. His controller general Jean-Baptiste Colbert was a financial genius who applied [[mercantilism15|mercantilism]]: encouraging industries (especially textiles), regulating production, creating guilds, and supporting colonies like Quebec. Louis fought huge wars that cost enormous sums. He revoked the Edict of Nantes in 1685, ending toleration of Huguenots. The War of the Spanish Succession (1701-1713) began when Louis accepted the Spanish crown for his grandson; it ended with the Peace of Utrecht, a balance-of-power settlement limiting French growth. France gave up the Spanish Netherlands to Austria and recognized the Hohenzollern rulers of Prussia.",
+   "text": "- [[louis|Louis XIV]] (r. 1643-1715): the model absolute monarch, the \"Sun King.\"\n- [[versailles|Versailles]]: nobles lived at court **under the king's eye**; French culture dominated Europe.\n- **Colbert**'s [[mercantilism15|mercantilism]]: build industries (textiles), regulate production, create **guilds**, support colonies like **Quebec**.\n- **Revoked the Edict of Nantes (1685)**, ending toleration of Huguenots.\n- **War of the Spanish Succession** (1701-1713): Louis accepted Spain's crown for his **grandson**. The [[utrecht|Peace of Utrecht]] set a **balance of power**: France gave the Spanish Netherlands to Austria and recognized Prussia's Hohenzollern kings.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Austria and Prussia",
    "icon": "castle",
-   "text": "Eastern Europe's social base was **serfdom** and a strong nobility. After the Thirty Years' War the Austrian Habsburgs were exhausted but rebuilt, relying on the nobility; Hungarian nobles rebelled repeatedly (the last under Francis Rakoczy in 1703). In Prussia, Frederick William, the \"Great Elector\" (r. from 1640), united his scattered provinces and in 1660 persuaded the Junkers (nobles) to accept taxation without consent to fund an army. His descendant Frederick William I, the \"Soldiers' King,\" made all Prussian men serve as reservists (1733), building a militarized state.",
+   "text": "- Eastern Europe rested on **serfdom** and strong nobles.\n- **Austria**: the Habsburgs rebuilt after 1648 by **relying on the nobility**; **Hungarian nobles rebelled** repeatedly (last under **Rakoczy**, 1703).\n- **Prussia**: [[elector|the Great Elector]] (Frederick William, from 1640) united scattered lands and got the **Junkers** (nobles) to accept **taxes without consent** to fund an army (1660).\n- **Frederick William I**, the \"**Soldiers' King**,\" made all men army reservists (1733): a militarized state where the army shaped society.\n- Key contrast: in the east, rulers won power by **bargaining with nobles**, who kept tight control of their serfs.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Russia and the Ottomans",
    "icon": "cannon",
-   "text": "Ivan the Great expanded Moscow; Ivan the Terrible (r. 1533-1584) created a new service nobility whose loyalty depended on the state; Michael Romanov took the throne in 1613. [[peter|Peter the Great]] (r. 1682-1725) wanted Russia to catch up with the West, especially the Dutch and English. He reformed the army, defeated Sweden at Poltava (Great Northern War), and built a Western-style capital, **St. Petersburg**, on the Baltic. The Ottoman Empire remained a distinctive absolutist state under the sultan.",
+   "text": "- **Ivan the Terrible** created a **service nobility** whose loyalty depended on the state. **Michael Romanov** took the throne in 1613.\n- [[peter|Peter the Great]] (r. 1682-1725) wanted to **catch up with the West** (especially the Dutch and English).\n- Reformed the army, beat **Sweden at Poltava** (Great Northern War), built **St. Petersburg** on the **Baltic**.\n- Peter forced Western ways on Russia **from above**, starting with a modern army.\n- The **Ottoman Empire** remained a distinctive absolutist state under the sultan.",
    "extra": false,
    "images": [
     {
@@ -98,7 +98,7 @@
   {
    "heading": "England: from Civil War to Glorious Revolution",
    "icon": "scroll",
-   "text": "Charles I clashed with Parliament over taxes and religion. The Commons passed the Triennial Act (1641). Civil war broke out; Parliament formed the **New Model Army** and, under **Oliver Cromwell**, won; Charles I was executed in 1649. Cromwell ruled as lord protector under the Instrument of Government (1653) with Puritan morality (closed theaters). The [[restoration|Restoration]] of 1660 brought Charles II to the throne. Chaos under Cromwell convinced the English of the value of monarchy, but with checks. In the [[glorious|Glorious Revolution]] (1688-1689) James II was replaced, with almost no bloodshed, by William and Mary, who accepted the English Bill of Rights limiting royal power. England became a constitutional monarchy.",
+   "text": "- **Charles I** clashed with Parliament over **taxes and religion**; the Commons passed the Triennial Act (1641).\n- Civil war: Parliament's **New Model Army** under **Oliver Cromwell** won; **Charles I executed (1649)**.\n- Cromwell ruled as **lord protector** under the Instrument of Government (1653): military rule with Puritan morality (theaters closed).\n- The [[restoration|Restoration]] (1660) brought back **Charles II**; the chaos convinced the English they wanted **monarchy with checks**.\n- [[glorious|Glorious Revolution]] (1688-1689): fearing Catholic absolutism, Parliament had **James II** replaced, almost without bloodshed, by **William and Mary**, who accepted the **Bill of Rights**. England became a **constitutional monarchy**.",
    "extra": false,
    "images": [
     {
@@ -110,21 +110,14 @@
   {
    "heading": "The Dutch Republic",
    "icon": "coin",
-   "text": "After winning independence from Spain (recognized 1648), the Dutch rejected monarchy and set up a republic where the Estates held supreme power. Each province had a stadholder for ceremony and military defense. Amsterdam was a commercial powerhouse.",
+   "text": "- Independence from Spain recognized in **1648**.\n- No king: the **Estates** held supreme power; each province's **stadholder** handled ceremony and defense.\n- **Amsterdam** was a commercial powerhouse; wealth came from trade and shipping, not a royal court.\n- Contrast with England: the Dutch had **no monarch at all**, while England kept a king limited by Parliament.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Hobbes and Locke",
+   "heading": "Hobbes, Locke and baroque art",
    "icon": "bulb",
-   "text": "Thomas Hobbes (Leviathan, 1651) had a pessimistic view of human nature: left alone people would compete violently, so he argued people should surrender power to an absolute ruler. Few English people agreed. John Locke (Two Treatises of Government, 1690) argued government rests on consent and protects natural rights, an idea that legitimized the Glorious Revolution.",
-   "extra": false,
-   "images": []
-  },
-  {
-   "heading": "Baroque art and music",
-   "icon": "star",
-   "text": "The baroque style in art and music (dramatic, emotional, grand) began in Rome and the revitalized Catholic Church but spread widely. J. S. Bach's organ music is a famous example of the baroque spirit of invention and emotion.",
+   "text": "- [[hobbes|Hobbes]] (**Leviathan**, 1651): humans are violent by nature, so people should give power to an **absolute ruler**. Few English agreed.\n- [[locke|Locke]] (**Two Treatises of Government**, 1690): government rests on **consent** and protects **natural rights**; it **justified the Glorious Revolution**.\n- [[baroque|Baroque art]]: dramatic, emotional, grand; began in **Rome** with the revived **Catholic Church**. Example: **J. S. Bach**'s organ music.",
    "extra": false,
    "images": [
     {
@@ -139,22 +132,22 @@
    "id": "absolutism",
    "name": "Absolutism",
    "icon": "crown",
-   "what": "A system where the monarch holds sovereignty and nearly total power.",
-   "who": "Louis XIV, Frederick William, Peter the Great.",
-   "why": "Answer to crisis and war.",
-   "outcome": "Large armies, bureaucracy, taxes.",
-   "whyItMatters": "Defining term.",
+   "what": "The monarch holds sovereignty.",
+   "who": "Louis XIV, the Great Elector, Peter the Great.",
+   "why": "Answer to war and crisis.",
+   "outcome": "Big armies and bureaucracies; nobles tamed.",
+   "whyItMatters": "Sovereignty in the king.",
    "onFinal": true
   },
   {
    "id": "constitutionalism",
    "name": "Constitutionalism",
    "icon": "scroll",
-   "what": "Government where power is limited by laws and shared with privileged groups.",
-   "who": "England and the Dutch Republic.",
-   "why": "Reaction to royal power.",
-   "outcome": "Parliament and estates held power.",
-   "whyItMatters": "Contrasts with absolutism.",
+   "what": "Sovereignty shared with privileged groups.",
+   "who": "England, the Dutch Republic.",
+   "why": "Reaction against royal power.",
+   "outcome": "Parliament or estates limit rulers.",
+   "whyItMatters": "Not democracy.",
    "onFinal": true
   },
   {
@@ -163,75 +156,97 @@
    "icon": "scroll",
    "what": "Treaties ending the Thirty Years' War.",
    "who": "Habsburgs, France, Sweden.",
-   "why": "War exhaustion.",
-   "outcome": "France became strongest; the empire weakened.",
-   "whyItMatters": "Turning point.",
+   "why": "Exhaustion after 30 years.",
+   "outcome": "France strongest; empire weak; Dutch independence recognized.",
+   "whyItMatters": "Ended the Thirty Years' War, not the Spanish Succession war.",
    "onFinal": true
   },
   {
    "id": "richelieu",
    "name": "Cardinal Richelieu",
    "icon": "hat",
-   "what": "French first minister (from 1628).",
-   "who": "Louis XIII.",
-   "why": "To strengthen the monarchy.",
-   "outcome": "Used intendants, crushed Protestant power, fought Habsburgs.",
-   "whyItMatters": "Key figure.",
+   "what": "French first minister from 1628.",
+   "who": "Under Louis XIII.",
+   "why": "Strengthen the monarchy.",
+   "outcome": "Intendants; crushed Huguenot political power; paid Sweden against the Habsburgs.",
+   "whyItMatters": "Catholic cardinal funding Protestants.",
    "onFinal": true
   },
   {
    "id": "fronde",
    "name": "The Fronde",
    "icon": "fire",
-   "what": "Noble and popular rebellions in France (1648-1653).",
-   "who": "Nobles and Parisians vs the regency.",
-   "why": "Taxes and royal power under Mazarin.",
-   "outcome": "Led the French to want strong monarchy.",
-   "whyItMatters": "Key event.",
+   "what": "Noble and popular revolts (1648-1653).",
+   "who": "Nobles and Parisians vs. Mazarin's regency.",
+   "why": "Taxes and royal power.",
+   "outcome": "French wanted peace and a strong king.",
+   "whyItMatters": "Helped Louis XIV.",
    "onFinal": true
   },
   {
    "id": "louis",
    "name": "Louis XIV",
-   "icon": "crown",
-   "what": "King of France (r. 1643-1715), model absolute monarch.",
-   "who": "Louis and Colbert.",
-   "why": "Wanted glory and power.",
-   "outcome": "Versailles, wars, mercantilism, Edict of Nantes revoked.",
-   "whyItMatters": "Key figure.",
+   "icon": "star",
+   "what": "King of France (1643-1715).",
+   "who": "With Colbert.",
+   "why": "Glory and control.",
+   "outcome": "Versailles, wars, Edict of Nantes revoked.",
+   "whyItMatters": "The model absolute monarch.",
    "onFinal": true
   },
   {
    "id": "versailles",
    "name": "Versailles",
    "icon": "castle",
-   "what": "Louis XIV's huge palace that became the center of French politics.",
-   "who": "Louis and the nobles.",
-   "why": "To control nobles and show power.",
-   "outcome": "French culture gained prestige.",
-   "whyItMatters": "Symbol of absolutism.",
+   "what": "Louis XIV's palace.",
+   "who": "King and nobles.",
+   "why": "Control nobles.",
+   "outcome": "French culture dominated Europe.",
+   "whyItMatters": "Nobles kept under watch.",
    "onFinal": true
   },
   {
    "id": "mercantilism15",
    "name": "Mercantilism (Colbert)",
    "icon": "coin",
-   "what": "Policy that a nation's power depends on its supply of gold and silver.",
+   "what": "State policy to build wealth and power through trade and industry.",
    "who": "Colbert.",
-   "why": "To boost exports and industry.",
-   "outcome": "New industries and colonies.",
-   "whyItMatters": "Colbert's policy.",
+   "why": "Gold and exports meant power.",
+   "outcome": "Industries, guilds, colonies like Quebec.",
+   "whyItMatters": "Colbert created guilds.",
+   "onFinal": true
+  },
+  {
+   "id": "utrecht",
+   "name": "Peace of Utrecht",
+   "icon": "scroll",
+   "what": "Ended the War of the Spanish Succession (1713).",
+   "who": "France, Spain, Austria, Britain, Prussia.",
+   "why": "Fear of France uniting with Spain.",
+   "outcome": "Balance of power; Spanish Netherlands to Austria.",
+   "whyItMatters": "Utrecht limited France; Westphalia raised it.",
+   "onFinal": true
+  },
+  {
+   "id": "elector",
+   "name": "The Great Elector",
+   "icon": "castle",
+   "what": "Frederick William of Prussia (from 1640).",
+   "who": "Junkers.",
+   "why": "Scattered, weak lands.",
+   "outcome": "Taxes without consent; a strong army.",
+   "whyItMatters": "Junkers traded consent for control of serfs.",
    "onFinal": true
   },
   {
    "id": "peter",
    "name": "Peter the Great",
    "icon": "crown",
-   "what": "Russian tsar (r. 1682-1725) who westernized Russia.",
+   "what": "Tsar (1682-1725) who westernized Russia.",
    "who": "Peter.",
-   "why": "To catch up with the West.",
-   "outcome": "Built St. Petersburg; won at Poltava.",
-   "whyItMatters": "Key figure.",
+   "why": "Catch up with the Dutch and English.",
+   "outcome": "Army reform, Poltava, St. Petersburg.",
+   "whyItMatters": "Western-style capital on the Baltic.",
    "onFinal": true
   },
   {
@@ -240,20 +255,53 @@
    "icon": "crown",
    "what": "Return of the monarchy under Charles II.",
    "who": "Charles II.",
-   "why": "Chaos after Cromwell.",
+   "why": "Chaos under Cromwell.",
    "outcome": "Monarchy with checks.",
-   "whyItMatters": "England.",
-   "onFinal": false
+   "whyItMatters": "Ended Cromwell's rule.",
+   "onFinal": true
   },
   {
    "id": "glorious",
    "name": "Glorious Revolution",
-   "icon": "crown",
-   "what": "1688-89 overthrow of James II with little bloodshed.",
-   "who": "William and Mary vs James II.",
+   "icon": "scroll",
+   "what": "1688-1689 replacement of James II.",
+   "who": "William and Mary.",
    "why": "Fear of Catholic absolutism.",
-   "outcome": "English Bill of Rights; constitutional monarchy.",
-   "whyItMatters": "Key event.",
+   "outcome": "Bill of Rights; constitutional monarchy.",
+   "whyItMatters": "Almost bloodless.",
+   "onFinal": true
+  },
+  {
+   "id": "hobbes",
+   "name": "Thomas Hobbes",
+   "icon": "book",
+   "what": "Author of Leviathan (1651).",
+   "who": "Hobbes.",
+   "why": "Pessimistic view of human nature.",
+   "outcome": "Argued for an absolute ruler.",
+   "whyItMatters": "Absolutism from an English thinker.",
+   "onFinal": true
+  },
+  {
+   "id": "locke",
+   "name": "John Locke",
+   "icon": "book",
+   "what": "Author of Two Treatises of Government (1690).",
+   "who": "Locke.",
+   "why": "Government by consent.",
+   "outcome": "Justified the Glorious Revolution.",
+   "whyItMatters": "Natural rights.",
+   "onFinal": true
+  },
+  {
+   "id": "baroque",
+   "name": "Baroque",
+   "icon": "star",
+   "what": "Dramatic, emotional, grand style.",
+   "who": "Catholic Church; Bach.",
+   "why": "Catholic revival.",
+   "outcome": "Spread across Europe.",
+   "whyItMatters": "Began in Rome.",
    "onFinal": true
   }
  ],
@@ -261,623 +309,606 @@
   {
    "type": "mc",
    "topic": "abs",
-   "prompt": "What is absolutism?",
+   "prompt": "What is the key difference between absolutism and constitutionalism?",
    "options": [
-    "Rule by the people",
-    "Rule by priests",
-    "A system where the monarch holds nearly total power",
-    "Rule by Parliament"
+    "Whether sovereignty sits with the king or is shared with elites",
+    "Whether the ruler is Catholic or Protestant by faith",
+    "Whether the state has a standing army or not",
+    "Whether all adult men can vote for the government"
    ],
-   "answer": 2,
-   "explanation": "Louis XIV is the classic example.",
+   "answer": 0,
+   "explanation": "Constitutional states were not democracies.",
    "id": "c15q1"
   },
   {
    "type": "mc",
    "topic": "abs",
-   "prompt": "Which states were constitutionalist rather than absolutist?",
+   "prompt": "Which pair of states is usually called constitutionalist?",
    "options": [
-    "Russia and Prussia",
+    "Russia and the Ottoman Empire under the sultan",
+    "Prussia and Austria",
     "France and Spain",
-    "England and the Dutch Republic",
-    "Austria and Spain"
+    "England and the Dutch Republic"
    ],
-   "answer": 2,
-   "explanation": "Power was shared with privileged groups.",
+   "answer": 3,
+   "explanation": "The others are absolutist.",
    "id": "c15q2"
   },
   {
    "type": "mc",
    "topic": "abs",
-   "prompt": "What drove the growth of absolutism?",
+   "prompt": "Why did many 17th-century states build bigger armies and bureaucracies?",
    "options": [
-    "Free trade",
-    "Peace",
-    "War, crisis and the need for armies and taxes",
-    "Weak armies"
+    "Enlightenment ideas required efficient, rational rule",
+    "Colonies paid for them automatically",
+    "Wars, money troubles and revolts demanded it",
+    "Parliaments demanded stronger kings"
    ],
    "answer": 2,
-   "explanation": "States built larger bureaucracies.",
+   "explanation": "Crisis led to state-building.",
    "id": "c15q3"
   },
   {
    "type": "mc",
-   "topic": "west",
-   "prompt": "What did the Peace of Westphalia (1648) do?",
+   "topic": "abs",
+   "prompt": "In constitutionalist states, who shared sovereignty?",
    "options": [
-    "Made Spain strongest",
-    "United Germany",
-    "Started the war",
-    "Ended the Thirty Years' War and made France the strongest power"
+    "Privileged groups like Parliament or the estates",
+    "All adult male citizens through regular national elections",
+    "The church and the nobility only",
+    "Town guilds and merchants"
    ],
-   "answer": 3,
-   "explanation": "It was a turning point.",
+   "answer": 0,
+   "explanation": "Not democracy.",
    "id": "c15q4"
   },
   {
    "type": "mc",
    "topic": "west",
-   "prompt": "Which Catholic power paid Protestant Sweden to weaken the Habsburgs?",
+   "prompt": "How did the Thirty Years' War change over time?",
    "options": [
-    "Poland",
-    "France under Richelieu",
-    "Spain",
-    "Austria"
+    "It began as a power struggle and became a religious war",
+    "Religious war at first, then a power struggle",
+    "It began over Spain's throne and became a colonial war",
+    "It began as a peasant revolt and became a civil war"
    ],
    "answer": 1,
-   "explanation": "Richelieu subsidized Gustavus Adolphus.",
+   "explanation": "France backing Protestant Sweden shows the shift.",
    "id": "c15q5"
   },
   {
    "type": "mc",
    "topic": "west",
-   "prompt": "What was the Holy Roman Empire in this period?",
+   "prompt": "Why did Catholic France pay Protestant Sweden during the Thirty Years' War?",
    "options": [
-    "A loose confederation of many states",
-    "A republic",
-    "An Italian state",
-    "A strong centralized state"
+    "To win Swedish colonies",
+    "To weaken the Habsburgs",
+    "To spread Protestantism",
+    "To protect the Huguenots"
    ],
-   "answer": 0,
-   "explanation": "It had an elected emperor.",
+   "answer": 1,
+   "explanation": "Power beat religion.",
    "id": "c15q6"
   },
   {
    "type": "mc",
-   "topic": "rich",
-   "prompt": "What did Richelieu do to strengthen the French state?",
+   "topic": "west",
+   "prompt": "What was the result of the Peace of Westphalia?",
    "options": [
-    "Gave nobles power",
-    "Abolished intendants",
-    "Reduced taxes",
-    "Used intendants and repressed Protestant political power"
+    "Sweden lost all its German lands",
+    "The empire was unified under a strong hereditary emperor",
+    "France grew strongest, and the empire was left weak",
+    "Spain grew strongest, and France was weakened"
+   ],
+   "answer": 2,
+   "explanation": "A turning point in European history.",
+   "id": "c15q7"
+  },
+  {
+   "type": "mc",
+   "topic": "west",
+   "prompt": "How was the Holy Roman Empire organized?",
+   "options": [
+    "A centralized state under a hereditary Habsburg king",
+    "A union of Spain and Austria",
+    "A republic run by the estates",
+    "A loose confederation under an elected emperor"
    ],
    "answer": 3,
-   "explanation": "He became first minister in 1628.",
-   "id": "c15q7"
+   "explanation": "Hundreds of states.",
+   "id": "c15q8"
+  },
+  {
+   "type": "match",
+   "topic": "west",
+   "prompt": "Match each treaty or peace to what it did:",
+   "pairs": [
+    [
+     "Peace of Westphalia",
+     "Ended the Thirty Years' War"
+    ],
+    [
+     "Peace of Utrecht",
+     "Ended the War of the Spanish Succession"
+    ],
+    [
+     "Restoration",
+     "Brought back Charles II"
+    ],
+    [
+     "Bill of Rights",
+     "Limited William and Mary's power"
+    ]
+   ],
+   "explanation": "Westphalia vs. Utrecht is a classic mix-up.",
+   "id": "c15q9"
+  },
+  {
+   "type": "mc",
+   "topic": "rich",
+   "prompt": "Which policy belongs to Cardinal Richelieu?",
+   "options": [
+    "Royal intendants and crushing Protestant political power",
+    "Revoking the Edict of Nantes and building the palace of Versailles",
+    "Ruling for the child-king during the Fronde",
+    "Building guilds and supporting the colony of Quebec"
+   ],
+   "answer": 0,
+   "explanation": "Revocation = Louis XIV; guilds = Colbert; regency = Mazarin.",
+   "id": "c15q10"
   },
   {
    "type": "mc",
    "topic": "rich",
    "prompt": "What was the Fronde?",
    "options": [
-    "A war with Spain",
-    "Noble and popular rebellions against the crown (1648-1653)",
-    "A trade union",
-    "A religious order"
+    "A peasant revolt against Colbert's guilds",
+    "Noble rebellions and popular riots against royal power",
+    "A Protestant uprising crushed by Richelieu's royal army",
+    "A court ceremony at Versailles"
    ],
    "answer": 1,
-   "explanation": "It made people want a strong monarch.",
-   "id": "c15q8"
-  },
-  {
-   "type": "mc",
-   "topic": "rich",
-   "prompt": "Who succeeded Richelieu as chief minister for the child Louis XIV?",
-   "options": [
-    "Louvois",
-    "Cardinal Mazarin",
-    "Colbert",
-    "Henry IV"
-   ],
-   "answer": 1,
-   "explanation": "He ruled until 1661.",
-   "id": "c15q9"
-  },
-  {
-   "type": "mc",
-   "topic": "lou",
-   "prompt": "What was Colbert's role?",
-   "options": [
-    "Pope",
-    "General",
-    "Rival king",
-    "Controller general who applied mercantilism"
-   ],
-   "answer": 3,
-   "explanation": "He supported industries and colonies.",
-   "id": "c15q10"
-  },
-  {
-   "type": "mc",
-   "topic": "lou",
-   "prompt": "What was Versailles?",
-   "options": [
-    "A battle",
-    "Louis XIV's palace and center of French politics",
-    "A fort",
-    "A treaty"
-   ],
-   "answer": 1,
-   "explanation": "Nobles lived at court there.",
+   "explanation": "1648-1653.",
    "id": "c15q11"
   },
   {
    "type": "mc",
-   "topic": "lou",
-   "prompt": "What did the Peace of Utrecht (1713) represent?",
+   "topic": "rich",
+   "prompt": "What was the main effect of the Fronde?",
    "options": [
-    "French victory",
-    "Union of France and Spain",
-    "The balance-of-power principle limiting French expansion",
-    "The end of Habsburgs"
+    "Mazarin was overthrown and executed",
+    "The French longed for peace and a strong king",
+    "The nobles won the permanent right to approve new taxes",
+    "France became a constitutional monarchy"
    ],
-   "answer": 2,
-   "explanation": "It ended the War of the Spanish Succession.",
+   "answer": 1,
+   "explanation": "It helped Louis XIV.",
    "id": "c15q12"
   },
   {
    "type": "mc",
-   "topic": "lou",
-   "prompt": "What was mercantilism's idea?",
+   "topic": "rich",
+   "prompt": "Who governed France for the child-king Louis XIV?",
    "options": [
-    "Free trade is best",
-    "Agriculture only",
-    "A nation's power depends on its supply of gold and silver",
-    "Labor is wealth"
+    "Jean-Baptiste Colbert",
+    "Louis XIII",
+    "Cardinal Mazarin",
+    "Cardinal Richelieu"
    ],
    "answer": 2,
-   "explanation": "Colbert used it.",
+   "explanation": "Richelieu died before Louis XIV's reign.",
    "id": "c15q13"
   },
   {
    "type": "mc",
-   "topic": "pr",
-   "prompt": "What did Prussia's Great Elector Frederick William do in 1660?",
+   "topic": "lou",
+   "prompt": "Why did Louis XIV make nobles live at Versailles?",
    "options": [
-    "Persuaded the Junkers to accept taxation without consent to fund an army",
-    "Allied with France",
-    "Declared a republic",
-    "Freed serfs"
+    "To keep them under his eye",
+    "To give them seats in a new parliament",
+    "To train them as royal intendants",
+    "To protect them from Protestant revolts"
    ],
    "answer": 0,
-   "explanation": "He built a strong army.",
+   "explanation": "Court life controlled the nobility.",
    "id": "c15q14"
   },
   {
    "type": "mc",
-   "topic": "pr",
-   "prompt": "What did Frederick William I do in 1733?",
+   "topic": "lou",
+   "prompt": "Which policy belongs to Colbert?",
    "options": [
-    "Made peace",
-    "Freed serfs",
-    "Required all Prussian men to be army reservists",
-    "Abolished the army"
+    "Creating guilds and building industries",
+    "Paying Protestant Sweden to fight the Habsburgs",
+    "Revoking the Edict of Nantes",
+    "Crushing Protestant political power"
    ],
-   "answer": 2,
-   "explanation": "He was the Soldiers' King.",
+   "answer": 0,
+   "explanation": "Colbert was Louis XIV's controller general.",
    "id": "c15q15"
   },
   {
    "type": "mc",
-   "topic": "pr",
-   "prompt": "What characterized eastern European society?",
+   "topic": "lou",
+   "prompt": "What did revoking the Edict of Nantes (1685) do?",
    "options": [
-    "Free peasants",
-    "Trade guilds",
-    "Serfdom and a strong nobility",
-    "Democracy"
+    "Made Catholics a minority",
+    "Ended the Fronde",
+    "Ended toleration of Huguenots",
+    "Gave Huguenots their own fortified towns"
    ],
    "answer": 2,
-   "explanation": "Absolutists built on it.",
+   "explanation": "Louis XIV wanted religious unity.",
    "id": "c15q16"
   },
   {
    "type": "mc",
-   "topic": "rus",
-   "prompt": "What did Peter the Great build on the Baltic?",
+   "topic": "lou",
+   "prompt": "What started the War of the Spanish Succession?",
    "options": [
-    "Vladimir",
-    "Kiev",
-    "St. Petersburg",
-    "Moscow"
+    "England's Glorious Revolution",
+    "Prussia seizing the rich province of Silesia from Austria",
+    "Spain invading the Dutch Republic",
+    "Louis accepting the Spanish crown for his grandson"
    ],
-   "answer": 2,
-   "explanation": "A Western-style capital.",
+   "answer": 3,
+   "explanation": "Europe feared France and Spain united.",
    "id": "c15q17"
   },
   {
    "type": "mc",
-   "topic": "rus",
-   "prompt": "What was Peter the Great's goal?",
+   "topic": "lou",
+   "prompt": "What did the Peace of Utrecht do?",
    "options": [
-    "To isolate Russia",
-    "To abolish serfdom",
-    "To avoid war",
-    "To catch up with the West"
+    "Set a balance of power that limited France",
+    "Ended the Thirty Years' War",
+    "Made France the strongest power in all of Europe",
+    "United the French and Spanish crowns"
    ],
-   "answer": 3,
-   "explanation": "He admired the Dutch and English.",
+   "answer": 0,
+   "explanation": "France gave up the Spanish Netherlands.",
    "id": "c15q18"
-  },
-  {
-   "type": "mc",
-   "topic": "rus",
-   "prompt": "Which battle did Peter win against Sweden?",
-   "options": [
-    "Austerlitz",
-    "Waterloo",
-    "Crecy",
-    "Poltava"
-   ],
-   "answer": 3,
-   "explanation": "It led to Russian Baltic power.",
-   "id": "c15q19"
-  },
-  {
-   "type": "mc",
-   "topic": "eng",
-   "prompt": "What happened to Charles I?",
-   "options": [
-    "He won",
-    "He fled to France",
-    "He was executed in 1649 after the Civil War",
-    "He abdicated"
-   ],
-   "answer": 2,
-   "explanation": "Cromwell's army won.",
-   "id": "c15q20"
-  },
-  {
-   "type": "mc",
-   "topic": "eng",
-   "prompt": "Who was Oliver Cromwell?",
-   "options": [
-    "A pope",
-    "An admiral",
-    "A king",
-    "Puritan army leader who ruled as lord protector"
-   ],
-   "answer": 3,
-   "explanation": "He ruled under the Instrument of Government (1653).",
-   "id": "c15q21"
-  },
-  {
-   "type": "mc",
-   "topic": "eng",
-   "prompt": "What was the Glorious Revolution?",
-   "options": [
-    "A civil war",
-    "A Catholic revolt",
-    "The 1688-89 replacement of James II by William and Mary with little bloodshed",
-    "A republic"
-   ],
-   "answer": 2,
-   "explanation": "It led to the Bill of Rights.",
-   "id": "c15q22"
-  },
-  {
-   "type": "mc",
-   "topic": "eng",
-   "prompt": "What did the Restoration of 1660 do?",
-   "options": [
-    "Created a republic",
-    "Ended Parliament",
-    "Executed Charles II",
-    "Brought Charles II to the throne"
-   ],
-   "answer": 3,
-   "explanation": "The English preferred monarchy with checks.",
-   "id": "c15q23"
-  },
-  {
-   "type": "mc",
-   "topic": "eng",
-   "prompt": "What were Cromwell's Puritan policies?",
-   "options": [
-    "Freed the press",
-    "Promoted theater",
-    "Encouraged dancing",
-    "Banned sports, closed theaters and censored the press"
-   ],
-   "answer": 3,
-   "explanation": "He enforced Puritan morality.",
-   "id": "c15q24"
-  },
-  {
-   "type": "match",
-   "topic": "eng",
-   "prompt": "Match each English event with its result:",
-   "pairs": [
-    [
-     "Civil War",
-     "Parliament's army beat the king"
-    ],
-    [
-     "Instrument of Government (1653)",
-     "Cromwell as lord protector"
-    ],
-    [
-     "Restoration (1660)",
-     "Charles II returns"
-    ],
-    [
-     "Glorious Revolution",
-     "William and Mary accept limits on power"
-    ]
-   ],
-   "explanation": "England moved toward constitutional monarchy.",
-   "id": "c15q25"
-  },
-  {
-   "type": "mc",
-   "topic": "hl",
-   "prompt": "What did Thomas Hobbes believe?",
-   "options": [
-    "People need a strong ruler because they are violent by nature",
-    "People are good",
-    "Democracy is best",
-    "Kings should be limited"
-   ],
-   "answer": 0,
-   "explanation": "He had a pessimistic view.",
-   "id": "c15q26"
-  },
-  {
-   "type": "mc",
-   "topic": "hl",
-   "prompt": "What did Locke argue?",
-   "options": [
-    "People should obey absolute rulers",
-    "Kings are divine",
-    "Government rests on consent and protects natural rights",
-    "Rights don't exist"
-   ],
-   "answer": 2,
-   "explanation": "He supported the Glorious Revolution.",
-   "id": "c15q27"
-  },
-  {
-   "type": "mc",
-   "topic": "hl",
-   "prompt": "How did the Dutch Republic govern itself?",
-   "options": [
-    "Elected estates held supreme power, with a stadholder",
-    "A dictator",
-    "An emperor",
-    "A king"
-   ],
-   "answer": 0,
-   "explanation": "It rejected monarchy.",
-   "id": "c15q28"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did Louis XIV revoke in 1685?",
-   "options": [
-    "The Edict of Nantes",
-    "Versailles",
-    "The Fronde",
-    "Colbert's policies"
-   ],
-   "answer": 0,
-   "explanation": "It ended toleration of Huguenots.",
-   "id": "c15q29"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What started the War of the Spanish Succession?",
-   "options": [
-    "English revolt",
-    "The Fronde",
-    "A plague",
-    "Louis accepted the Spanish crown for his grandson"
-   ],
-   "answer": 3,
-   "explanation": "It ran 1701-1713.",
-   "id": "c15q30"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What is baroque?",
-   "options": [
-    "A dramatic, emotional art and music style",
-    "A war",
-    "A treaty",
-    "A religion"
-   ],
-   "answer": 0,
-   "explanation": "It began in Rome.",
-   "id": "c15q31"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which composer's organ music shows the baroque spirit?",
-   "options": [
-    "J. S. Bach",
-    "Beethoven",
-    "Handel only",
-    "Mozart"
-   ],
-   "answer": 0,
-   "explanation": "His music strives toward the infinite.",
-   "id": "c15q32"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Who created a new service nobility depending on the state?",
-   "options": [
-    "Ivan the Great",
-    "Michael Romanov",
-    "Ivan the Terrible",
-    "Peter the Great"
-   ],
-   "answer": 2,
-   "explanation": "His loyal nobles depended on state land.",
-   "id": "c15q33"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did Habsburg Hungarian nobles do?",
-   "options": [
-    "Became serfs",
-    "Repeatedly rebelled against absolute rule",
-    "Supported it",
-    "Left"
-   ],
-   "answer": 1,
-   "explanation": "The last revolt was under Rakoczy in 1703.",
-   "id": "c15q34"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Who was the first Romanov tsar?",
-   "options": [
-    "Alexis",
-    "Michael Romanov",
-    "Ivan",
-    "Peter"
-   ],
-   "answer": 1,
-   "explanation": "He took the throne in 1613.",
-   "id": "c15q35"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was the New Model Army?",
-   "options": [
-    "A Dutch force",
-    "The royal army",
-    "Parliament's army in the English Civil War",
-    "A French force"
-   ],
-   "answer": 2,
-   "explanation": "It helped defeat Charles.",
-   "id": "c15q36"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was a stadholder?",
-   "options": [
-    "A priest",
-    "A general",
-    "A king",
-    "A Dutch provincial executive for ceremony and defense"
-   ],
-   "answer": 3,
-   "explanation": "Estates appointed them.",
-   "id": "c15q37"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which treaty ended the War of the Spanish Succession?",
-   "options": [
-    "Westphalia",
-    "Peace of Utrecht",
-    "Treaty of Paris",
-    "Vienna"
-   ],
-   "answer": 1,
-   "explanation": "It set limits on France.",
-   "id": "c15q38"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did the Commons pass in 1641?",
-   "options": [
-    "The Bill of Rights",
-    "The Triennial Act requiring a Parliament every three years",
-    "The Restoration",
-    "A tax"
-   ],
-   "answer": 1,
-   "explanation": "It limited the king.",
-   "id": "c15q39"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was a result of the Fronde?",
-   "options": [
-    "A republic",
-    "Nobles won",
-    "The king abdicated",
-    "The French wished for a strong monarch to restore order"
-   ],
-   "answer": 3,
-   "explanation": "Noble rebellion and riots caused fear.",
-   "id": "c15q40"
   },
   {
    "type": "match",
    "topic": "lou",
-   "prompt": "Match each French figure with his role:",
+   "prompt": "Match each French figure to his role:",
    "pairs": [
     [
      "Richelieu",
-     "First minister under Louis XIII"
+     "Intendants and anti-Habsburg wars"
     ],
     [
      "Mazarin",
-     "Chief minister during Louis XIV's childhood"
+     "Regent for the child-king"
     ],
     [
      "Colbert",
-     "Controller general applying mercantilism"
+     "Mercantilism and guilds"
     ],
     [
      "Louis XIV",
-     "Sun King who built Versailles"
+     "Versailles and the Sun King image"
     ]
    ],
-   "explanation": "Key figures in French absolutism.",
-   "id": "c15q41"
+   "explanation": "Four French figures.",
+   "id": "c15q19"
+  },
+  {
+   "type": "mc",
+   "topic": "pr",
+   "prompt": "What deal did the Great Elector make with the Junkers?",
+   "options": [
+    "They gave up control of their serfs",
+    "They received seats in a new elected Prussian parliament",
+    "They accepted taxes without consent to fund an army",
+    "They were freed from all military service"
+   ],
+   "answer": 2,
+   "explanation": "The army grew stronger.",
+   "id": "c15q20"
+  },
+  {
+   "type": "mc",
+   "topic": "pr",
+   "prompt": "How did the Austrian Habsburgs rebuild after 1648?",
+   "options": [
+    "By relying on the nobility",
+    "By abolishing serfdom",
+    "By creating a parliament",
+    "By allying with Hungarian rebels"
+   ],
+   "answer": 0,
+   "explanation": "Hungarian nobles still rebelled.",
+   "id": "c15q21"
+  },
+  {
+   "type": "mc",
+   "topic": "pr",
+   "prompt": "Why was Frederick William I called the 'Soldiers' King'?",
+   "options": [
+    "He built Versailles for his officers",
+    "He fought at Poltava against Sweden",
+    "He personally led Prussia's army to conquer Silesia",
+    "He made all Prussian men army reservists"
+   ],
+   "answer": 3,
+   "explanation": "A militarized state.",
+   "id": "c15q22"
+  },
+  {
+   "type": "mc",
+   "topic": "pr",
+   "prompt": "Which group rebelled repeatedly against the Austrian Habsburgs?",
+   "options": [
+    "Prussian Junkers in Brandenburg",
+    "Czech peasants",
+    "Polish merchants",
+    "Hungarian nobles"
+   ],
+   "answer": 3,
+   "explanation": "The last under Rakoczy in 1703.",
+   "id": "c15q23"
+  },
+  {
+   "type": "mc",
+   "topic": "pr",
+   "prompt": "What was the social base of eastern European absolutism?",
+   "options": [
+    "Serfdom and a strong nobility",
+    "Elected assemblies and towns",
+    "Wage labor and powerful guilds",
+    "Free peasants and a strong middle class"
+   ],
+   "answer": 0,
+   "explanation": "Rulers and nobles bargained.",
+   "id": "c15q24"
+  },
+  {
+   "type": "mc",
+   "topic": "rus",
+   "prompt": "What was Peter the Great's main goal?",
+   "options": [
+    "To end serfdom in Russia",
+    "To restore the Byzantine Empire",
+    "To convert Russia to Catholicism",
+    "To catch up with the West"
+   ],
+   "answer": 3,
+   "explanation": "He admired the Dutch and English.",
+   "id": "c15q25"
+  },
+  {
+   "type": "mc",
+   "topic": "rus",
+   "prompt": "Which victory over Sweden made Russia a Baltic power?",
+   "options": [
+    "Westphalia",
+    "Poltava",
+    "Narva",
+    "Jena"
+   ],
+   "answer": 1,
+   "explanation": "The Great Northern War.",
+   "id": "c15q26"
+  },
+  {
+   "type": "mc",
+   "topic": "rus",
+   "prompt": "Why did Peter build St. Petersburg?",
+   "options": [
+    "As a fortress against the Ottomans",
+    "As a copy of old Moscow on the Black Sea coast",
+    "As a Western-style capital on the Baltic",
+    "As a trading post on the Pacific"
+   ],
+   "answer": 2,
+   "explanation": "A window to the West.",
+   "id": "c15q27"
+  },
+  {
+   "type": "mc",
+   "topic": "rus",
+   "prompt": "What did Ivan the Terrible create?",
+   "options": [
+    "The Romanov dynasty",
+    "A parliament of nobles",
+    "A service nobility loyal to the state",
+    "The Western-style city of St. Petersburg"
+   ],
+   "answer": 2,
+   "explanation": "Michael Romanov took the throne in 1613.",
+   "id": "c15q28"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "Over what did Charles I clash with Parliament?",
+   "options": [
+    "The Thirty Years' War",
+    "The succession to the Spanish throne",
+    "Taxes and religion",
+    "Colonies and trade"
+   ],
+   "answer": 2,
+   "explanation": "Civil war followed.",
+   "id": "c15q29"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "How did Cromwell rule England?",
+   "options": [
+    "As prime minister under William and Mary after 1689",
+    "As king, crowned by Parliament in 1653",
+    "As head of a democratic republic",
+    "As lord protector, with military rule and Puritan morals"
+   ],
+   "answer": 3,
+   "explanation": "Theaters were closed.",
+   "id": "c15q30"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "What did the Restoration of 1660 show?",
+   "options": [
+    "The English wanted Catholic rule",
+    "The English wanted a permanent republic without kings",
+    "The English wanted monarchy, but with checks",
+    "The English wanted absolute monarchy"
+   ],
+   "answer": 2,
+   "explanation": "Chaos under Cromwell.",
+   "id": "c15q31"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "What made the Glorious Revolution 'glorious'?",
+   "options": [
+    "Charles I was executed after a fair trial by Parliament",
+    "Cromwell's army won every battle",
+    "William and Mary conquered Ireland",
+    "James II was replaced almost without bloodshed"
+   ],
+   "answer": 3,
+   "explanation": "William and Mary accepted the Bill of Rights.",
+   "id": "c15q32"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "What was the result of the Glorious Revolution?",
+   "options": [
+    "An absolute monarchy under William and Mary of Orange",
+    "A republic led by Parliament's army",
+    "Rule by a lord protector",
+    "A constitutional monarchy under the Bill of Rights"
+   ],
+   "answer": 3,
+   "explanation": "Royal power was limited.",
+   "id": "c15q33"
   },
   {
    "type": "match",
-   "topic": "rus",
-   "prompt": "Match each ruler with his action:",
+   "topic": "eng",
+   "prompt": "Match each English event to its result:",
    "pairs": [
     [
-     "Ivan the Terrible",
-     "Created a service nobility"
+     "Civil War",
+     "Charles I executed"
     ],
     [
-     "Michael Romanov",
-     "First Romanov tsar"
+     "Protectorate",
+     "Cromwell's military rule"
     ],
     [
-     "Peter the Great",
-     "Built St. Petersburg"
+     "Restoration",
+     "Charles II returns"
     ],
     [
-     "Frederick William the Great Elector",
-     "Built a Prussian army"
+     "Glorious Revolution",
+     "William and Mary accept the Bill of Rights"
     ]
    ],
-   "explanation": "Eastern absolutist rulers.",
-   "id": "c15q42"
+   "explanation": "Steps toward constitutional monarchy.",
+   "id": "c15q34"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "How was the Dutch Republic governed?",
+   "options": [
+    "A lord protector ruled the provinces through the army",
+    "The Habsburgs appointed a governor",
+    "The Estates held power, with provincial stadholders",
+    "A king ruled with a parliament"
+   ],
+   "answer": 2,
+   "explanation": "No king.",
+   "id": "c15q35"
+  },
+  {
+   "type": "mc",
+   "topic": "hl",
+   "prompt": "What did Hobbes argue in Leviathan?",
+   "options": [
+    "Government rests on consent and natural rights",
+    "The Estates should hold supreme power",
+    "People should give power to an absolute ruler",
+    "Kings rule by divine right alone"
+   ],
+   "answer": 2,
+   "explanation": "Locke = consent and rights.",
+   "id": "c15q36"
+  },
+  {
+   "type": "mc",
+   "topic": "hl",
+   "prompt": "What did Locke's Two Treatises argue?",
+   "options": [
+    "Monarchs answer only to God",
+    "People must surrender power to an absolute ruler",
+    "Government rests on consent and natural rights",
+    "Nobles should share power with the king"
+   ],
+   "answer": 2,
+   "explanation": "It justified the Glorious Revolution.",
+   "id": "c15q37"
+  },
+  {
+   "type": "mc",
+   "topic": "hl",
+   "prompt": "Why did Hobbes favor absolute rule?",
+   "options": [
+    "He thought kings were chosen directly by God to rule",
+    "He admired Louis XIV's Versailles",
+    "He feared the Dutch Republic",
+    "He thought people were violent by nature"
+   ],
+   "answer": 3,
+   "explanation": "Few English agreed.",
+   "id": "c15q38"
+  },
+  {
+   "type": "match",
+   "topic": "hl",
+   "prompt": "Match each thinker or style to its idea:",
+   "pairs": [
+    [
+     "Hobbes",
+     "Absolute ruler to prevent violence"
+    ],
+    [
+     "Locke",
+     "Consent and natural rights"
+    ],
+    [
+     "Baroque",
+     "Dramatic Catholic art from Rome"
+    ],
+    [
+     "Colbert",
+     "Mercantilism"
+    ]
+   ],
+   "explanation": "Ideas of the age.",
+   "id": "c15q39"
+  },
+  {
+   "type": "mc",
+   "topic": "hl",
+   "prompt": "Where did the baroque style begin?",
+   "options": [
+    "In London, with the Puritans",
+    "In Versailles, with Louis XIV",
+    "In Amsterdam, with wealthy Dutch merchant patrons",
+    "In Rome, with the revived Catholic Church"
+   ],
+   "answer": 3,
+   "explanation": "J. S. Bach is a baroque example.",
+   "id": "c15q40"
   }
  ]
 }

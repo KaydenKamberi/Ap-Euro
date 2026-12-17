@@ -1,6 +1,6 @@
 {
- "title": "European Society in the Age of the Renaissance",
- "intro": "The [[renaissance|Renaissance]] (about 1350-1550) was a 'rebirth' of interest in classical Greece and Rome that started in rich Italian city-states. It changed art, ideas, printing, and even how kings ran their countries.",
+ "title": "European Society in the Age of the Renaissance (1350-1550)",
+ "intro": "The Renaissance was a 'rebirth' of classical learning that began in the rich city-states of Italy, spread north, and was supercharged by printing. Meanwhile kings in France, England and Spain built stronger states, and Spain turned on its converted Jews. For each topic below, focus on who did what and what made it different from the look-alikes.",
  "finalTopics": [
   {
    "id": "ital",
@@ -35,7 +35,7 @@
   {
    "id": "states",
    "name": "Nation-states: France, England, Spain",
-   "term": "renaissance"
+   "term": "newmon"
   },
   {
    "id": "conv",
@@ -45,44 +45,44 @@
  ],
  "sections": [
   {
-   "heading": "Wealth and power in Renaissance Italy",
+   "heading": "Wealth, power and patronage in Renaissance Italy",
    "icon": "coin",
-   "text": "The [[renaissance|Renaissance]] began in Italy because of money and politics. Northern Italy had rich trading cities run as self-governing **communes** ([[communes|communes]]). Merchants, nobles and the middling people, the *popolo*, fought for power, and rule often passed to a single strongman, the *signori*. Rulers and wealthy families spent money on [[patronage|patronage]], paying for art, scholarship and buildings, partly to show off their status. Courts became centers of culture.\n\nThe most famous family was the **Medici** of Florence, bankers who dominated the city, with Cosimo de' Medici (1389-1464) as patron of scholars like Marsilio Ficino and his Platonic Academy. In 1494 the French king Charles VIII invaded Italy; the friar **Savonarola** preached that God was punishing Italy's corruption, convinced the king to spare Florence, but he was later excommunicated and burned.",
+   "text": "- The [[renaissance|Renaissance]] began in **Italy** because of trade wealth and city rivalry.\n- Northern Italian cities were self-governing [[communes|communes]]; fights among merchants, nobles and the **popolo** often ended in rule by one strongman (**signori**).\n- [[patronage|Patronage]]: rulers, popes and rich families paid for art and scholarship, largely **to show status**. Their **courts** became centers of culture.\n- The **Medici** of Florence were bankers; **Cosimo** backed Ficino's Platonic Academy.\n- 1494: **Charles VIII** of France invaded Italy, starting long wars that drew in Spain. **Savonarola**, a friar, preached that God was punishing Italy's corruption; he got the king to spare Florence, but was later excommunicated and burned.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Humanism: new ideas",
+   "heading": "Humanism and Petrarch",
    "icon": "bulb",
-   "text": "[[humanism|Humanism]] was the study of the classics (Greek and Roman literature) with the belief that human nature and achievements were worth contemplating. **Petrarch** (1304-1374) is called the \"father of humanism\": he thought he was witnessing a new era and called the period between Rome and his own time the \"dark ages.\" Humanists stressed good Latin, rhetoric, history and moral philosophy, and humanist education became the basis for the education of well-off boys. Women like Cassandra Fedele also argued for learning. Pico della Mirandola wrote \"On the Dignity of Man,\" saying humans can shape their own nature. Ideals of [[virtu|virtu]] (talent and strength of character) and the ideal courtier appeared in works like Castiglione's Courtier.",
+   "text": "- [[humanism|Humanism]]: studying **Greek and Roman classics** and valuing human nature and achievement.\n- **Petrarch** (1304-1374), the \"father of humanism,\" saw himself living in a new era and called the time since Rome the \"**dark ages**.\"\n- Stressed good Latin, **rhetoric, history and moral philosophy**; humanist schooling became the norm for well-off boys.\n- **Pico della Mirandola**, \"On the Dignity of Man\": humans can **shape their own nature**.\n- Contrast: Italian humanists = classics and human dignity; northern **Christian humanists** = classics plus **church reform**.\n- [[virtu|Virtu]]: talent, ability and strength of character (not religious virtue). **Castiglione**'s The Courtier described the ideal courtier.\n- Women such as **Cassandra Fedele** argued for women's learning, but humanist schooling mostly served boys.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Machiavelli and political thought",
+   "heading": "Machiavelli's The Prince",
    "icon": "crown",
-   "text": "[[machiavelli|Niccolo Machiavelli]] wrote The Prince, arguing that governments should be judged not by religious or moral ideals but by how well they provide **security, order and safety**. A ruler might need to act ruthlessly to keep power. It was a very secular view of politics, and scholars still argue whether he meant it. He had worked in Florence's government, then was tortured and imprisoned when the Medici returned.",
+   "text": "- [[machiavelli|Machiavelli]], a Florentine official, wrote **The Prince**.\n- Judge rulers by whether they provide **security, order and safety**, not by religious or moral ideals.\n- A ruler may need to be **ruthless** to keep power: a **secular** view of politics. Scholars still argue whether he meant it literally.\n- Don't mix up: **Machiavelli** = secular power politics; **More** = moral satire of Europe; **Erasmus** = reform the church by returning to early Christianity.\n- He had served Florence's republican government; he was **tortured and jailed** when the Medici returned to power.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Christian humanists in the north",
+   "heading": "Christian humanists: Erasmus and More",
    "icon": "cross",
-   "text": "Northern humanists, called [[christianhum|Christian humanists]], wanted to combine the best of classical and Christian cultures. **Erasmus** of Rotterdam (c. 1466-1536) called for a \"rebirth\" of the ideals of the early church and criticized the church of his day. **Thomas More** (1478-1535) wrote [[utopia|Utopia]] (1516), describing an imaginary perfect society as a way to criticize European society.",
+   "text": "- Northern [[christianhum|Christian humanists]] combined **classical learning with Christian piety**, aiming at **church reform**.\n- **Erasmus** of Rotterdam: a \"rebirth\" of the ideals of the **early church**; criticized the church of his day.\n- **Thomas More**'s [[utopia|Utopia]] (1516): an imaginary perfect society used to **criticize European society**.\n- Their sharp criticism of church abuses, spread by printing, helped prepare the Reformation.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Printing changes everything",
+   "heading": "Printing and Gutenberg",
    "icon": "book",
-   "text": "Johannes [[gutenberg|Gutenberg]] developed printing with **movable metal type** (the technique originated in China and Korea). Printing cut the cost of books, spread ideas fast (before, ideas spread slowly by hand copying), and prepared for the Reformation. Estimates of 15-20 million books printed by 1500.",
+   "text": "- [[gutenberg|Gutenberg]]: printing with **movable metal type** (the technique began in **China and Korea**).\n- Books became much **cheaper**; ideas spread fast instead of by slow, error-prone hand copying, and more people could read the same texts.\n- About **15-20 million** books by 1500, a flood compared with hand-copied manuscripts. Printing prepared the way for the **Reformation**.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Renaissance art",
+   "heading": "Renaissance art and artists",
    "icon": "star",
-   "text": "Art reflected new ideals: realism, classical models, and individual genius. Artists painted and sculpted mostly on commission from wealthy patrons (for example Pope Julius II ordered Michelangelo to paint the Sistine Chapel ceiling in 1508). **Leonardo da Vinci** was the model of the \"genius\": painter, scientist, engineer who studied anatomy by dissection. **Michelangelo** made David (1501-1504) and the Last Judgment; **Raphael** painted frescoes in the papal apartments and became the most sought-after artist in Europe. In the north, Flemish painters like Jan van Eyck were seen as equal to Italians. Women artists like Sofonisba Anguissola also found success. Architecture, like Palladio's villas, copied classical styles.",
+   "text": "- Ideals: **realism**, classical models, individual **genius**. Artists went from anonymous craftsmen to celebrated individuals, but most work was still **commissioned** by patrons.\n- **Leonardo da Vinci**: painter, scientist, engineer; studied anatomy by dissection; the model \"genius.\"\n- **Michelangelo**: the statue **David** (1501-1504); the **Sistine Chapel** ceiling for **Pope Julius II**; the Last Judgment.\n- **Raphael**: frescoes in the papal apartments; Europe's most sought-after artist.\n- North: **Jan van Eyck** and Flemish painters, seen as equal to the Italians.\n- **Sofonisba Anguissola**: a successful woman artist. **Palladio**'s villas copied classical architecture.",
    "extra": false,
    "images": [
     {
@@ -102,7 +102,7 @@
   {
    "heading": "Social hierarchies and gender",
    "icon": "hat",
-   "text": "Renaissance society was hierarchical: clergy, nobles, commoners, and the poor, with rules about clothing showing rank. Gender roles were firm, and there was a long-running \"debate about women.\" Wealthy men displayed power in clothing.",
+   "text": "- Ranks: clergy, nobles, commoners, the poor; **clothing laws** (sumptuary laws) showed rank, and new wealth from trade blurred old lines.\n- Firm gender roles and a long \"**debate about women**\" over their nature and proper place; wealthy men showed power through rich clothing.",
    "extra": false,
    "images": [
     {
@@ -112,24 +112,17 @@
    ]
   },
   {
-   "heading": "The rise of nation-states: France, England, Spain",
+   "heading": "Nation-states: France, England, Spain",
    "icon": "crown",
-   "text": "Stronger monarchies grew in this period. **France:** Charles VII (r. 1422-1461), crowned thanks to Joan of Arc, expelled the English except Calais by 1453 and reorganized the royal council. **England:** Henry VII (r. 1485-1509), the first Tudor, restored royal prestige, crushed noble power and built up the treasury. **Spain:** the marriage of Ferdinand of Aragon and Isabella of Castile (1469) joined two kingdoms (though administration stayed separate), and in January 1492 they captured Granada, ending the reconquista. New taxes and better tax collection helped build these states.",
+   "text": "- [[newmon|New monarchs]] built stronger states with **new taxes and better tax collection**.\n- **France: Charles VII** (crowned at Reims thanks to Joan of Arc) drove out the English except Calais and reorganized the royal council.\n- **England: Henry VII** (r. 1485-1509), the first **Tudor**, ended years of noble feuding, crushed noble power, restored royal prestige, filled the treasury.\n- **Spain:** **Ferdinand and Isabella** married (1469), joining Aragon and Castile, which kept **separate administrations**. They took **Granada (1492)**, ending the reconquista.\n- Don't mix up: **Charles VII** expelled the English from France; **Charles VIII** invaded Italy in 1494.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "Ferdinand, Isabella and the Inquisition",
+   "heading": "Conversos and the Inquisition",
    "icon": "cross",
-   "text": "The Spanish crown expelled Jews and forced conversions. The [[conversos|conversos]] (\"New Christians\") were Jews who converted to Christianity; many were well educated and held prominent positions, but the **Inquisition** investigated them with suspicion and developed a new kind of anti-Semitism based on \"blood.\"",
+   "text": "- Spain **expelled Jews** who refused to convert and forced conversions.\n- [[conversos|Conversos]] (\"New Christians\"): converted Jews, many educated and prominent.\n- The **Inquisition** investigated them with suspicion and built a new **anti-Semitism based on \"blood\"** rather than religion.",
    "extra": false,
-   "images": []
-  },
-  {
-   "heading": "Italian wars and diplomacy (extra)",
-   "icon": "swords",
-   "text": "Italian city-states fought and made alliances constantly. The French invasion of 1494 began long wars that drew in Spain and the Habsburgs.",
-   "extra": true,
    "images": []
   }
  ],
@@ -138,111 +131,122 @@
    "id": "renaissance",
    "name": "Renaissance",
    "icon": "star",
-   "what": "A 'rebirth' of classical learning and culture, beginning in Italy about 1350.",
+   "what": "'Rebirth' of classical learning and culture.",
    "who": "Italian city-states, patrons, humanists, artists.",
-   "why": "Wealth from trade and competition among cities.",
-   "outcome": "New art, ideas, printing and stronger states.",
-   "whyItMatters": "Define it.",
+   "why": "Trade wealth and city rivalry.",
+   "outcome": "New art, humanism, spread north.",
+   "whyItMatters": "Began in Italy, not the north.",
    "onFinal": true
   },
   {
    "id": "communes",
    "name": "Communes",
    "icon": "castle",
-   "what": "Self-governing city governments in northern Italy.",
-   "who": "Merchants and nobles.",
-   "why": "Cities wanted independence from emperors and popes.",
-   "outcome": "Often replaced by rule of a single strongman (signori).",
-   "whyItMatters": "Key term.",
+   "what": "Self-governing northern Italian cities.",
+   "who": "Merchants, nobles, the popolo.",
+   "why": "Independence from emperors and popes.",
+   "outcome": "Often fell to strongmen (signori).",
+   "whyItMatters": "Self-rule that often became one-man rule.",
    "onFinal": true
   },
   {
    "id": "patronage",
    "name": "Patronage",
    "icon": "coin",
-   "what": "Financial support for artists, writers and scholars by wealthy people.",
+   "what": "Paying for art and scholarship.",
    "who": "Medici, popes, princes.",
-   "why": "To show status and promote culture.",
-   "outcome": "Gave artists freedom and money, and shaped their work.",
-   "whyItMatters": "Key term.",
+   "why": "Show status and power.",
+   "outcome": "Shaped what artists made.",
+   "whyItMatters": "Art as display of power.",
    "onFinal": true
   },
   {
    "id": "humanism",
    "name": "Humanism",
-   "icon": "book",
-   "what": "Study of classical literature that valued human nature and achievements.",
-   "who": "Petrarch, Pico, Erasmus.",
-   "why": "Rediscovery of Greek and Roman writings.",
-   "outcome": "Humanist education shaped schools.",
-   "whyItMatters": "Key term.",
+   "icon": "bulb",
+   "what": "Study of the classics valuing human achievement.",
+   "who": "Petrarch, Pico.",
+   "why": "Rediscovered Greek and Roman texts.",
+   "outcome": "Shaped elite education.",
+   "whyItMatters": "Classics plus human dignity.",
    "onFinal": true
   },
   {
    "id": "virtu",
    "name": "Virtu",
    "icon": "star",
-   "what": "Renaissance idea of talent, strength and character in a person.",
-   "who": "Humanists and rulers.",
+   "what": "Talent and strength of character.",
+   "who": "Humanists, rulers.",
    "why": "Admiration for ancient heroes.",
-   "outcome": "Part of the ideal of the Renaissance man.",
-   "whyItMatters": "Key term.",
-   "onFinal": false
+   "outcome": "Ideal of the Renaissance man.",
+   "whyItMatters": "Ability, not virtue in the religious sense.",
+   "onFinal": true
   },
   {
    "id": "machiavelli",
    "name": "Niccolo Machiavelli",
-   "icon": "scroll",
-   "what": "Florentine political thinker who wrote The Prince.",
-   "who": "Machiavelli and the Medici.",
-   "why": "He wanted a secular view of government.",
-   "outcome": "Judged government by security and order.",
-   "whyItMatters": "Famous Renaissance political thinker.",
+   "icon": "crown",
+   "what": "Florentine author of The Prince.",
+   "who": "Served Florence; jailed by the Medici.",
+   "why": "Wanted a practical view of power.",
+   "outcome": "Rulers judged by security and order.",
+   "whyItMatters": "Secular politics.",
    "onFinal": true
   },
   {
    "id": "christianhum",
    "name": "Christian humanists",
    "icon": "cross",
-   "what": "Northern humanists who combined classical and Christian ideals.",
+   "what": "Northern humanists joining classics and Christianity.",
    "who": "Erasmus, Thomas More.",
-   "why": "They wanted church reform.",
-   "outcome": "Their criticisms prepared for the Reformation.",
-   "whyItMatters": "Key term.",
+   "why": "Wanted church reform.",
+   "outcome": "Prepared the Reformation.",
+   "whyItMatters": "Northern and religious, unlike Italian humanism.",
    "onFinal": true
   },
   {
    "id": "utopia",
    "name": "Utopia",
    "icon": "globe",
-   "what": "Thomas More's 1516 book describing an ideal society.",
-   "who": "More.",
-   "why": "Used a fictional island to criticize Europe.",
+   "what": "More's 1516 book about an ideal island society.",
+   "who": "Thomas More.",
+   "why": "Criticize Europe.",
    "outcome": "Widely read.",
-   "whyItMatters": "Famous text.",
-   "onFinal": false
+   "whyItMatters": "Satire of Europe, not a plan for a colony.",
+   "onFinal": true
   },
   {
    "id": "gutenberg",
    "name": "Johannes Gutenberg",
    "icon": "book",
-   "what": "Inventor of printing with movable metal type in Europe.",
-   "who": "Gutenberg and assistants.",
+   "what": "Developed movable metal type in Europe.",
+   "who": "Gutenberg.",
    "why": "Demand for books.",
-   "outcome": "Cheap books spread ideas.",
-   "whyItMatters": "Big change.",
+   "outcome": "Cheap books; 15-20 million by 1500.",
+   "whyItMatters": "Technique first came from China and Korea.",
+   "onFinal": true
+  },
+  {
+   "id": "newmon",
+   "name": "New monarchs",
+   "icon": "crown",
+   "what": "Rulers who built stronger, centralized states.",
+   "who": "Charles VII, Henry VII, Ferdinand and Isabella.",
+   "why": "Recovery after war and disorder.",
+   "outcome": "Better taxes, weaker nobles, larger states.",
+   "whyItMatters": "Know who did what.",
    "onFinal": true
   },
   {
    "id": "conversos",
-   "name": "Conversos (New Christians)",
+   "name": "Conversos",
    "icon": "cross",
-   "what": "Jews who converted to Christianity in Spain.",
-   "who": "Conversos and the Inquisition.",
-   "why": "Pressure to convert.",
-   "outcome": "Faced suspicion and a new kind of anti-Semitism.",
-   "whyItMatters": "Key term.",
-   "onFinal": false
+   "what": "Spanish Jews who converted to Christianity.",
+   "who": "Conversos, the Inquisition.",
+   "why": "Forced conversion.",
+   "outcome": "Suspicion; 'blood' anti-Semitism.",
+   "whyItMatters": "Persecuted even after converting.",
+   "onFinal": true
   }
  ],
  "questions": [
@@ -251,41 +255,41 @@
    "topic": "ital",
    "prompt": "Why did the Renaissance begin in Italy?",
    "options": [
-    "The Black Death",
-    "Papal rule",
-    "Wealth from trade and competition among self-governing city-states",
-    "Lack of cities"
+    "A strong united Italian monarchy",
+    "Support from the Holy Roman Emperor",
+    "Trade wealth and rivalry among city-states",
+    "The arrival of printing and cheap books from Germany"
    ],
    "answer": 2,
-   "explanation": "Rich cities supported art and learning.",
+   "explanation": "Rich, competing cities funded culture.",
    "id": "c12q1"
   },
   {
    "type": "mc",
    "topic": "ital",
-   "prompt": "What were communes?",
+   "prompt": "Why did wealthy Italians practice patronage?",
    "options": [
-    "Guilds",
-    "Monasteries",
-    "Royal courts",
-    "Self-governing city governments in northern Italy"
+    "Largely to show their status and power",
+    "Mostly because guilds required it by law",
+    "To train artists for church service only",
+    "To spread Protestant ideas through art"
    ],
-   "answer": 3,
-   "explanation": "Merchants and nobles ran them.",
+   "answer": 0,
+   "explanation": "Art displayed wealth and status.",
    "id": "c12q2"
   },
   {
    "type": "mc",
    "topic": "ital",
-   "prompt": "What is patronage?",
+   "prompt": "What often happened to Italian communes?",
    "options": [
-    "A tax",
-    "A guild",
-    "Financial support for artists and scholars by wealthy people",
-    "A type of art"
+    "They were ruled directly by the pope",
+    "They united into one Italian kingdom",
+    "They were taken over by guilds of artists and craftsmen",
+    "Power struggles led to rule by a single strongman"
    ],
-   "answer": 2,
-   "explanation": "It shaped Renaissance art.",
+   "answer": 3,
+   "explanation": "The signori took over.",
    "id": "c12q3"
   },
   {
@@ -299,265 +303,357 @@
     "The Habsburgs"
    ],
    "answer": 2,
-   "explanation": "Cosimo de' Medici supported Ficino.",
+   "explanation": "Cosimo de' Medici backed Ficino's Platonic Academy.",
    "id": "c12q4"
   },
   {
    "type": "mc",
    "topic": "ital",
-   "prompt": "Who preached against Florence's corruption and was burned?",
+   "prompt": "What did Savonarola preach after the French invasion of 1494?",
    "options": [
-    "Erasmus",
-    "Savonarola",
-    "Petrarch",
-    "Machiavelli"
+    "Italy should unite under one king",
+    "God was punishing Italy for its corruption",
+    "Florence should ally with France against the pope",
+    "The Medici should return to power"
    ],
    "answer": 1,
-   "explanation": "The French invasion of 1494 followed his predictions.",
+   "explanation": "He was later excommunicated and burned.",
    "id": "c12q5"
   },
   {
-   "type": "mc",
-   "topic": "hum",
-   "prompt": "What is humanism?",
-   "options": [
-    "A type of art",
-    "Study of classics valuing human nature and achievements",
-    "Study of religion only",
-    "Study of math"
+   "type": "match",
+   "topic": "ital",
+   "prompt": "Match each Italian term to its meaning:",
+   "pairs": [
+    [
+     "Communes",
+     "Self-governing cities"
+    ],
+    [
+     "Popolo",
+     "The middling people"
+    ],
+    [
+     "Signori",
+     "Single strongmen rulers"
+    ],
+    [
+     "Patronage",
+     "Paying for art to show status"
+    ]
    ],
-   "answer": 1,
-   "explanation": "It was based on Greek and Roman texts.",
+   "explanation": "Italian political vocabulary.",
    "id": "c12q6"
   },
   {
    "type": "mc",
    "topic": "hum",
-   "prompt": "Who is often called the father of humanism?",
+   "prompt": "Why is Petrarch called the 'father of humanism'?",
    "options": [
-    "Machiavelli",
-    "Pico",
-    "Erasmus",
-    "Petrarch"
+    "He invented movable type to spread classical texts",
+    "He named the time since Rome the 'dark ages'",
+    "He called for a rebirth of the early church",
+    "He wrote The Prince on secular politics"
    ],
-   "answer": 3,
-   "explanation": "He called the Middle Ages the 'dark ages'.",
+   "answer": 1,
+   "explanation": "Gutenberg = printing; Machiavelli = The Prince; Erasmus = early church.",
    "id": "c12q7"
   },
   {
    "type": "mc",
    "topic": "hum",
-   "prompt": "What did Pico della Mirandola's 'On the Dignity of Man' argue?",
+   "prompt": "What did Pico della Mirandola argue in 'On the Dignity of Man'?",
    "options": [
-    "Kings are divine",
-    "Humans are sinful",
+    "Rulers must be feared rather than loved",
     "Humans can shape their own nature",
-    "Nature is dominant"
+    "Humans are bound by original sin",
+    "Society should be organized like Utopia"
    ],
-   "answer": 2,
-   "explanation": "It praised human capacity.",
+   "answer": 1,
+   "explanation": "A core humanist claim.",
    "id": "c12q8"
   },
   {
    "type": "mc",
    "topic": "hum",
-   "prompt": "What did humanist education become the basis for?",
+   "prompt": "Which subjects did humanist education stress?",
    "options": [
-    "Military training",
-    "Church schools",
-    "Universities for peasants",
-    "Education of well-to-do urban boys and men"
+    "Latin, rhetoric, history and moral philosophy",
+    "Rhetoric, engineering, anatomy and law",
+    "Greek, mathematics, astronomy, and medicine for doctors",
+    "Latin, theology, canon law and logic"
    ],
-   "answer": 3,
-   "explanation": "It spread through Europe.",
+   "answer": 0,
+   "explanation": "The second option is a medieval university curriculum.",
    "id": "c12q9"
   },
   {
    "type": "mc",
-   "topic": "mach",
-   "prompt": "What did Machiavelli argue in The Prince?",
+   "topic": "hum",
+   "prompt": "The Renaissance idea of virtu meant",
    "options": [
-    "Church should rule",
-    "Rulers should be saintly",
-    "Governments should be judged by security and order, not by moral ideals",
-    "Democracy is best"
+    "religious devotion and humility before God",
+    "wealth gained through trade",
+    "talent and strength of character",
+    "obedience to the church"
    ],
    "answer": 2,
-   "explanation": "He took a secular view.",
+   "explanation": "It described the ideal of the capable individual.",
    "id": "c12q10"
   },
   {
    "type": "mc",
-   "topic": "mach",
-   "prompt": "What happened to Machiavelli when the Medici returned to power?",
+   "topic": "hum",
+   "prompt": "Which work described the ideal courtier?",
    "options": [
-    "He moved to France",
-    "He was crowned",
-    "He became a cardinal",
-    "He was arrested, tortured and imprisoned"
+    "Machiavelli's The Prince",
+    "Pico's On the Dignity of Man",
+    "More's Utopia",
+    "Castiglione's The Courtier"
    ],
    "answer": 3,
-   "explanation": "He was suspected of plotting.",
+   "explanation": "The Prince describes a ruler, not a courtier.",
    "id": "c12q11"
   },
   {
    "type": "mc",
    "topic": "mach",
-   "prompt": "Which of these describes Machiavelli's view of politics?",
+   "prompt": "According to Machiavelli, how should rulers be judged?",
    "options": [
-    "Democratic",
-    "Utopian",
-    "Secular and realistic",
-    "Religious"
+    "By whether they follow Christian moral teaching and the church",
+    "By whether they protect the church's lands",
+    "By whether they share power with assemblies",
+    "By whether they provide security, order and safety"
    ],
-   "answer": 2,
-   "explanation": "He said a ruler might act ruthlessly.",
+   "answer": 3,
+   "explanation": "A secular standard.",
    "id": "c12q12"
   },
   {
    "type": "mc",
-   "topic": "chr",
-   "prompt": "What did Christian humanists want?",
+   "topic": "mach",
+   "prompt": "Why is The Prince considered a secular work?",
    "options": [
-    "To combine the best of classical and Christian cultures",
-    "To restore Latin",
-    "To reject Christianity",
-    "To end universities"
+    "It attacks the papacy and calls for its complete abolition",
+    "It was written in Italian rather than Latin",
+    "It praises ancient Roman gods over Christianity",
+    "It judges politics by results, not by religious ideals"
    ],
-   "answer": 0,
-   "explanation": "Erasmus and More were leaders.",
+   "answer": 3,
+   "explanation": "Results, not religion.",
    "id": "c12q13"
   },
   {
    "type": "mc",
-   "topic": "chr",
-   "prompt": "What did Erasmus criticize?",
+   "topic": "mach",
+   "prompt": "What happened to Machiavelli when the Medici returned to Florence?",
    "options": [
-    "The church of his day for straying from early church ideals",
-    "Merchants",
-    "Kings",
-    "Printing"
+    "He fled to France with Charles VIII",
+    "He was tortured and imprisoned",
+    "He was burned with Savonarola",
+    "He became their chief adviser"
    ],
-   "answer": 0,
-   "explanation": "He wanted a renaissance of early Christianity.",
+   "answer": 1,
+   "explanation": "Savonarola was burned, not Machiavelli.",
    "id": "c12q14"
   },
   {
    "type": "mc",
-   "topic": "chr",
-   "prompt": "What is Thomas More's Utopia?",
+   "topic": "mach",
+   "prompt": "Which statement best fits Machiavelli's advice?",
    "options": [
-    "A prayer",
-    "A history",
-    "A law",
-    "A description of an ideal society that criticized Europe"
+    "A ruler should rule only by Christian virtue and mercy",
+    "A ruler may have to act ruthlessly to keep power",
+    "A ruler should rely on mercenaries",
+    "A ruler should share power with the communes"
    ],
-   "answer": 3,
-   "explanation": "Published in 1516.",
+   "answer": 1,
+   "explanation": "Security comes first.",
    "id": "c12q15"
   },
   {
    "type": "mc",
-   "topic": "print",
-   "prompt": "Who developed printing with movable metal type in Europe?",
+   "topic": "chr",
+   "prompt": "How did Christian humanists differ from Italian humanists?",
    "options": [
-    "Erasmus",
-    "Gutenberg",
-    "Petrarch",
-    "Gutenberg's rival Caxton"
+    "They rejected classical learning entirely",
+    "They worked mainly as painters and sculptors for patrons",
+    "They focused on secular politics and power",
+    "They focused on church reform and Christian piety"
    ],
-   "answer": 1,
-   "explanation": "The technique originated in China and Korea.",
+   "answer": 3,
+   "explanation": "Classical plus Christian ideals.",
    "id": "c12q16"
   },
   {
    "type": "mc",
-   "topic": "print",
-   "prompt": "What was one result of printing?",
+   "topic": "chr",
+   "prompt": "What did Erasmus call for?",
    "options": [
-    "Education declined",
-    "Books became rarer",
-    "Fewer books",
-    "Cheap books spread ideas faster"
+    "A rebirth of the ideals of the early church",
+    "An end to all classical learning",
+    "A council to elect a new pope",
+    "A new church run by national kings instead of popes"
    ],
-   "answer": 3,
-   "explanation": "Before, ideas spread by hand copying.",
+   "answer": 0,
+   "explanation": "He criticized the church of his day.",
    "id": "c12q17"
   },
   {
    "type": "mc",
-   "topic": "print",
-   "prompt": "Why did printing matter for the Reformation?",
+   "topic": "chr",
+   "prompt": "What was the purpose of More's Utopia?",
    "options": [
-    "It spread ideas quickly",
-    "It banned the Bible",
-    "It was illegal",
-    "It stopped reading"
+    "To defend the pope against reformers",
+    "To criticize European society through an imaginary one",
+    "To plan a real colony in the New World",
+    "To praise Henry VII's strong, centralized Tudor government"
    ],
-   "answer": 0,
-   "explanation": "It prepared the way.",
+   "answer": 1,
+   "explanation": "A satire, not a plan.",
    "id": "c12q18"
   },
   {
-   "type": "mc",
-   "topic": "art",
-   "prompt": "Who painted the Sistine Chapel ceiling for Pope Julius II?",
-   "options": [
-    "Raphael",
-    "Michelangelo",
-    "Leonardo",
-    "Botticelli"
+   "type": "match",
+   "topic": "chr",
+   "prompt": "Match each thinker to his work or idea:",
+   "pairs": [
+    [
+     "Erasmus",
+     "Rebirth of early church ideals"
+    ],
+    [
+     "Thomas More",
+     "Utopia"
+    ],
+    [
+     "Machiavelli",
+     "The Prince"
+    ],
+    [
+     "Petrarch",
+     "Called the past the 'dark ages'"
+    ]
    ],
-   "answer": 1,
-   "explanation": "Commissioned in 1508.",
+   "explanation": "Humanists north and south.",
    "id": "c12q19"
   },
   {
    "type": "mc",
-   "topic": "art",
-   "prompt": "Who is the model of the Renaissance 'genius' who dissected bodies?",
+   "topic": "chr",
+   "prompt": "How did Christian humanists influence the Reformation?",
    "options": [
-    "Leonardo da Vinci",
-    "Raphael",
-    "Van Eyck",
-    "Titian"
+    "They invented the printing press",
+    "They wrote the Council of Trent's decrees on doctrine",
+    "They led the Protestant armies",
+    "Their criticism of the church prepared the way"
    ],
-   "answer": 0,
-   "explanation": "He studied anatomy and engineering.",
+   "answer": 3,
+   "explanation": "Printing also helped spread their ideas.",
    "id": "c12q20"
   },
   {
    "type": "mc",
-   "topic": "art",
-   "prompt": "How did most Renaissance artists work?",
+   "topic": "print",
+   "prompt": "What did Gutenberg develop?",
    "options": [
-    "Independently",
-    "On commission from wealthy patrons",
-    "In monasteries",
-    "As soldiers"
+    "Printing with movable metal type",
+    "A copying system for monasteries",
+    "Woodblock printing for playing cards",
+    "The first paper made in Europe"
    ],
-   "answer": 1,
-   "explanation": "They depended on patrons.",
+   "answer": 0,
+   "explanation": "The technique began in China and Korea.",
    "id": "c12q21"
   },
   {
    "type": "mc",
-   "topic": "art",
-   "prompt": "Which Flemish painter was seen as equal to the Italians?",
+   "topic": "print",
+   "prompt": "Where did movable type printing originate?",
    "options": [
-    "Holbein",
-    "Durer",
-    "Jan van Eyck",
-    "Titian"
+    "Byzantium",
+    "China and Korea",
+    "The Ottoman Empire",
+    "Germany and Italy"
+   ],
+   "answer": 1,
+   "explanation": "Gutenberg developed it in Europe.",
+   "id": "c12q22"
+  },
+  {
+   "type": "mc",
+   "topic": "print",
+   "prompt": "What was the most important effect of printing?",
+   "options": [
+    "Ideas spread quickly and cheaply",
+    "Latin replaced local languages",
+    "Books became rare and expensive luxury items",
+    "The church controlled all books"
+   ],
+   "answer": 0,
+   "explanation": "It prepared the way for the Reformation.",
+   "id": "c12q23"
+  },
+  {
+   "type": "mc",
+   "topic": "print",
+   "prompt": "About how many books had been printed by 1500?",
+   "options": [
+    "1-2 million",
+    "About 50,000",
+    "150-200 million",
+    "15-20 million"
+   ],
+   "answer": 3,
+   "explanation": "A huge jump.",
+   "id": "c12q24"
+  },
+  {
+   "type": "mc",
+   "topic": "art",
+   "prompt": "Which ideals did Renaissance art stress?",
+   "options": [
+    "Emotion, drama and wild nature",
+    "Symbolism, flat images and anonymous craftsmen",
+    "Pastel colors and ornate interiors",
+    "Realism, classical models and individual genius"
+   ],
+   "answer": 3,
+   "explanation": "Rococo and romanticism came later.",
+   "id": "c12q25"
+  },
+  {
+   "type": "mc",
+   "topic": "art",
+   "prompt": "Who commissioned Michelangelo to paint the Sistine Chapel ceiling?",
+   "options": [
+    "Ferdinand of Aragon",
+    "Pope Julius II",
+    "Charles VIII",
+    "Cosimo de' Medici"
+   ],
+   "answer": 1,
+   "explanation": "Most Renaissance art was commissioned.",
+   "id": "c12q26"
+  },
+  {
+   "type": "mc",
+   "topic": "art",
+   "prompt": "Which artist was the model of the Renaissance 'genius'?",
+   "options": [
+    "Palladio",
+    "Jan van Eyck of Flanders",
+    "Leonardo da Vinci",
+    "Raphael"
    ],
    "answer": 2,
-   "explanation": "Northern artists rivaled Italians.",
-   "id": "c12q22"
+   "explanation": "Painter, scientist, engineer, anatomist.",
+   "id": "c12q27"
   },
   {
    "type": "match",
    "topic": "art",
-   "prompt": "Match each artist with a work or role:",
+   "prompt": "Match each artist to the work or fact:",
    "pairs": [
     [
      "Michelangelo",
@@ -568,329 +664,195 @@
      "Frescoes in the papal apartments"
     ],
     [
-     "Leonardo da Vinci",
-     "Genius, anatomy and engineering"
+     "Jan van Eyck",
+     "Flemish master equal to the Italians"
     ],
     [
-     "Jan van Eyck",
-     "Flemish painter"
+     "Sofonisba Anguissola",
+     "Successful woman artist"
     ]
    ],
-   "explanation": "Renaissance artists were varied.",
-   "id": "c12q23"
-  },
-  {
-   "type": "mc",
-   "topic": "states",
-   "prompt": "Which king restored royal prestige in England and crushed noble power?",
-   "options": [
-    "Edward III",
-    "Henry VIII",
-    "Richard II",
-    "Henry VII"
-   ],
-   "answer": 3,
-   "explanation": "He was the first Tudor.",
-   "id": "c12q24"
-  },
-  {
-   "type": "mc",
-   "topic": "states",
-   "prompt": "What did Charles VII do for France?",
-   "options": [
-    "Lost the war",
-    "Became emperor",
-    "Ended the nobility",
-    "Revived the monarchy and expelled the English except Calais"
-   ],
-   "answer": 3,
-   "explanation": "By 1453 the English were expelled.",
-   "id": "c12q25"
-  },
-  {
-   "type": "mc",
-   "topic": "states",
-   "prompt": "What marriage joined Spanish kingdoms in 1469?",
-   "options": [
-    "Philip and Mary",
-    "Charles and Isabella",
-    "Ferdinand of Aragon and Isabella of Castile",
-    "Henry and Catherine"
-   ],
-   "answer": 2,
-   "explanation": "Administration stayed separate.",
-   "id": "c12q26"
-  },
-  {
-   "type": "mc",
-   "topic": "states",
-   "prompt": "What ended in January 1492?",
-   "options": [
-    "The Inquisition",
-    "The reconquista, with the capture of Granada",
-    "The Hundred Years' War",
-    "The Black Death"
-   ],
-   "answer": 1,
-   "explanation": "Ferdinand and Isabella entered Granada.",
-   "id": "c12q27"
-  },
-  {
-   "type": "mc",
-   "topic": "states",
-   "prompt": "What helped build Renaissance states?",
-   "options": [
-    "Feudal levies",
-    "Free trade",
-    "Weak kings",
-    "New taxes and better tax collection"
-   ],
-   "answer": 3,
-   "explanation": "Taxes were unpopular.",
+   "explanation": "Renaissance artists.",
    "id": "c12q28"
   },
   {
    "type": "mc",
-   "topic": "conv",
-   "prompt": "Who were conversos?",
+   "topic": "art",
+   "prompt": "How did most Renaissance artists get their work?",
    "options": [
-    "Priests",
-    "Jews who converted to Christianity in Spain",
-    "Merchants",
-    "Muslims"
+    "By selling paintings in open markets",
+    "Through state art academies",
+    "On commission from wealthy patrons",
+    "As salaried guild officials"
    ],
-   "answer": 1,
-   "explanation": "They were also called New Christians.",
+   "answer": 2,
+   "explanation": "Patrons shaped the art.",
    "id": "c12q29"
   },
   {
    "type": "mc",
-   "topic": "conv",
-   "prompt": "What did the Inquisition do regarding conversos?",
+   "topic": "art",
+   "prompt": "Palladio is known for",
    "options": [
-    "Expelled Christians",
-    "Protected them",
-    "Honored them",
-    "Investigated them and developed a new type of anti-Semitism"
+    "statues of biblical heroes",
+    "Flemish oil paintings",
+    "frescoes in the Sistine Chapel for the pope",
+    "villas modeled on classical architecture"
    ],
    "answer": 3,
-   "explanation": "Many were sincere Christians.",
+   "explanation": "Architecture copied classical styles.",
    "id": "c12q30"
   },
   {
    "type": "mc",
-   "topic": "conv",
-   "prompt": "Why were conversos prominent in Spain?",
+   "topic": "states",
+   "prompt": "What did Henry VII do as the first Tudor king?",
    "options": [
-    "They were soldiers",
-    "Many were well educated and held positions in government, church, medicine and law",
-    "They were poor",
-    "They were peasants"
+    "Drove the English out of France except Calais",
+    "Crushed noble power and filled the treasury",
+    "Married Isabella and joined two kingdoms",
+    "Took Granada and ended the reconquista"
    ],
    "answer": 1,
-   "explanation": "This made them targets.",
+   "explanation": "Charles VII expelled the English; Ferdinand and Isabella took Granada.",
    "id": "c12q31"
   },
   {
    "type": "mc",
-   "topic": "conv",
-   "prompt": "What did the Spanish crown do to Jews?",
+   "topic": "states",
+   "prompt": "What did the marriage of Ferdinand and Isabella do?",
    "options": [
-    "Made them nobles",
-    "Gave land",
-    "Protected them",
-    "Pressured conversion and expelled those who refused"
+    "United Aragon and Castile, but with separate administrations",
+    "Joined Aragon and Castile into one fully unified government",
+    "Joined Spain and Portugal under one crown",
+    "Ended the Hundred Years' War"
    ],
-   "answer": 3,
-   "explanation": "Ferdinand and Isabella pursued religious unity.",
+   "answer": 0,
+   "explanation": "Administration stayed separate.",
    "id": "c12q32"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "What is virtu?",
+   "topic": "states",
+   "prompt": "What did Ferdinand and Isabella achieve in 1492?",
    "options": [
-    "A currency",
-    "Talent and strength of character",
-    "A religion",
-    "A Renaissance dance"
+    "The final defeat of the English at Calais",
+    "The conquest of Naples from France",
+    "The capture of Granada, ending the reconquista",
+    "The union of Spain and Portugal"
    ],
-   "answer": 1,
-   "explanation": "A Renaissance ideal.",
+   "answer": 2,
+   "explanation": "Granada was the last Muslim kingdom in Spain.",
    "id": "c12q33"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "What were the signori?",
+   "topic": "states",
+   "prompt": "Which French king drove the English out of all of France except Calais?",
    "options": [
-    "Priests",
-    "Strongmen who ruled Italian cities",
-    "Merchants",
-    "Peasants"
+    "Philip VI",
+    "Charles VII",
+    "Charles VIII",
+    "Louis XI"
    ],
    "answer": 1,
-   "explanation": "Rule often passed to them.",
+   "explanation": "Charles VIII invaded Italy in 1494.",
    "id": "c12q34"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was the Platonic Academy?",
-   "options": [
-    "A university",
-    "A church",
-    "Informal lectures by Marsilio Ficino under Medici patronage",
-    "A guild"
-   ],
-   "answer": 2,
-   "explanation": "It promoted Platonic ideas.",
-   "id": "c12q35"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did Cassandra Fedele represent?",
-   "options": [
-    "Women's participation in humanist learning",
-    "A queen",
-    "A saint",
-    "A painter"
-   ],
-   "answer": 0,
-   "explanation": "She gave orations.",
-   "id": "c12q36"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What happened in 1494?",
-   "options": [
-    "Columbus sailed",
-    "Constantinople fell",
-    "The Reformation began",
-    "The French king Charles VIII invaded Italy"
-   ],
-   "answer": 3,
-   "explanation": "It began long wars.",
-   "id": "c12q37"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "How did Renaissance people show rank?",
-   "options": [
-    "By hairstyles only",
-    "By speaking",
-    "By clothing and consumption",
-    "By religion"
-   ],
-   "answer": 2,
-   "explanation": "Wealthy men displayed power with silks and pearls.",
-   "id": "c12q38"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which Renaissance writer's book The Courtier described ideals?",
-   "options": [
-    "Petrarch",
-    "Erasmus",
-    "Pico",
-    "Castiglione"
-   ],
-   "answer": 3,
-   "explanation": "He described the ideal courtier.",
-   "id": "c12q39"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which of these painted for the pope?",
-   "options": [
-    "Holbein",
-    "Durer",
-    "Raphael",
-    "Van Eyck"
-   ],
-   "answer": 2,
-   "explanation": "He became the most sought-after artist in Europe.",
-   "id": "c12q40"
-  },
-  {
-   "type": "match",
-   "topic": "hum",
-   "prompt": "Match each thinker with his idea or work:",
-   "pairs": [
-    [
-     "Petrarch",
-     "Father of humanism"
-    ],
-    [
-     "Pico della Mirandola",
-     "On the Dignity of Man"
-    ],
-    [
-     "Machiavelli",
-     "The Prince"
-    ],
-    [
-     "Thomas More",
-     "Utopia"
-    ]
-   ],
-   "explanation": "These writers shaped Renaissance thought.",
-   "id": "c12q41"
   },
   {
    "type": "match",
    "topic": "states",
-   "prompt": "Match each ruler with his or her country and achievement:",
+   "prompt": "Match each new monarch to his or her achievement:",
    "pairs": [
     [
      "Charles VII",
-     "France: expelled the English except Calais"
+     "Expelled the English but for Calais"
     ],
     [
      "Henry VII",
-     "England: first Tudor, restored order"
+     "Crushed English noble power"
     ],
     [
      "Ferdinand and Isabella",
-     "Spain: joined crowns, took Granada"
+     "Took Granada"
     ],
     [
-     "Cosimo de' Medici",
-     "Florence: banker and patron"
+     "Charles VIII",
+     "Invaded Italy in 1494"
     ]
    ],
-   "explanation": "Renaissance states and patrons.",
-   "id": "c12q42"
+   "explanation": "New monarchs.",
+   "id": "c12q35"
   },
   {
-   "type": "match",
-   "topic": "ital",
-   "prompt": "Match each term with its meaning:",
-   "pairs": [
-    [
-     "Communes",
-     "Self-governing Italian cities"
-    ],
-    [
-     "Signori",
-     "Strongmen who ruled cities"
-    ],
-    [
-     "Patronage",
-     "Support for artists and scholars"
-    ],
-    [
-     "Virtu",
-     "Talent and strength of character"
-    ]
+   "type": "mc",
+   "topic": "states",
+   "prompt": "What helped all the new monarchs build stronger states?",
+   "options": [
+    "Support from the conciliar movement and councils",
+    "Alliances with the Italian communes",
+    "New taxes and better tax collection",
+    "Elected national assemblies"
    ],
-   "explanation": "Terms from Italy's Renaissance politics.",
-   "id": "c12q43"
+   "answer": 2,
+   "explanation": "Money made strong states.",
+   "id": "c12q36"
+  },
+  {
+   "type": "mc",
+   "topic": "conv",
+   "prompt": "Who were the conversos?",
+   "options": [
+    "Spanish Muslims who fled to North Africa after 1492",
+    "Spanish Jews who converted to Christianity",
+    "Christian converts to Judaism",
+    "Inquisitors who tried heretics"
+   ],
+   "answer": 1,
+   "explanation": "Also called New Christians.",
+   "id": "c12q37"
+  },
+  {
+   "type": "mc",
+   "topic": "conv",
+   "prompt": "What new form of anti-Semitism did the Spanish Inquisition develop?",
+   "options": [
+    "Suspicion based on 'blood' rather than religion",
+    "Suspicion based on refusal to convert",
+    "Suspicion based on language rather than blood",
+    "Suspicion based on wealth and trade rather than religion"
+   ],
+   "answer": 0,
+   "explanation": "Even converts were suspected.",
+   "id": "c12q38"
+  },
+  {
+   "type": "mc",
+   "topic": "conv",
+   "prompt": "What happened to Jews in Spain who refused to convert?",
+   "options": [
+    "They were sent to Granada",
+    "They were expelled",
+    "They were given special protection",
+    "They were made conversos by law"
+   ],
+   "answer": 1,
+   "explanation": "The crown expelled them.",
+   "id": "c12q39"
+  },
+  {
+   "type": "mc",
+   "topic": "conv",
+   "prompt": "Why were conversos especially targeted?",
+   "options": [
+    "They openly backed the French invasion of Italy in 1494",
+    "Many were educated and held prominent positions",
+    "They led Muslim revolts in Granada",
+    "Most had refused baptism"
+   ],
+   "answer": 1,
+   "explanation": "Their success bred suspicion.",
+   "id": "c12q40"
   }
  ]
 }

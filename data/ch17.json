@@ -1,6 +1,6 @@
 {
  "title": "The Expansion of Europe (1650-1800)",
- "intro": "In the 1700s most Europeans were still poor farmers. But under the surface things were changing: new farming methods, a population boom, rural factories-in-cottages, and a giant Atlantic trade network (built partly on slavery) set the stage for the [[cottage|Industrial Revolution]].",
+ "intro": "In the 1700s Europe's economy grew again, led by the Atlantic powers (the Dutch Republic, France and above all England). More food, more people, rural industry, trade wars and colonies all pushed each other forward.",
  "finalTopics": [
   {
    "id": "agri",
@@ -41,20 +41,18 @@
    "id": "slave",
    "name": "The Atlantic slave trade",
    "term": "slavetrade"
+  },
+  {
+   "id": "colonies",
+   "name": "Colonial societies and India",
+   "term": "plassey"
   }
  ],
  "sections": [
   {
-   "heading": "The big picture",
-   "icon": "globe",
-   "text": "Around 1700, life for most people was a struggle with poverty, bad harvests, landlords and tax collectors. But in the 1700s the European economy came out of the long crisis of the 1600s and started growing again. The leaders were the **Atlantic powers: the Dutch Republic, France and above all England**. More food, more people, more trade, and more colonies all pushed each other forward.",
-   "extra": false,
-   "images": []
-  },
-  {
    "heading": "Farming: from open fields to enclosure",
    "icon": "castle",
-   "text": "In 1700 at least 80 percent of western Europeans still lived off farming (except in the Dutch Republic and England). Harvests were awful by modern standards, and about every eight or nine years a bad harvest could kill a third of a village.\n\nThe old pattern was the [[openfield|open-field system]]: a village's land was split into big open fields cut into long narrow strips, and everybody plowed, sowed and harvested on the same schedule. Because wheat exhausts the soil, land had to lie **fallow** (unplanted) now and then. Peasants in eastern Europe were serfs, while western peasants were mostly free.\n\nThe breakthrough was a **new crop rotation** that got rid of the fallow year: alternate grain with nitrogen-restoring crops like **clover**, peas, beans and root crops like turnips. More animals meant more manure and more meat and dairy. The Dutch led the way, even draining marshes (Dutch engineer Cornelius Vermuyden drained English fens). In England, Jethro Tull pushed seed drills and horse-drawn plowing, and Arthur Young cheered on [[enclosure|enclosure]].\n\nEnclosure meant fencing in fields and splitting up the common land into private plots. Supporters said progress required it. Poor villagers hated it because they used the commons for grazing and firewood. By the end of the 1700s it was widespread only in **England and the Low Countries**. Later research suggests open-field regions could adopt new methods too, so enclosure wasn't strictly required.\n\nThe human cost: in England enclosure helped create [[proletarian|proletarianization]], turning small farmers into landless rural wage workers.",
+   "text": "- In 1700 at least **80%** of western Europeans farmed; a bad harvest every 8-9 years could kill a third of a village.\n- Old way: the [[openfield|open-field system]]: village land in long strips, one shared schedule, land left **fallow** to recover.\n- Breakthrough: **crop rotation that ended the fallow year**, alternating grain with nitrogen-restoring crops (**clover**, peas, beans, turnips). More fodder meant more animals and manure.\n- **The Dutch led**; Dutch engineer **Vermuyden** drained English fens. In England, **Jethro Tull** pushed seed drills and horse plowing; **Arthur Young** promoted enclosure.\n- [[enclosure|Enclosure]]: fencing fields and dividing the **commons** into private plots. The poor lost grazing and firewood rights. Widespread only in **England and the Low Countries** by 1800.\n- Result in England: [[proletarian|proletarianization]], small farmers turned into landless wage workers.",
    "extra": false,
    "images": [
     {
@@ -66,7 +64,7 @@
   {
    "heading": "The population explosion",
    "icon": "heart",
-   "text": "Before 1700 Europe's population grew slowly because **famine, epidemic disease and war** kept killing people (the Thirty Years' War cut some German areas by two-thirds). In the 1700s numbers shot up. Between 1700 and 1835 Europe's population **doubled**.\n\nThe main cause was **fewer deaths**, not more births. Reasons:\n- **The plague disappeared.** The last big outbreak in western Europe hit Marseilles in 1720 (about 100,000 dead). Quarantines helped, but luck mattered too.\n- Better public health: improved water supply and drainage (often pushed by strong absolutist states), plus smallpox inoculation (mostly in England at first).\n- Better roads and canals that moved emergency food supplies and softened famines.\n- In some areas like England, rural industry let women marry younger and have more babies.",
+   "text": "- Before 1700, **famine, disease and war** held population down. From 1700 to 1835 Europe's population **doubled**.\n- Main cause: **fewer deaths**, not more births.\n- **Plague disappeared:** last big western outbreak at **Marseilles (1720)**; quarantines helped.\n- Better water and drainage; **smallpox inoculation** (mostly in England at first).\n- Better **roads and canals** moved emergency food, softening famines.\n- Rural industry let some women marry younger.",
    "extra": false,
    "images": [
     {
@@ -78,7 +76,7 @@
   {
    "heading": "Cottage industry and the putting-out system",
    "icon": "factory",
-   "text": "More people with little land meant lots of cheap rural labor. [[cottage|Cottage industry]] means making goods with hand tools in peasants' homes. It was usually run through the [[putting|putting-out system]]: a merchant capitalist supplied raw materials (like wool) to rural workers, who processed them at home and returned the finished product to be paid by the piece.\n\nWhy it grew: cheap, underemployed labor, and **no guild rules** in the countryside, so merchants could experiment. It was strongest in **England** (by 1700 English industry was more rural than urban), as well as Flanders and the Dutch Republic. Textiles dominated.\n\nHistorian Jan de Vries calls the household shift the [[industrious|industrious revolution]]: families worked more, earning wages so they could buy consumer goods, and women's work for pay rose. It made households less self-sufficient but better able to buy goods.",
+   "text": "- [[cottage|Cottage industry]]: goods made with hand tools in peasants' homes, mostly **textiles**.\n- [[putting|Putting-out system]]: a **merchant capitalist** supplies raw materials; rural workers process them at home and are paid by the piece.\n- Why it grew: cheap rural labor and **no guild rules** in the countryside.\n- Strongest in **England**, Flanders and the Dutch Republic.\n- [[industrious|Industrious revolution]] (Jan de Vries): families worked more for wages to **buy consumer goods**; women's paid work rose; households less self-sufficient.",
    "extra": false,
    "images": [
     {
@@ -88,30 +86,37 @@
    ]
   },
   {
-   "heading": "The guilds debate and Adam Smith",
+   "heading": "Guilds and the debate over them",
    "icon": "scroll",
-   "text": "City workers were organized in the [[guilds|guild system]]. Each guild got a **monopoly** over its trade and controlled who could train apprentices, hire workers and open shops. Members had to be local, pay fees and make a masterpiece, and masters' sons got in easily. Guilds also gave social and religious identity. They grew in many places; under Louis XIV Colbert revived them for quality control and taxes (Paris guilds went from 60 in 1672 to 129 in 1691).\n\nCritics said guilds blocked competition and kept prices high. The most famous critic was [[smith|Adam Smith]], who wrote The Wealth of Nations (1776). He argued that free, competitive markets and self-interest would improve people's lives, and that government should limit itself to three duties: **defense, courts and police, and public works** private investors wouldn't fund. This became the classic argument for [[econlib|economic liberalism]]. Smith was more complex than \"unbridled capitalism\": he welcomed rising wages and worried that the division of labor could demoralize workers.",
+   "text": "- [[guilds|Guilds]]: urban trade associations with a **monopoly** over their trade; controlled apprentices, hiring and shops.\n- Members paid fees and made a masterpiece; masters' sons got in easily. Guilds gave social and religious identity.\n- France: **Colbert** revived guilds for quality control and taxes (Paris: 60 guilds in 1672, 129 by 1691).\n- Critics: guilds blocked competition and raised prices.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Adam Smith and economic liberalism",
+   "icon": "bulb",
+   "text": "- [[smith|Adam Smith]], The Wealth of Nations (**1776**): free competition plus self-interest improves everyone's life.\n- Attacked **mercantilism** and guild monopolies.\n- Government's only three duties: **defense, courts and police, and public works** private investors won't fund.\n- Basis of [[econlib|economic liberalism]] (later called laissez faire).\n- Not pure \"greedy capitalism\": he **welcomed rising wages** and worried the division of labor could **demoralize workers**.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Mercantilism and the Navigation Acts",
    "icon": "coin",
-   "text": "[[mercantilism|Mercantilism]] was a system of government economic regulations to boost the state's power, especially by keeping a **favorable balance of trade** and piling up gold to pay for wars. England's version was the [[navacts|Navigation Acts]] (first passed by Cromwell in 1651, extended 1660 and 1663). They required that imports be carried on British ships and gave British merchants a monopoly on colonial trade. Colonists had to ship their goods on British ships and buy European goods through Britain.\n\nThey were economic warfare aimed at the Dutch. Along with three **Anglo-Dutch wars** (1652-1674), they hurt Dutch shipping, and England seized New Amsterdam (renamed New York) in 1664. Great Britain itself was formed in 1707 when England and Scotland united.",
+   "text": "- [[mercantilism|Mercantilism]]: state regulation to build **national power** via a **favorable balance of trade** and stored gold for wars.\n- England's [[navacts|Navigation Acts]] (Cromwell, **1651**; extended 1660, 1663): imports on British ships; colonists ship on British ships and buy European goods through Britain.\n- Aimed at the **Dutch**. With three **Anglo-Dutch wars**, they hurt Dutch shipping; England took **New Amsterdam** (New York) in 1664.\n- Great Britain formed in **1707** (England plus Scotland).",
    "extra": false,
    "images": []
   },
   {
    "heading": "Wars for empire and the Treaty of Paris",
    "icon": "swords",
-   "text": "Britain and France fought a series of wars for colonies and trade. The **War of the Spanish Succession** (began 1701) gave Britain control of Spain's West African slave trade (the asiento) plus the right to send one ship of goods to Spanish colonies each year. The **War of the Austrian Succession** (1740-1748) began when Frederick the Great of Prussia seized Silesia and grew into a world war including Anglo-French fights in India and North America. Then came the **Seven Years' War** (1756-1763).\n\nThe [[paris1763|Treaty of Paris (1763)]] ratified British victory on all colonial fronts: France gave up its possessions in North America and India (except Pondicherry). France kept rich Caribbean sugar islands like Saint-Domingue, Martinique and Guadeloupe. Spain gained Louisiana from France. Britain had won its goal of a huge trading and colonial empire.",
+   "text": "- [[spansucc|War of the Spanish Succession]] (from 1701): Britain won the **asiento** (Spain's African slave trade) and one trade ship a year to Spanish colonies.\n- [[austsucc|War of the Austrian Succession]] (1740-1748): began when **Frederick the Great** seized **Silesia**; spread to Anglo-French fights in India and North America.\n- **Seven Years' War** (1756-1763) ended with the [[paris1763|Treaty of Paris (1763)]]:\n- France lost **North America and India** (kept only **Pondicherry**).\n- France **kept its sugar islands** (Saint-Domingue, Martinique, Guadeloupe).\n- **Spain got Louisiana** from France. Britain became the leading colonial power.",
    "extra": false,
    "images": []
   },
   {
    "heading": "The Atlantic slave trade",
    "icon": "ship",
-   "text": "At the core of the Atlantic economy were the misery and profit of the [[slavetrade|Atlantic slave trade]]. The old \"triangle trade\" model (European goods to Africa, enslaved Africans to the Americas, colonial goods like sugar, tobacco and cotton back to Europe) shows the main flows but oversimplifies; there was also lots of trade between colonies.\n\nThe rise of **plantation agriculture** drove the trade. It peaked in the 1700s and forced more than **12 million Africans** across the Atlantic. Many died en route. Some African rulers and merchants got rich and bought weapons, but wars to capture slaves increased and the harm mostly outweighed the benefits. Saint-Domingue (Haiti) had about 500,000 slaves in 1789 and was the world's top coffee and sugar producer.\n\nOpposition grew: former slave Olaudah Equiano campaigned against slavery. In the late 1780s the abolition campaign became Britain's first mass public-opinion movement, and in **1807** Parliament abolished the British slave trade (slavery itself lasted longer). A paradox: the Enlightenment era also saw a huge rise in slavery.",
+   "text": "- [[slavetrade|Atlantic slave trade]]: driven by **plantation agriculture**; peaked in the 1700s; more than **12 million Africans** forced across the Atlantic.\n- The \"triangle trade\" (goods to Africa, slaves to the Americas, sugar, tobacco and cotton to Europe) oversimplifies; much trade ran between colonies.\n- Some African rulers grew rich and bought guns, but slave-raiding wars spread; harm outweighed gains.\n- **Saint-Domingue** (Haiti): about 500,000 slaves by 1789; top coffee and sugar producer.\n- Opposition: former slave **Olaudah Equiano**; abolition became Britain's first mass public-opinion movement. Britain banned the **slave trade in 1807** (slavery itself lasted longer).\n- Paradox: the Enlightenment era also saw slavery expand.",
    "extra": false,
    "images": [
     {
@@ -121,16 +126,9 @@
    ]
   },
   {
-   "heading": "Colonial societies and the Spanish system",
-   "icon": "hat",
-   "text": "Spain revived its empire in the 1700s as silver mining recovered. Spanish landowners used [[peonage|debt peonage]]: keeping workers in permanent debt bondage by advancing food, shelter and a little money, a system like serfdom. Colonial societies had complex racial hierarchies (castas paintings showed sixteen racial combinations). In British colonies, whole families migrated and laws banned marriage between whites and Africans or Native Americans. Enlightenment ideas encouraged colonists to criticize the mother country and want more autonomy.",
-   "extra": false,
-   "images": []
-  },
-  {
-   "heading": "India and the wider world",
+   "heading": "Colonies and India",
    "icon": "globe",
-   "text": "The English East India Company (1600) and the Dutch East India Company (1602, based in Batavia) competed in Asia. As Mughal power faded, the British company intervened in Indian politics. In 1757 [[plassey|Robert Clive]] won the Battle of Plassey and took Bengal. The Treaty of Paris left France only Pondicherry. In 1765 the Mughal emperor granted the Company **diwani**: the right to collect taxes and run civil administration in Bengal. Captain James Cook claimed Australia's east coast for England, and a convict colony began there in the late 1780s.",
+   "text": "- Spain's empire revived with silver mining. Landowners used [[peonage|debt peonage]]: workers bound by endless debt, like serfdom. Societies had complex racial hierarchies.\n- British colonies: whole **families** migrated; laws banned marriage between whites and Africans or Native Americans.\n- Enlightenment ideas pushed colonists to want **more autonomy**.\n- India: the English and Dutch **East India Companies** competed as Mughal power faded. [[plassey|Robert Clive]] won **Plassey (1757)** and took **Bengal**.\n- 1765: the Mughal emperor granted the Company **diwani**, the right to collect taxes and run Bengal.",
    "extra": false,
    "images": [
     {
@@ -138,20 +136,6 @@
      "caption": "The British in India, ca. 1785: the luxurious life of the British elite"
     }
    ]
-  },
-  {
-   "heading": "Living in the new London (extra)",
-   "icon": "castle",
-   "text": "London grew from 400,000 (1650) to 900,000 (1800) and became the biggest city in Europe, rebuilt in new styles after the Great Fire of 1666.",
-   "extra": true,
-   "images": []
-  },
-  {
-   "heading": "Rebecca Protten (extra)",
-   "icon": "heart",
-   "text": "Rebecca Protten, a mixed-race woman, traveled from Antigua to the Danish colony of St. Thomas in the 1720s, became a Moravian missionary and was ordained a deaconess, probably among the first women of color ordained in Western Christianity. Her story shows how slavery, race and religion were tangled together.",
-   "extra": true,
-   "images": []
   }
  ],
  "terms": [
@@ -159,98 +143,98 @@
    "id": "openfield",
    "name": "Open-field system",
    "icon": "castle",
-   "what": "The medieval and early modern farming pattern: big unfenced fields cut into narrow strips farmed by the whole village together.",
-   "who": "Peasant villages across Europe.",
-   "why": "Tradition and shared village rights; soil needed fallow time to recover.",
-   "outcome": "Low yields; gradually challenged by new crop rotations and enclosure.",
-   "whyItMatters": "Helps explain why Europe produced so little food before 1700.",
+   "what": "Village fields cut into narrow strips, farmed on one shared schedule.",
+   "who": "Peasant villages.",
+   "why": "Tradition; soil needed fallow time.",
+   "outcome": "Low yields; challenged by new rotation and enclosure.",
+   "whyItMatters": "The 'before' picture of farming.",
    "onFinal": true
   },
   {
    "id": "enclosure",
    "name": "Enclosure",
    "icon": "castle",
-   "what": "The movement to fence in fields and divide common land into private plots.",
-   "who": "Wealthy landowners, agricultural improvers, Parliament; opposed by poor villagers.",
-   "why": "Improvers said new methods required compact, fenced fields.",
-   "outcome": "Increased production in England and the Low Countries; hurt the rural poor who lost the commons.",
-   "whyItMatters": "A bitterly contested topic: progress vs poor peasants.",
+   "what": "Fencing fields and dividing common land into private plots.",
+   "who": "Landowners, improvers like Arthur Young; opposed by the poor.",
+   "why": "Improvers said new methods needed compact fields.",
+   "outcome": "Widespread only in England and the Low Countries by 1800.",
+   "whyItMatters": "Progress for owners, loss of the commons for the poor.",
    "onFinal": true
   },
   {
    "id": "proletarian",
    "name": "Proletarianization",
    "icon": "factory",
-   "what": "Turning small independent peasant farmers into landless rural wage earners.",
-   "who": "English peasants and landowners.",
-   "why": "Enclosure ended access to common land.",
-   "outcome": "Created a large landless labor force; went furthest in England.",
-   "whyItMatters": "Sets up the labor force for the Industrial Revolution.",
+   "what": "Small farmers turned into landless rural wage workers.",
+   "who": "English peasants.",
+   "why": "Enclosure ended access to the commons.",
+   "outcome": "A big landless labor force in England.",
+   "whyItMatters": "Sets up the Industrial Revolution's workforce.",
    "onFinal": true
   },
   {
    "id": "cottage",
    "name": "Cottage industry",
    "icon": "factory",
-   "what": "Manufacturing goods with hand tools in peasants' homes for sale in a wider market.",
-   "who": "Rural families, merchant capitalists.",
-   "why": "Population growth left many with little land; merchants wanted cheap labor.",
-   "outcome": "Became a crucial part of the European economy, especially English textiles.",
-   "whyItMatters": "Step toward the Industrial Revolution.",
+   "what": "Hand-tool manufacturing in rural homes.",
+   "who": "Rural families; merchant capitalists.",
+   "why": "Population growth left people with little land.",
+   "outcome": "Crucial in English textiles.",
+   "whyItMatters": "Step toward industrialization.",
    "onFinal": true
   },
   {
    "id": "putting",
    "name": "Putting-out system",
    "icon": "scroll",
-   "what": "A merchant loaned raw materials to rural workers who processed them at home and returned the finished goods.",
+   "what": "Merchant supplies raw materials; workers process at home, paid by the piece.",
    "who": "Merchant capitalists and rural workers.",
-   "why": "Cheap, abundant labor and no guild rules in the countryside.",
-   "outcome": "Grew quickly, especially in England, Flanders and the Dutch Republic.",
-   "whyItMatters": "The classic organization of cottage industry.",
+   "why": "Cheap labor; no guild rules in the countryside.",
+   "outcome": "Grew fast in England, Flanders, the Dutch Republic.",
+   "whyItMatters": "Rural, home-based, merchant-run: not a guild and not a factory.",
    "onFinal": true
   },
   {
    "id": "industrious",
    "name": "Industrious revolution",
    "icon": "coin",
-   "what": "Historian Jan de Vries's term for households working more for wages to buy consumer goods.",
+   "what": "Jan de Vries's term: households working more to buy consumer goods.",
    "who": "Families, especially women.",
-   "why": "Desire for new consumer goods and cash income.",
-   "outcome": "Households became less self-sufficient but more able to buy goods; more women employed.",
-   "whyItMatters": "Link between rural industry and consumer society.",
-   "onFinal": false
+   "why": "Desire for consumer goods and cash.",
+   "outcome": "Less self-sufficient, more buying power, more women earning wages.",
+   "whyItMatters": "About consumption and work hours, not machines.",
+   "onFinal": true
   },
   {
    "id": "guilds",
    "name": "Guild system",
    "icon": "hat",
-   "what": "Organization of artisans into trade associations with monopolies over their trades.",
-   "who": "Urban masters, apprentices; revived by Colbert in France.",
-   "why": "To protect quality, limit competition and provide social identity.",
-   "outcome": "Criticized by Adam Smith and others as blocking free competition.",
-   "whyItMatters": "Contrasts with rural industry and economic liberalism.",
+   "what": "Urban trade associations with monopolies.",
+   "who": "Masters and apprentices; Colbert revived them.",
+   "why": "Quality control, limits on competition, social identity.",
+   "outcome": "Attacked by Smith and other critics.",
+   "whyItMatters": "Urban monopoly vs. rural putting-out.",
    "onFinal": true
   },
   {
    "id": "smith",
    "name": "Adam Smith",
    "icon": "bulb",
-   "what": "Scottish thinker who wrote The Wealth of Nations (1776).",
-   "who": "Smith; critic of mercantilism and guild privileges.",
-   "why": "He believed free, competitive markets serve people better than regulation.",
-   "outcome": "Government should do only three things: defense, justice and certain public works.",
-   "whyItMatters": "Classic voice for economic liberalism.",
+   "what": "Author of The Wealth of Nations (1776).",
+   "who": "Critic of mercantilism and guilds.",
+   "why": "Believed competition and self-interest help society.",
+   "outcome": "Government limited to defense, courts and police, and some public works.",
+   "whyItMatters": "Also welcomed rising wages and worried about bored workers.",
    "onFinal": true
   },
   {
    "id": "econlib",
    "name": "Economic liberalism",
    "icon": "coin",
-   "what": "Idea that free competition and self-interest improve society, with minimal government interference.",
+   "what": "Free competition with minimal government interference.",
    "who": "Smith and free-trade supporters.",
-   "why": "Reaction against mercantilist and guild regulations.",
-   "outcome": "Later called laissez faire; shaped 19th-century liberalism.",
+   "why": "Reaction against mercantilism and guilds.",
+   "outcome": "Later called laissez faire.",
    "whyItMatters": "Opposite of mercantilism.",
    "onFinal": true
   },
@@ -258,1017 +242,986 @@
    "id": "mercantilism",
    "name": "Mercantilism",
    "icon": "coin",
-   "what": "Government regulation of the economy to increase the state's power, especially via a favorable balance of trade and stored gold.",
+   "what": "State economic regulation to increase national power.",
    "who": "Colbert in France; England's Navigation Acts.",
-   "why": "Gold paid for wars; states wanted to beat rivals.",
-   "outcome": "Led to trade restrictions and colonial monopolies; later criticized by Adam Smith.",
-   "whyItMatters": "Core economic idea behind colonial competition.",
+   "why": "Gold paid for wars.",
+   "outcome": "Trade restrictions and colonial monopolies.",
+   "whyItMatters": "Goal = favorable balance of trade.",
    "onFinal": true
   },
   {
    "id": "navacts",
    "name": "Navigation Acts",
    "icon": "ship",
-   "what": "English laws (1651, 1660, 1663) controlling trade with Britain and its colonies.",
-   "who": "Cromwell, Charles II; aimed at the Dutch.",
-   "why": "To eliminate foreign competition and build British shipping.",
-   "outcome": "With the Anglo-Dutch wars they hurt Dutch shipping; Britain seized New Amsterdam in 1664.",
-   "whyItMatters": "Classic example of mercantilism.",
+   "what": "English trade laws (1651, 1660, 1663).",
+   "who": "Cromwell, then Charles II; aimed at the Dutch.",
+   "why": "Kill foreign competition; build shipping.",
+   "outcome": "Hurt the Dutch; England took New Amsterdam (1664).",
+   "whyItMatters": "Mercantilism in action.",
+   "onFinal": true
+  },
+  {
+   "id": "spansucc",
+   "name": "War of the Spanish Succession",
+   "icon": "swords",
+   "what": "War beginning in 1701 over Spain's throne.",
+   "who": "Britain and allies vs France and Spain.",
+   "why": "Fear of French-Spanish union.",
+   "outcome": "Britain gained the asiento and one ship a year to Spanish colonies.",
+   "whyItMatters": "Gave Britain a slave-trade monopoly.",
+   "onFinal": true
+  },
+  {
+   "id": "austsucc",
+   "name": "War of the Austrian Succession",
+   "icon": "swords",
+   "what": "1740-1748 war.",
+   "who": "Prussia, Austria, Britain, France.",
+   "why": "Frederick the Great seized Silesia.",
+   "outcome": "Grew into Anglo-French war in India and North America.",
+   "whyItMatters": "Started over Silesia, not colonies.",
    "onFinal": true
   },
   {
    "id": "paris1763",
    "name": "Treaty of Paris (1763)",
    "icon": "scroll",
-   "what": "The treaty ending the Seven Years' War.",
+   "what": "Treaty ending the Seven Years' War.",
    "who": "Britain, France, Spain.",
    "why": "British victory on all colonial fronts.",
-   "outcome": "France lost North American and Indian possessions (except Pondicherry); Britain became dominant.",
-   "whyItMatters": "Marks Britain's colonial triumph.",
+   "outcome": "France lost North America and India (but Pondicherry), kept sugar islands; Spain got Louisiana.",
+   "whyItMatters": "Britain's colonial triumph.",
    "onFinal": true
   },
   {
    "id": "slavetrade",
    "name": "Atlantic slave trade",
    "icon": "ship",
-   "what": "The forced migration of Africans across the Atlantic to work on plantations.",
-   "who": "European traders, African rulers/merchants, plantation owners.",
-   "why": "Plantation agriculture's demand for labor.",
-   "outcome": "More than 12 million Africans moved; abolition of the British slave trade in 1807.",
-   "whyItMatters": "A huge Atlantic-economy theme and Enlightenment paradox.",
+   "what": "Forced migration of over 12 million Africans.",
+   "who": "European traders, African rulers, planters.",
+   "why": "Plantation agriculture's labor demand.",
+   "outcome": "British slave trade banned 1807.",
+   "whyItMatters": "Peaked in the Enlightenment century.",
    "onFinal": true
   },
   {
    "id": "peonage",
    "name": "Debt peonage",
    "icon": "money",
-   "what": "A system like serfdom where workers are kept in permanent debt bondage by advances of food, shelter and money.",
-   "who": "Spanish colonial landowners and indigenous workers.",
-   "why": "To keep a stable labor supply.",
-   "outcome": "Bound workers to estates for generations.",
-   "whyItMatters": "Spanish colonial labor system.",
-   "onFinal": false
+   "what": "Workers kept in permanent debt to a landowner.",
+   "who": "Spanish colonial landowners and Indigenous workers.",
+   "why": "Stable labor supply.",
+   "outcome": "Bound families to estates for generations.",
+   "whyItMatters": "Spanish colonies, like serfdom.",
+   "onFinal": true
   },
   {
    "id": "plassey",
-   "name": "Battle of Plassey",
+   "name": "Battle of Plassey (1757)",
    "icon": "cannon",
-   "what": "1757 victory of East India Company forces under Robert Clive that won Bengal.",
-   "who": "Robert Clive and the East India Company.",
-   "why": "British-French rivalry for influence in India.",
-   "outcome": "British ascendancy in India accelerated; diwani granted in 1765.",
+   "what": "East India Company victory that won Bengal.",
+   "who": "Robert Clive.",
+   "why": "British-French rivalry; Mughal decline.",
+   "outcome": "Diwani granted in 1765.",
    "whyItMatters": "Start of British rule in India.",
-   "onFinal": false
+   "onFinal": true
   }
  ],
  "questions": [
   {
    "type": "mc",
    "topic": "agri",
-   "prompt": "What was the main feature of the open-field system?",
+   "prompt": "What made the new agricultural methods of the 1700s more productive?",
    "options": [
-    "Farmers grew only one crop forever",
-    "Village land was divided into large unfenced fields of narrow strips farmed on a common schedule",
-    "Each family farmed a fenced private farm",
-    "Land was farmed by wage laborers for merchants"
+    "Planting wheat every year, which kept all fields in grain production",
+    "Leaving more land fallow, which let the exhausted soil fully recover",
+    "Using enclosed fields only for wheat, which raised grain prices",
+    "Rotating grain with clover and turnips, which ended the fallow year"
    ],
-   "answer": 1,
-   "explanation": "The whole village followed the same pattern of plowing, sowing and harvesting.",
+   "answer": 3,
+   "explanation": "Nitrogen-restoring crops replaced the fallow year and fed more animals.",
    "id": "c17q1"
   },
   {
    "type": "mc",
    "topic": "agri",
-   "prompt": "What was the key to the new agricultural methods that boosted production?",
+   "prompt": "Which country led Europe in the new farming methods?",
    "options": [
-    "Importing grain from Asia",
-    "Crop rotations that eliminated the fallow year, using crops like clover, peas, beans and turnips",
-    "Using more fallow land",
-    "Switching to only wheat"
+    "The Dutch Republic",
+    "Spain",
+    "The kingdom of Prussia",
+    "France"
    ],
-   "answer": 1,
-   "explanation": "Clover and other crops restored nitrogen so land could be farmed continuously.",
+   "answer": 0,
+   "explanation": "The Dutch led; Vermuyden even drained English fens.",
    "id": "c17q2"
-  },
-  {
-   "type": "mc",
-   "topic": "agri",
-   "prompt": "What was enclosure?",
-   "options": [
-    "The ending of serfdom",
-    "The fencing in of fields and division of common land into private plots",
-    "The building of walls around cities",
-    "The royal ownership of all land"
-   ],
-   "answer": 1,
-   "explanation": "Supporters said it was needed for efficient farming; poor villagers lost access to commons.",
-   "id": "c17q3"
   },
   {
    "type": "mc",
    "topic": "agri",
    "prompt": "Why did many poor villagers oppose enclosure?",
    "options": [
-    "They lost common pasture and other traditional rights they depended on",
-    "They were forced to join the army",
-    "They hated new crops",
-    "It raised the price of bread"
+    "They lost the commons they used for grazing and firewood",
+    "They had to pay guild fees to keep farming",
+    "They were forced by landlords to grow turnips and clover instead of wheat",
+    "They lost their freedom and became serfs"
    ],
    "answer": 0,
-   "explanation": "Commonly held pasture and woodland were crucial to small and landless peasants.",
+   "explanation": "The commons were vital to the rural poor; enclosure took them away.",
+   "id": "c17q3"
+  },
+  {
+   "type": "mc",
+   "topic": "agri",
+   "prompt": "By the end of the 1700s, enclosure was widespread mainly in",
+   "options": [
+    "Prussia and Russia",
+    "England and France",
+    "France and the western German states",
+    "England and the Low Countries"
+   ],
+   "answer": 3,
+   "explanation": "Only England and the Low Countries had enclosed widely.",
    "id": "c17q4"
   },
   {
    "type": "mc",
    "topic": "agri",
-   "prompt": "In which regions was enclosure extensively adopted by the end of the 1700s?",
+   "prompt": "What does proletarianization mean in this chapter?",
    "options": [
-    "Russia and Poland",
-    "France and Germany",
-    "The Low Countries and England",
-    "Spain and Italy"
+    "Small farmers becoming landless rural wage workers",
+    "Peasants becoming serfs bound to a lord's estate",
+    "Urban artisans becoming members of guilds",
+    "Rural workers taking raw materials from merchant capitalists"
    ],
-   "answer": 2,
-   "explanation": "Open fields survived in much of France and Germany into the 19th century.",
+   "answer": 0,
+   "explanation": "Enclosure turned English small farmers into landless laborers. The last option describes putting-out.",
    "id": "c17q5"
   },
   {
    "type": "mc",
    "topic": "agri",
-   "prompt": "What is proletarianization?",
+   "prompt": "Which is accurate about Jethro Tull and Arthur Young?",
    "options": [
-    "The spread of cottage industry to cities",
-    "The rise of a wealthy merchant class",
-    "The transformation of small peasant farmers into landless rural wage earners",
-    "The growth of guilds"
+    "Tull promoted seed drills; Young promoted enclosure",
+    "Tull wrote The Wealth of Nations; Young drained fens",
+    "Tull promoted enclosure; Young promoted seed drills",
+    "Tull drained the fens; Young promoted turnips"
    ],
-   "answer": 2,
-   "explanation": "It went furthest in England.",
+   "answer": 0,
+   "explanation": "Tull = seed drills and horse plowing; Young = enclosure; Vermuyden = draining fens.",
    "id": "c17q6"
   },
   {
    "type": "match",
    "topic": "agri",
-   "prompt": "Match each person or place with its role in farming change:",
+   "prompt": "Match each person to their role in farming change:",
    "pairs": [
     [
-     "Dutch Republic",
-     "Led the way in advanced, commercialized farming"
-    ],
-    [
      "Jethro Tull",
-     "Promoted seed drills and horse-drawn plowing"
+     "Seed drills and horse-drawn plowing"
     ],
     [
      "Arthur Young",
-     "Celebrated large-scale enclosure"
+     "Cheered on enclosure"
     ],
     [
      "Cornelius Vermuyden",
-     "Dutch engineer who drained English fens"
+     "Drained English fens"
+    ],
+    [
+     "Jan de Vries",
+     "Coined 'industrious revolution'"
     ]
    ],
-   "explanation": "These figures and places drove agricultural improvement.",
+   "explanation": "Three improvers and one historian, easy to blur.",
    "id": "c17q7"
   },
   {
    "type": "mc",
-   "topic": "pop",
-   "prompt": "What was the primary cause of Europe's population growth in the 1700s?",
+   "topic": "agri",
+   "prompt": "What did later research suggest about enclosure?",
    "options": [
-    "Massive immigration",
-    "A decline in mortality (fewer deaths)",
-    "A sharp rise in birth rates everywhere",
-    "Longer prosperity for all peasants"
+    "Enclosure lowered production in England",
+    "Enclosure spread fastest in eastern Europe",
+    "Open-field villages could also adopt the new methods",
+    "Enclosure was strictly required for any new crop rotation"
    ],
-   "answer": 1,
-   "explanation": "Fewer deaths, starting with the disappearance of plague, drove growth.",
+   "answer": 2,
+   "explanation": "Enclosure was not strictly required; open-field regions could innovate too.",
    "id": "c17q8"
   },
   {
    "type": "mc",
    "topic": "pop",
-   "prompt": "Where did the last great outbreak of plague in western Europe occur, in 1720?",
+   "prompt": "What mainly caused Europe's population to grow in the 1700s?",
    "options": [
-    "Venice",
-    "London",
-    "Marseilles",
-    "Paris"
+    "Fewer deaths",
+    "Earlier marriage everywhere",
+    "Immigration from the colonies",
+    "More births"
    ],
-   "answer": 2,
-   "explanation": "A ship from Syria brought it; up to 100,000 died.",
+   "answer": 0,
+   "explanation": "Declining mortality was the main cause; earlier marriage mattered only in some areas.",
    "id": "c17q9"
   },
   {
    "type": "mc",
    "topic": "pop",
-   "prompt": "Which was the most important medical advance in preventing deaths in the 1700s?",
+   "prompt": "Where was the last great outbreak of plague in western Europe?",
    "options": [
-    "Antibiotics",
-    "Inoculation against smallpox",
-    "Surgery",
-    "The germ theory of disease"
+    "Marseilles, 1720",
+    "Paris, 1720",
+    "Venice, 1630, and Naples",
+    "London, 1665"
    ],
-   "answer": 1,
-   "explanation": "But it was long confined mostly to England.",
+   "answer": 0,
+   "explanation": "About 100,000 died at Marseilles in 1720; then plague disappeared.",
    "id": "c17q10"
   },
   {
    "type": "mc",
    "topic": "pop",
-   "prompt": "How did better roads and canals help population growth?",
+   "prompt": "Which medical advance did the most to reduce deaths in the 1700s?",
    "options": [
-    "They stopped wars",
-    "They moved emergency food supplies and reduced the effect of local famines",
-    "They reduced taxes",
-    "They let people migrate to America"
+    "Germ theory, taught in medical schools",
+    "Smallpox inoculation, mostly in England at first",
+    "Quarantine of all cities hit by cholera",
+    "Smallpox vaccination, spread across Europe by French doctors"
    ],
    "answer": 1,
-   "explanation": "Transportation improvements, often promoted by absolutist states, softened famine.",
+   "explanation": "Inoculation against smallpox, first common in England.",
    "id": "c17q11"
   },
   {
    "type": "mc",
    "topic": "pop",
-   "prompt": "Before 1700, which three things most often checked population growth?",
+   "prompt": "How did better roads and canals help population grow?",
    "options": [
-    "Enclosure, cottage industry and trade",
-    "Taxes, guilds and the church",
-    "Emigration, tariffs and plagues of insects",
-    "Famine, epidemic disease and war"
+    "They spread smallpox inoculation to remote rural villages",
+    "They moved emergency food and softened famines",
+    "They ended the wars that had killed so many",
+    "They let surplus people move to the colonies"
    ],
-   "answer": 3,
-   "explanation": "These 'grim reapers' kept population growth in check.",
+   "answer": 1,
+   "explanation": "Transport moved food to hungry areas.",
    "id": "c17q12"
   },
   {
    "type": "mc",
-   "topic": "rural",
-   "prompt": "What was the putting-out system?",
+   "topic": "pop",
+   "prompt": "Which three factors had held Europe's population down before 1700?",
    "options": [
-    "Peasants paid rents to lords",
-    "Workers owned factories",
-    "Merchants supplied raw materials to rural workers who processed them at home and were paid by the piece",
-    "Guilds trained apprentices"
+    "Famine, emigration and late marriage",
+    "Disease, enclosure and war",
+    "Famine, epidemic disease and war",
+    "War, guild rules and emigration"
    ],
    "answer": 2,
-   "explanation": "It was the typical organization of cottage industry.",
+   "explanation": "Famine, disease and war kept deaths high.",
    "id": "c17q13"
   },
   {
    "type": "mc",
-   "topic": "rural",
-   "prompt": "Why did rural industry grow in the 1700s?",
+   "topic": "pop",
+   "prompt": "How fast did Europe's population grow from 1700 to 1835?",
    "options": [
-    "Population growth created cheap underemployed labor and rural production escaped guild regulation",
-    "Villages were richer",
-    "Guilds encouraged it",
-    "The government subsidized it"
+    "It tripled",
+    "It grew by about 10%",
+    "It stayed level until 1800",
+    "It doubled"
    ],
-   "answer": 0,
-   "explanation": "Merchants also could experiment freely in the countryside.",
+   "answer": 3,
+   "explanation": "It doubled.",
    "id": "c17q14"
   },
   {
    "type": "mc",
    "topic": "rural",
-   "prompt": "Where did cottage industry develop most successfully?",
+   "prompt": "In the putting-out system, who supplied the raw materials?",
    "options": [
-    "Spain",
-    "Russia",
-    "England",
-    "Poland"
+    "The guild master",
+    "The rural worker's family",
+    "The village lord",
+    "A merchant capitalist"
    ],
-   "answer": 2,
-   "explanation": "By 1700 English industry was more rural than urban and relied on putting-out.",
+   "answer": 3,
+   "explanation": "The merchant provided materials and paid by the piece.",
    "id": "c17q15"
   },
   {
    "type": "mc",
    "topic": "rural",
-   "prompt": "What did Jan de Vries mean by the 'industrious revolution'?",
+   "prompt": "Why did rural industry grow especially fast in the 1700s?",
    "options": [
-    "Households worked more for wages to buy consumer goods",
-    "Workers took over factories",
-    "A revolution in farming",
-    "A violent revolt of workers"
+    "Guild protection and royal subsidies",
+    "Cheap labor and new steam-powered spinning machines",
+    "Cheap labor and no guild rules in the countryside",
+    "Mercantilist bans on urban workshops"
    ],
-   "answer": 0,
-   "explanation": "It included more paid work for women.",
+   "answer": 2,
+   "explanation": "No guild restrictions plus cheap labor drew merchants to the countryside.",
    "id": "c17q16"
   },
   {
-   "type": "match",
+   "type": "mc",
    "topic": "rural",
-   "prompt": "Match each term with its meaning:",
-   "pairs": [
-    [
-     "Cottage industry",
-     "Manufacturing with hand tools in rural homes"
-    ],
-    [
-     "Putting-out system",
-     "Merchant supplies materials and pays by the piece"
-    ],
-    [
-     "Proletarianization",
-     "Peasants become landless wage workers"
-    ],
-    [
-     "Industrious revolution",
-     "Households work more to buy consumer goods"
-    ]
+   "prompt": "Where was cottage industry strongest?",
+   "options": [
+    "France, Spain and Italy",
+    "England, Flanders and the Dutch Republic",
+    "Prussia, Austria and Russia",
+    "Scotland, Ireland and the Austrian Netherlands"
    ],
-   "explanation": "These terms describe changes in work and households.",
+   "answer": 1,
+   "explanation": "England led; by 1700 English industry was more rural than urban.",
    "id": "c17q17"
   },
   {
    "type": "mc",
-   "topic": "guildsT",
-   "prompt": "What did a guild typically receive?",
+   "topic": "rural",
+   "prompt": "Jan de Vries's 'industrious revolution' refers to",
    "options": [
-    "A monopoly over its trade and the right to train apprentices and hire workers",
-    "Royal armies",
-    "Free land",
-    "The right to vote"
+    "merchants forming new guilds in the countryside villages",
+    "workers moving from homes into factories",
+    "households working more to buy consumer goods",
+    "farmers adopting clover and turnips"
    ],
-   "answer": 0,
-   "explanation": "Guilds also provided social and religious identity.",
+   "answer": 2,
+   "explanation": "Families worked harder for wages to buy goods; women's paid work rose.",
    "id": "c17q18"
   },
   {
    "type": "mc",
-   "topic": "guildsT",
-   "prompt": "Which French minister revived urban guilds to encourage quality and collect taxes?",
+   "topic": "rural",
+   "prompt": "One effect of the industrious revolution on households was that they became",
    "options": [
-    "Voltaire",
-    "Jean-Baptiste Colbert",
-    "Louis XVI",
-    "Cardinal Richelieu"
+    "less self-sufficient but better able to buy goods",
+    "bound to merchants by permanent debt",
+    "more self-sufficient and less tied to the cash market",
+    "organized into rural guilds"
    ],
-   "answer": 1,
-   "explanation": "The number of Paris guilds grew from 60 in 1672 to 129 in 1691.",
+   "answer": 0,
+   "explanation": "They bought more and produced less for themselves.",
    "id": "c17q19"
   },
   {
-   "type": "mc",
-   "topic": "guildsT",
-   "prompt": "Why were guilds controversial?",
-   "options": [
-    "Critics said their monopolies restricted competition and kept out outsiders",
-    "They employed too many women",
-    "They were too weak",
-    "They supported free trade"
+   "type": "match",
+   "topic": "rural",
+   "prompt": "Match each system to how it worked:",
+   "pairs": [
+    [
+     "Putting-out system",
+     "Merchant supplies materials to rural homes"
+    ],
+    [
+     "Guild system",
+     "Urban monopoly over a trade"
+    ],
+    [
+     "Open-field system",
+     "Village strips on one shared schedule"
+    ],
+    [
+     "Debt peonage",
+     "Workers bound by endless debt"
+    ]
    ],
-   "answer": 0,
-   "explanation": "Guilds limited membership and favored family connections.",
+   "explanation": "Four ways of organizing work, easy to mix up.",
    "id": "c17q20"
   },
   {
    "type": "mc",
-   "topic": "guildsT",
-   "prompt": "Which of these was required to join a guild?",
+   "topic": "rural",
+   "prompt": "Which product dominated cottage industry?",
    "options": [
-    "Noble birth",
-    "Local residence, experience, fees and a masterpiece",
-    "A royal license",
-    "Military service"
+    "Pottery",
+    "Textiles",
+    "Furniture",
+    "Iron tools"
    ],
    "answer": 1,
-   "explanation": "Masters' sons got easy access, while outsiders were often barred.",
+   "explanation": "Textiles dominated.",
    "id": "c17q21"
   },
   {
    "type": "mc",
-   "topic": "smithT",
-   "prompt": "Which book by Adam Smith argued for free competitive markets?",
+   "topic": "guildsT",
+   "prompt": "What was the core privilege of a guild?",
    "options": [
-    "Leviathan",
-    "The Social Contract",
-    "Candide",
-    "The Wealth of Nations"
+    "A monopoly over its trade in a town",
+    "The right to collect royal taxes on its trade",
+    "A monopoly on colonial trade",
+    "Ownership of the village commons"
    ],
-   "answer": 3,
-   "explanation": "Published in 1776, it became the classic argument for economic liberalism.",
+   "answer": 0,
+   "explanation": "Guilds controlled who could work in their trade.",
    "id": "c17q22"
   },
   {
    "type": "mc",
-   "topic": "smithT",
-   "prompt": "According to Adam Smith, which are the only duties of government?",
+   "topic": "guildsT",
+   "prompt": "Why did Colbert revive guilds in France?",
    "options": [
-    "Controlling prices, wages and trade",
-    "Defense, civil order (courts and police) and certain public works",
-    "Running all industries",
-    "Teaching religion"
+    "For quality control and tax collection",
+    "To spread new farming methods",
+    "To compete with Dutch shipping",
+    "To break the power of merchant capitalists"
    ],
-   "answer": 1,
-   "explanation": "He wanted government to limit itself to three duties.",
+   "answer": 0,
+   "explanation": "Paris guilds grew from 60 (1672) to 129 (1691).",
    "id": "c17q23"
   },
   {
    "type": "mc",
-   "topic": "smithT",
-   "prompt": "What did Smith believe about the pursuit of self-interest in a competitive market?",
+   "topic": "guildsT",
+   "prompt": "What was the main criticism of guilds?",
    "options": [
-    "It would improve living conditions for citizens",
-    "It would ruin society",
-    "It should be banned",
-    "It helps only the rich"
+    "They let anyone open a shop without training or fees",
+    "They blocked competition and kept prices high",
+    "They forced workers to use machines",
+    "They taxed peasants to fund wars"
    ],
-   "answer": 0,
-   "explanation": "This was the classic argument for economic liberalism.",
+   "answer": 1,
+   "explanation": "Smith and others said guilds hurt competition.",
    "id": "c17q24"
   },
   {
    "type": "mc",
-   "topic": "smithT",
-   "prompt": "Which system did Adam Smith criticize?",
+   "topic": "guildsT",
+   "prompt": "Which was a typical guild membership rule?",
    "options": [
-    "Free trade",
-    "The Enlightenment",
-    "Mercantilism",
-    "Capitalism"
+    "Being sponsored by a merchant capitalist",
+    "Owning land in the countryside",
+    "Serving in the royal army",
+    "Making a masterpiece and paying fees"
    ],
-   "answer": 2,
-   "explanation": "Smith and others argued for free trade against mercantilism.",
+   "answer": 3,
+   "explanation": "Masters' sons also got in easily.",
    "id": "c17q25"
   },
   {
    "type": "mc",
-   "topic": "merc",
-   "prompt": "What was the aim of mercantilism?",
+   "topic": "guildsT",
+   "prompt": "Compared with the putting-out system, guilds were",
    "options": [
-    "To end wars",
-    "To abolish colonies",
-    "To make trade completely free",
-    "To increase the state's power through regulation, especially a favorable balance of trade"
+    "urban and protected by monopoly rights",
+    "run by merchants who paid rural workers by the piece",
+    "organized around shared village fields",
+    "rural and free of regulations"
    ],
-   "answer": 3,
-   "explanation": "Gold reserves helped pay for war.",
+   "answer": 0,
+   "explanation": "Guilds were urban monopolies; putting-out was rural and unregulated.",
    "id": "c17q26"
   },
   {
    "type": "mc",
-   "topic": "merc",
-   "prompt": "What did the Navigation Acts require?",
+   "topic": "smithT",
+   "prompt": "According to Adam Smith, government's only duties were",
    "options": [
-    "Free trade with all nations",
-    "That ships be built in France",
-    "That most imports to England be carried on English ships, giving British merchants a monopoly on colonial trade",
-    "That colonists trade only with the Dutch"
+    "defense, public works, and granting colonial trade monopolies",
+    "defense, courts and police, and regulating wages",
+    "defense, courts and police, and certain public works",
+    "defense, courts and police, and protective tariffs"
    ],
    "answer": 2,
-   "explanation": "The acts were meant to eliminate foreign competition.",
+   "explanation": "Smith limited government to defense, justice and public works private investors won't fund.",
    "id": "c17q27"
   },
   {
    "type": "mc",
-   "topic": "merc",
-   "prompt": "Which country were the Navigation Acts initially aimed at?",
+   "topic": "smithT",
+   "prompt": "Which best describes Adam Smith's view of workers?",
    "options": [
-    "France",
-    "Portugal",
-    "Spain",
-    "The Dutch Republic"
+    "He welcomed higher wages and feared dull work hurt them",
+    "He thought workers should own the factories",
+    "He wanted wages kept low to keep exports cheap",
+    "He wanted guilds to protect workers' wages"
    ],
-   "answer": 3,
-   "explanation": "They helped damage Dutch shipping and commerce, along with the Anglo-Dutch wars.",
+   "answer": 0,
+   "explanation": "Smith was more complex than 'greedy capitalism'.",
    "id": "c17q28"
   },
   {
    "type": "mc",
-   "topic": "merc",
-   "prompt": "What happened to New Amsterdam in 1664?",
+   "topic": "smithT",
+   "prompt": "Smith's Wealth of Nations was mainly an attack on",
    "options": [
-    "It was sold to Spain",
-    "The English seized it and renamed it New York",
-    "The French captured it",
-    "It became independent"
+    "the open-field system",
+    "mercantilism and guild monopolies",
+    "enclosure and proletarianization in England",
+    "the slave trade and plantations"
    ],
    "answer": 1,
-   "explanation": "Part of England's struggle to overtake the Dutch.",
+   "explanation": "He criticized regulations that blocked free competition.",
    "id": "c17q29"
   },
   {
    "type": "mc",
-   "topic": "merc",
-   "prompt": "When was Great Britain formed?",
+   "topic": "smithT",
+   "prompt": "Economic liberalism holds that",
    "options": [
-    "1707, by the union of England and Scotland",
-    "1763",
-    "1776",
-    "1651"
+    "free competition and self-interest improve society",
+    "colonies should trade only with the mother country's merchants",
+    "guilds protect quality better than markets",
+    "the state should store gold to pay for wars"
    ],
    "answer": 0,
-   "explanation": "Great Britain gradually became the leading maritime power.",
+   "explanation": "The other three are mercantilist or guild ideas.",
    "id": "c17q30"
+  },
+  {
+   "type": "mc",
+   "topic": "smithT",
+   "prompt": "Which pair are opposites?",
+   "options": [
+    "Economic liberalism and mercantilism",
+    "Mercantilism and the English Navigation Acts",
+    "Enclosure and proletarianization",
+    "Cottage industry and putting-out"
+   ],
+   "answer": 0,
+   "explanation": "The other pairs go together.",
+   "id": "c17q31"
+  },
+  {
+   "type": "mc",
+   "topic": "merc",
+   "prompt": "The main goal of mercantilism was to",
+   "options": [
+    "build state power via a favorable trade balance",
+    "let markets set prices without regulation",
+    "increase consumer choice through free trade",
+    "protect peasants from enclosure"
+   ],
+   "answer": 0,
+   "explanation": "Gold paid for wars.",
+   "id": "c17q32"
+  },
+  {
+   "type": "mc",
+   "topic": "merc",
+   "prompt": "The Navigation Acts were aimed mainly at which rival?",
+   "options": [
+    "The Spanish",
+    "The Dutch",
+    "The French",
+    "The Portuguese"
+   ],
+   "answer": 1,
+   "explanation": "They were economic warfare against Dutch shipping.",
+   "id": "c17q33"
+  },
+  {
+   "type": "mc",
+   "topic": "merc",
+   "prompt": "Which rule was part of the Navigation Acts?",
+   "options": [
+    "Colonists could trade freely with any European state",
+    "Colonies had to pay their taxes in gold",
+    "Colonists had to buy European goods through Britain",
+    "Only Dutch ships could carry British imports"
+   ],
+   "answer": 2,
+   "explanation": "Goods moved on British ships and through Britain.",
+   "id": "c17q34"
+  },
+  {
+   "type": "mc",
+   "topic": "merc",
+   "prompt": "Which outcome followed the Navigation Acts and the Anglo-Dutch wars?",
+   "options": [
+    "England took Pondicherry",
+    "England took New Amsterdam",
+    "England took Silesia",
+    "England took Saint-Domingue"
+   ],
+   "answer": 1,
+   "explanation": "New Amsterdam became New York in 1664.",
+   "id": "c17q35"
+  },
+  {
+   "type": "mc",
+   "topic": "merc",
+   "prompt": "Who first passed the Navigation Acts in 1651?",
+   "options": [
+    "Jean-Baptiste Colbert",
+    "Robert Walpole",
+    "Oliver Cromwell",
+    "Charles II"
+   ],
+   "answer": 2,
+   "explanation": "Cromwell in 1651; extended in 1660 and 1663.",
+   "id": "c17q36"
+  },
+  {
+   "type": "match",
+   "topic": "merc",
+   "prompt": "Match each economic idea to its champion or example:",
+   "pairs": [
+    [
+     "Mercantilism",
+     "Navigation Acts"
+    ],
+    [
+     "Economic liberalism",
+     "The Wealth of Nations"
+    ],
+    [
+     "Guild revival",
+     "Colbert's France"
+    ],
+    [
+     "Industrious revolution",
+     "Jan de Vries"
+    ]
+   ],
+   "explanation": "Ideas paired with their best-known example.",
+   "id": "c17q37"
+  },
+  {
+   "type": "mc",
+   "topic": "merc",
+   "prompt": "When was Great Britain formed, and how?",
+   "options": [
+    "1707, by the union of England and Ireland",
+    "1763, by the union of England and Wales",
+    "1660, by the union of England and Scotland under Charles II",
+    "1707, by the union of England and Scotland"
+   ],
+   "answer": 3,
+   "explanation": "England and Scotland united in 1707.",
+   "id": "c17q38"
   },
   {
    "type": "mc",
    "topic": "wars",
    "prompt": "What did Britain gain from the War of the Spanish Succession?",
    "options": [
-    "Canada",
-    "India",
-    "Control of Spain's West African slave trade (the asiento)",
-    "Control of France"
+    "Bengal and the right to collect all of its land taxes",
+    "New Amsterdam and Dutch shipping routes",
+    "The asiento and one trade ship a year to Spanish colonies",
+    "Louisiana and the Spanish sugar islands"
    ],
    "answer": 2,
-   "explanation": "Britain also could send one ship of merchandise to Spanish colonies each year.",
-   "id": "c17q31"
-  },
-  {
-   "type": "mc",
-   "topic": "wars",
-   "prompt": "What started the War of the Austrian Succession (1740-1748)?",
-   "options": [
-    "Napoleon's invasion",
-    "The French Revolution",
-    "Frederick the Great of Prussia seized Silesia from Maria Theresa",
-    "A plague outbreak"
-   ],
-   "answer": 2,
-   "explanation": "It grew into a world war with fighting in India and North America.",
-   "id": "c17q32"
-  },
-  {
-   "type": "mc",
-   "topic": "wars",
-   "prompt": "What did the Treaty of Paris of 1763 do?",
-   "options": [
-    "It gave India to France",
-    "It ended the Thirty Years' War",
-    "It started the American Revolution",
-    "It ratified British victory on all colonial fronts, ending the Seven Years' War"
-   ],
-   "answer": 3,
-   "explanation": "France lost North America and most of India.",
-   "id": "c17q33"
-  },
-  {
-   "type": "mc",
-   "topic": "wars",
-   "prompt": "Which colonies did France keep after the Seven Years' War?",
-   "options": [
-    "Canada",
-    "India",
-    "Louisiana",
-    "Saint-Domingue, Martinique and Guadeloupe"
-   ],
-   "answer": 3,
-   "explanation": "They produced huge fortunes in sugar and coffee.",
-   "id": "c17q34"
-  },
-  {
-   "type": "match",
-   "topic": "wars",
-   "prompt": "Match each war or treaty with its result:",
-   "pairs": [
-    [
-     "War of the Spanish Succession",
-     "Britain gained the asiento"
-    ],
-    [
-     "War of the Austrian Succession",
-     "Began with Prussia seizing Silesia"
-    ],
-    [
-     "Seven Years' War",
-     "Britain won on all colonial fronts"
-    ],
-    [
-     "Treaty of Paris (1763)",
-     "France lost North America and India"
-    ]
-   ],
-   "explanation": "Britain and France fought for empire all century.",
-   "id": "c17q35"
-  },
-  {
-   "type": "mc",
-   "topic": "slave",
-   "prompt": "About how many Africans were forced across the Atlantic during the slave trade?",
-   "options": [
-    "About 500,000",
-    "About 1 million",
-    "About 100,000",
-    "More than 12 million"
-   ],
-   "answer": 3,
-   "explanation": "The trade peaked in the 18th century.",
-   "id": "c17q36"
-  },
-  {
-   "type": "mc",
-   "topic": "slave",
-   "prompt": "What drove the huge growth of the Atlantic slave trade?",
-   "options": [
-    "The decline of sugar",
-    "The rise of plantation agriculture",
-    "Africa's demand for European goods only",
-    "Religious missions"
-   ],
-   "answer": 1,
-   "explanation": "Sugar, tobacco and other crops demanded labor.",
-   "id": "c17q37"
-  },
-  {
-   "type": "mc",
-   "topic": "slave",
-   "prompt": "What did the 'triangle trade' model describe?",
-   "options": [
-    "Trade between Spain, France and Britain",
-    "A rule limiting ships",
-    "A trade war between three countries",
-    "A three-way flow: European goods to Africa, enslaved Africans to the Americas, colonial goods to Europe"
-   ],
-   "answer": 3,
-   "explanation": "The model oversimplifies, since much trade also ran among the colonies.",
-   "id": "c17q38"
-  },
-  {
-   "type": "mc",
-   "topic": "slave",
-   "prompt": "When did Parliament abolish the British slave trade?",
-   "options": [
-    "1763",
-    "1707",
-    "1807",
-    "1848"
-   ],
-   "answer": 2,
-   "explanation": "Slavery itself continued in British colonies for decades.",
+   "explanation": "Britain won control of Spain's African slave trade.",
    "id": "c17q39"
   },
   {
    "type": "mc",
-   "topic": "slave",
-   "prompt": "Who was Olaudah Equiano?",
+   "topic": "wars",
+   "prompt": "What started the War of the Austrian Succession?",
    "options": [
-    "A British slave trader",
-    "An African king",
-    "A former slave who campaigned against slavery and published his life story",
-    "A Spanish governor"
+    "A dispute over Spain's throne",
+    "Frederick the Great's seizure of Silesia",
+    "France's seizure of Louisiana",
+    "British attacks on French trading posts in India"
    ],
-   "answer": 2,
-   "explanation": "He argued Britain would profit more trading with free Africans.",
+   "answer": 1,
+   "explanation": "It began in Europe and spread to the colonies.",
    "id": "c17q40"
   },
   {
    "type": "mc",
-   "topic": "slave",
-   "prompt": "What was a negative effect of the slave trade within Africa?",
+   "topic": "wars",
+   "prompt": "Under the 1763 Treaty of Paris, France",
    "options": [
-    "Wars among African states to get captives increased",
-    "African industry boomed",
-    "Slavery ended",
-    "Africa became richer overall"
+    "lost India but kept Canada and Louisiana",
+    "lost North America and India but kept its sugar islands",
+    "kept India but lost its rich Caribbean sugar islands",
+    "lost its sugar islands but kept Canada"
    ],
-   "answer": 0,
-   "explanation": "Some rulers profited and bought arms, but harm predominated.",
+   "answer": 1,
+   "explanation": "France kept Saint-Domingue, Martinique and Guadeloupe and only Pondicherry in India.",
    "id": "c17q41"
   },
   {
    "type": "mc",
-   "topic": "slave",
-   "prompt": "Which French colony became the world's leading producer of sugar and coffee, with 500,000 slaves by 1789?",
+   "topic": "wars",
+   "prompt": "Who received Louisiana in 1763?",
    "options": [
-    "Louisiana",
-    "Martinique",
-    "Saint-Domingue",
-    "Quebec"
+    "Britain",
+    "The Dutch Republic",
+    "Portugal",
+    "Spain"
    ],
-   "answer": 2,
-   "explanation": "It was the most profitable plantation colony in the New World.",
+   "answer": 3,
+   "explanation": "France gave Louisiana to Spain.",
    "id": "c17q42"
   },
   {
-   "type": "match",
-   "topic": "smithT",
-   "prompt": "Match each idea with who or what it is associated with:",
-   "pairs": [
-    [
-     "Wealth of Nations (1776)",
-     "Adam Smith"
-    ],
-    [
-     "Monopoly over a trade, apprentices and masterpieces",
-     "Guild system"
-    ],
-    [
-     "Balance of trade and stored gold",
-     "Mercantilism"
-    ],
-    [
-     "Defense, courts and public works only",
-     "Smith's view of government"
-    ]
+   "type": "mc",
+   "topic": "wars",
+   "prompt": "Which Indian possession did France keep after 1763?",
+   "options": [
+    "Bengal and Bihar",
+    "Bombay",
+    "Pondicherry",
+    "Madras"
    ],
-   "explanation": "These ideas defined the debate over regulation vs free markets.",
+   "answer": 2,
+   "explanation": "France kept only Pondicherry.",
    "id": "c17q43"
   },
   {
    "type": "match",
-   "topic": "slave",
-   "prompt": "Match each Atlantic-economy item with its description:",
+   "topic": "wars",
+   "prompt": "Match each war or treaty to its key result:",
    "pairs": [
     [
-     "Saint-Domingue",
-     "French sugar and coffee colony with 500,000 slaves"
+     "War of the Spanish Succession",
+     "Britain gains the asiento"
     ],
     [
-     "Olaudah Equiano",
-     "Former slave and abolitionist author"
+     "War of the Austrian Succession",
+     "Prussia takes Silesia"
     ],
     [
-     "Debt peonage",
-     "Debt bondage used in Spanish America"
+     "Seven Years' War",
+     "Britain wins on all colonial fronts"
     ],
     [
-     "Slave trade abolition (1807)",
-     "British Parliament ended the trade"
+     "Treaty of Paris, 1763",
+     "Spain gets Louisiana"
     ]
    ],
-   "explanation": "These show the Atlantic economy's human cost and opposition to it.",
+   "explanation": "Three wars and the treaty that ended the last.",
    "id": "c17q44"
   },
   {
-   "type": "match",
-   "topic": "pop",
-   "prompt": "Match each cause with its effect on population:",
-   "pairs": [
-    [
-     "Disappearance of plague after 1720",
-     "Fewer deaths"
-    ],
-    [
-     "Smallpox inoculation",
-     "Reduced deaths, especially in England"
-    ],
-    [
-     "Canals and roads",
-     "Eased the effect of famine"
-    ],
-    [
-     "Rural industry in England",
-     "Women married earlier, had more children"
-    ]
+   "type": "mc",
+   "topic": "wars",
+   "prompt": "Which French colony was NOT lost under the 1763 Treaty of Paris?",
+   "options": [
+    "Martinique",
+    "Louisiana",
+    "Bengal",
+    "Canada"
    ],
-   "explanation": "Declining mortality was the main reason for population growth.",
+   "answer": 0,
+   "explanation": "France kept its sugar islands; Canada and Bengal went to Britain and Louisiana to Spain.",
    "id": "c17q45"
   },
   {
    "type": "mc",
-   "topic": "merc",
-   "prompt": "Which English ruler established the first Navigation Act in 1651?",
+   "topic": "slave",
+   "prompt": "What most drove the growth of the Atlantic slave trade?",
    "options": [
-    "William of Orange",
-    "Oliver Cromwell",
-    "Charles II",
-    "Queen Anne"
+    "Guild demand for cheap urban labor",
+    "Plantation agriculture",
+    "Gold mining in Africa",
+    "Cottage industry"
    ],
    "answer": 1,
-   "explanation": "Charles II extended the acts in 1660 and 1663.",
+   "explanation": "Plantations demanded huge labor forces.",
    "id": "c17q46"
   },
   {
    "type": "mc",
-   "topic": "agri",
-   "prompt": "Which English agricultural innovator championed the seed drill and horse plowing?",
+   "topic": "slave",
+   "prompt": "Roughly how many Africans were forced across the Atlantic?",
    "options": [
-    "Cornelius Vermuyden",
-    "Robert Clive",
-    "Jethro Tull",
-    "Arthur Young"
+    "About 1 million",
+    "More than 50 million",
+    "More than 12 million",
+    "About 500,000"
    ],
    "answer": 2,
-   "explanation": "A son of the early Enlightenment, he used empirical research.",
+   "explanation": "More than 12 million; 500,000 was Saint-Domingue's slave population in 1789.",
    "id": "c17q47"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "What did debt peonage do in Spanish America?",
+   "topic": "slave",
+   "prompt": "Why does the textbook call the 'triangle trade' model an oversimplification?",
    "options": [
-    "Freed indigenous people",
-    "Kept workers in perpetual debt bondage by advancing food and money",
-    "Taxed the church",
-    "Paid high wages"
+    "Slaves were not usually sent on to the Americas",
+    "Much trade also ran directly between colonies",
+    "Sugar went to Africa, not Europe",
+    "Europe exported nothing to Africa"
    ],
    "answer": 1,
-   "explanation": "It was similar to serfdom.",
+   "explanation": "The triangle shows main flows but ignores inter-colonial trade.",
    "id": "c17q48"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "Who won the Battle of Plassey in 1757?",
+   "topic": "slave",
+   "prompt": "Which statement about British abolition is accurate?",
    "options": [
-    "Dutch forces",
-    "French forces",
-    "East India Company forces under Robert Clive",
-    "Mughal emperor"
+    "Abolition was led by planters in Saint-Domingue",
+    "It banned the trade in 1807; slavery lasted longer",
+    "Parliament banned the slave trade in 1763 after the Seven Years' War",
+    "Parliament banned slavery and the slave trade together in 1807"
    ],
-   "answer": 2,
-   "explanation": "It gave Britain control of Bengal.",
+   "answer": 1,
+   "explanation": "The trade ended in 1807; slavery itself continued.",
    "id": "c17q49"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "What was diwani, granted to the East India Company in 1765?",
+   "topic": "slave",
+   "prompt": "Olaudah Equiano is best known as",
    "options": [
-    "The right to collect taxes and run civil administration in Bengal",
-    "The right to trade tea",
-    "A free port",
-    "A royal title"
+    "a Dutch planter in Batavia",
+    "an East India Company officer who later opposed Clive",
+    "a former slave who campaigned against slavery",
+    "a Portuguese slave trader"
    ],
-   "answer": 0,
-   "explanation": "It deepened British control in India.",
+   "answer": 2,
+   "explanation": "Abolition became Britain's first mass public-opinion movement.",
    "id": "c17q50"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "Which French port city did France keep in India after the Treaty of Paris?",
+   "topic": "slave",
+   "prompt": "What paradox does the textbook point out about slavery in this era?",
    "options": [
-    "Goa",
-    "Pondicherry",
-    "Bombay",
-    "Calcutta"
+    "Slavery ended during the Enlightenment",
+    "Slavery expanded during the Enlightenment",
+    "Africa as a whole grew richer from the slave trade overall",
+    "Abolition began in Spain before Britain"
    ],
    "answer": 1,
-   "explanation": "Britain got the rest of French India.",
+   "explanation": "The age of reason also saw slavery's peak.",
    "id": "c17q51"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "What group of paintings depicted racial combinations in the Spanish Americas?",
+   "topic": "slave",
+   "prompt": "Which colony was the world's top sugar and coffee producer by 1789?",
    "options": [
-    "Guild portraits",
-    "Baroque portraits",
-    "Castas paintings",
-    "Still-life paintings"
+    "Saint-Domingue",
+    "Guadeloupe and its islands",
+    "Louisiana",
+    "Martinique"
    ],
-   "answer": 2,
-   "explanation": "They showed a hierarchy of racial mixing.",
+   "answer": 0,
+   "explanation": "Saint-Domingue (Haiti) had about 500,000 slaves.",
    "id": "c17q52"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "In British colonies, how did settlement differ from Spanish ones?",
+   "topic": "slave",
+   "prompt": "How did the slave trade affect African societies overall?",
    "options": [
-    "Whole families migrated and marriage with Africans and Native Americans was banned",
-    "Only men migrated",
-    "Missionaries ruled",
-    "Natives were treated equally"
+    "It ended warfare by giving rulers new wealth",
+    "It had little effect because few Africans were taken",
+    "Most African states grew stronger and more stable",
+    "A few rulers gained, but raiding wars made harm outweigh gains"
    ],
-   "answer": 0,
-   "explanation": "This led to rapid growth of the white population.",
+   "answer": 3,
+   "explanation": "Gains for a few, wider harm overall.",
    "id": "c17q53"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "Which Dutch company took over the Portuguese spice trade, centered at Batavia?",
+   "topic": "colonies",
+   "prompt": "Debt peonage in Spanish America worked by",
    "options": [
-    "The Virginia Company",
-    "The Hudson's Bay Company",
-    "The Dutch East India Company",
-    "The Royal African Company"
+    "paying rural workers by the piece for textiles they made at home",
+    "keeping workers bound by advances they could not repay",
+    "shipping workers from Africa in bondage",
+    "renting land to tenants on short leases"
    ],
-   "answer": 2,
-   "explanation": "It was formed in 1602.",
+   "answer": 1,
+   "explanation": "Workers were kept in permanent debt, like serfdom.",
    "id": "c17q54"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "Who claimed the east coast of Australia for England?",
+   "topic": "colonies",
+   "prompt": "How did British colonial settlement differ from Spanish?",
    "options": [
-    "Robert Clive",
-    "Adam Smith",
-    "Captain James Cook",
-    "Jethro Tull"
+    "Settlers relied on debt peonage for labor",
+    "Families migrated; laws banned racial intermarriage",
+    "Settlers were mostly convicts from the start",
+    "Single men migrated and married local women"
    ],
-   "answer": 2,
-   "explanation": "A convict colony followed in the 1780s.",
+   "answer": 1,
+   "explanation": "British colonies had family migration and intermarriage bans.",
    "id": "c17q55"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "Which empire gained Louisiana from France in 1763?",
+   "topic": "colonies",
+   "prompt": "What did Robert Clive's victory at Plassey (1757) achieve?",
    "options": [
-    "Britain",
-    "Spain",
-    "Prussia",
-    "Portugal"
+    "Control of Pondicherry for the French",
+    "The conquest of the Mughal capital",
+    "The right to collect Bengal's taxes for the Dutch company",
+    "Control of Bengal for the East India Company"
    ],
-   "answer": 1,
-   "explanation": "Spanish influence expanded all the way to northern California.",
+   "answer": 3,
+   "explanation": "Plassey won Bengal; diwani followed in 1765.",
    "id": "c17q56"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "How did life differ for peasants in eastern vs western Europe?",
+   "topic": "colonies",
+   "prompt": "What was the diwani granted in 1765?",
    "options": [
-    "Eastern peasants were mostly serfs; western peasants were mostly free",
-    "Eastern peasants were wealthy",
-    "There was no difference",
-    "Western peasants were serfs"
+    "A monopoly on the African slave trade",
+    "The right to ship one cargo to Spanish colonies",
+    "A license to settle convicts in Australia",
+    "The right to collect taxes and run Bengal"
    ],
-   "answer": 0,
-   "explanation": "Serfs in eastern Europe were bound to their lords in hereditary service.",
+   "answer": 3,
+   "explanation": "Diwani = taxes and civil administration in Bengal.",
    "id": "c17q57"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "About how often did poor or disastrous harvests occur in most of Europe?",
+   "topic": "colonies",
+   "prompt": "What allowed the British East India Company to expand in India?",
    "options": [
-    "Every fifty years",
-    "Never",
-    "Every eight or nine years",
-    "Every year"
+    "A Dutch alliance against France",
+    "The decline of Mughal power",
+    "The Mughal emperor's invitation in 1600",
+    "The Navigation Acts"
    ],
-   "answer": 2,
-   "explanation": "In famine years a third of a village might disappear.",
+   "answer": 1,
+   "explanation": "The Company intervened as the Mughals weakened.",
    "id": "c17q58"
   },
   {
-   "type": "mc",
-   "topic": "",
-   "prompt": "How big was London's population by 1800?",
-   "options": [
-    "About 2 million",
-    "About 4 million",
-    "About 900,000",
-    "About 90,000"
+   "type": "match",
+   "topic": "colonies",
+   "prompt": "Match each term to the place it belongs to:",
+   "pairs": [
+    [
+     "Debt peonage",
+     "Spanish America"
+    ],
+    [
+     "Diwani",
+     "Bengal"
+    ],
+    [
+     "Asiento",
+     "Spain's African slave trade"
+    ],
+    [
+     "New Amsterdam",
+     "Taken from the Dutch"
+    ]
    ],
-   "answer": 2,
-   "explanation": "It was the largest city in Europe.",
+   "explanation": "Colonial terms are easy to scramble.",
    "id": "c17q59"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "Which crop was especially important in the new rotations because it restored nitrogen?",
+   "topic": "colonies",
+   "prompt": "How did Enlightenment ideas affect colonists?",
    "options": [
-    "Clover",
-    "Wheat",
-    "Rye",
-    "Barley"
+    "They convinced most colonists to accept mercantilism and trade rules",
+    "They led colonists to restore guilds",
+    "They ended racial hierarchies in the colonies",
+    "They encouraged colonists to want more autonomy"
    ],
-   "answer": 0,
-   "explanation": "It also fed livestock, which provided manure.",
+   "answer": 3,
+   "explanation": "Colonists began to criticize the mother country.",
    "id": "c17q60"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What happened to Europe's population between 1700 and 1835?",
-   "options": [
-    "It tripled",
-    "It stayed the same",
-    "It doubled",
-    "It fell by half"
-   ],
-   "answer": 2,
-   "explanation": "The explosion was a major phenomenon in all countries.",
-   "id": "c17q61"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which Enlightenment idea contradicted the rise of slavery in the 1700s?",
-   "options": [
-    "Divine right",
-    "Absolutism",
-    "Tolerance and human liberty",
-    "Mercantilism"
-   ],
-   "answer": 2,
-   "explanation": "It was a paradox of the era.",
-   "id": "c17q62"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What were the effects of enclosure on English agriculture?",
-   "options": [
-    "Peasants gained land",
-    "Large wealthy landowners leased land to farmers who employed landless laborers",
-    "Farms became smaller",
-    "Production ended"
-   ],
-   "answer": 1,
-   "explanation": "It marked the rise of market-oriented estate agriculture.",
-   "id": "c17q63"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "title": "The Revolution in Energy and Industry",
- "intro": "Around 1780 Britain started doing something no society had ever done: producing more and more stuff, year after year, with machines and new energy. The [[indrev|Industrial Revolution]] changed how people worked, where they lived, and how they fought over money and power.",
+ "title": "The Revolution in Energy and Industry (1780-1850)",
+ "intro": "The Industrial Revolution swapped hand tools and muscle for machines, coal and steam. It started in Britain and began the sustained economic growth we still live with, along with new classes, new kinds of work and new conflicts.",
  "finalTopics": [
   {
    "id": "why",
@@ -50,23 +50,16 @@
  ],
  "sections": [
   {
-   "heading": "What was the Industrial Revolution?",
-   "icon": "factory",
-   "text": "The [[indrev|Industrial Revolution]] was the shift from hand tools and animal/human power to machines and new energy (coal and steam). Its most remarkable feature: it began **sustained, continuous economic growth** that has lasted to today. Britain went first (about 1780 to 1850), with no models to copy, so it pioneered not just technology but also new social relations and city life. Wages only rose modestly until the mid-1800s.",
-   "extra": false,
-   "images": []
-  },
-  {
-   "heading": "Why Britain went first",
+   "heading": "Why Britain industrialized first",
    "icon": "coin",
-   "text": "Britain had a mix of advantages:\n- **Agricultural improvement** and enclosure produced more food. Enclosure also left many landless poor who worked as laborers or in cottage industry, a ready workforce.\n- **Rapid population growth.**\n- **Rich natural resources** (coal and iron) and good infrastructure: no part of England was more than fifty miles from navigable water, which made shipping cheap.\n- **The expanding Atlantic economy** and trade with India and China created markets and capital.\n- A relatively **advanced economy** with skilled workers, precision parts and capital (Watt needed these).",
+   "text": "- The [[indrev|Industrial Revolution]] (Britain, about 1780-1850): machines plus coal and steam. Its key feature: **sustained, continuous growth**. Wages rose only modestly until the mid-1800s.\n- **Farming improvements and enclosure:** more food, plus landless poor ready to work.\n- **Rapid population growth.**\n- **Coal and iron**, and cheap transport: nowhere in England was more than **50 miles from navigable water**.\n- **Atlantic economy** and trade with India and China: markets and capital.\n- An **advanced economy**: skilled workers, precision parts, capital.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Cotton: new machines, new factories",
    "icon": "factory",
-   "text": "Cotton textiles led the way. Cotton cloth sold well, including in West Africa, where Europeans traded it for slaves. Spinning thread was the bottleneck, so inventors fixed it:\n- The [[jenny|spinning jenny]] (James Hargreaves): simple, cheap, hand-powered, so it fit in cottages.\n- The [[waterframe|water frame]] (Richard Arkwright): powered by water, so it needed big specialized **mills** next to rivers. This created the factory.\n- The mule (Samuel Crompton, about 1790): a hybrid that spun fine, strong thread in large quantities.\n\nCottage workers hated the noisy, dangerous factories (large brick factories resembled poorhouses), so early mill owners turned to **pauper children** from parishes as workers. Parliament banned pauper apprentices in 1802.",
+   "text": "- Cotton cloth sold well at home and abroad (even traded for slaves in West Africa). **Spinning** thread was the bottleneck, so inventors attacked it first.\n- [[jenny|Spinning jenny]] (**Hargreaves**): cheap, **hand-powered**, fit in **cottages**.\n- [[waterframe|Water frame]] (**Arkwright**): **water-powered**, needed big **mills by rivers**: the first factories.\n- **Mule** (**Crompton**, about 1790): a hybrid spinning fine, strong thread in large amounts.\n- Big brick mills looked like poorhouses, so cottage workers avoided them and owners used **pauper children** sent by parishes; Parliament banned pauper apprentices in **1802**.",
    "extra": false,
    "images": [
     {
@@ -76,16 +69,16 @@
    ]
   },
   {
-   "heading": "Steam power",
+   "heading": "The steam engine",
    "icon": "fire",
-   "text": "Coal had long heated homes in London and industry. But flooded mines needed pumps. Thomas Savery (1698) and Thomas Newcomen (1705) built the first primitive [[steam|steam engines]], which wasted lots of energy. In 1763 the Scot **James Watt** studied the engine and saw that adding a **separate condenser** cut the waste. After patenting it (1769) and teaming up in 1775 with the wealthy industrialist **Matthew Boulton** (who had business skills and capital), Watt's engine took off. It drained mines (making more coal) and eventually powered factories anywhere.\n\nJosiah Wedgwood, the \"pottery king,\" is an example of the new class of factory owners and savvy marketing (his \"Queen's ware\").",
+   "text": "- Flooded **coal mines** needed pumps. **Savery** (1698) and **Newcomen** (1705) built early, wasteful [[steam|steam engines]].\n- **James Watt** (Scot) added a **separate condenser** to cut waste.\n- Patented it (1769), then partnered with industrialist **Matthew Boulton** (capital and business skill) in 1775.\n- Steam drained mines (so more coal could be dug), then powered factories **anywhere**, not just beside rivers.\n- **Josiah Wedgwood**: the \"pottery king,\" a model of new factory owners and clever marketing.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Iron and the railroads",
    "icon": "cannon",
-   "text": "Making iron with coke instead of charcoal, and Henry Cort's puddling furnace (1780s), set off a boom in the British iron industry. Iron and steam combined in the [[railroad|railroad]]: in 1829 George Stephenson's locomotive **Rocket** won a race on the new Liverpool and Manchester Railway, reaching about 24 mph. Railroads cut the cost and uncertainty of shipping goods over land, needed huge amounts of capital and unskilled labor, and helped create urban workers. The 1851 Great Exhibition in London was held in the [[crystal|Crystal Palace]], a giant building of glass and iron.",
+   "text": "- Iron made with **coke** instead of charcoal, plus **Cort's puddling furnace**: an iron boom.\n- [[railroad|Railroads]]: **Stephenson's Rocket** won the 1829 race on the Liverpool and Manchester line (about 24 mph).\n- Cut the **cost and uncertainty** of land shipping; needed huge capital and armies of unskilled labor, helping create an urban working class.\n- The 1851 Great Exhibition in the [[crystal|Crystal Palace]], a glass-and-iron hall, showed off Britain's lead.",
    "extra": false,
    "images": [
     {
@@ -97,14 +90,14 @@
   {
    "heading": "Industrialization beyond Britain",
    "icon": "globe",
-   "text": "Other countries could simply **borrow** British methods, but they had less coal, capital and skilled workers. **Belgium** (independent from the Netherlands in 1831, rich in coal and iron) industrialized first on the Continent; John Cockerill's firm in Liege built machinery, steam engines and locomotives. **France** industrialized more gradually, with no clear \"revolutionary\" burst. In the **German states**, entrepreneurs like Fritz Harkort relied on British mechanics, and economist Friedrich List backed a customs union, the Zollverein, to unify markets. Governments helped: they paid for railroads and used [[tariff|tariff protection]] (taxes on imports) to shield new industries. **Russia** remained a supplier of raw materials (timber, grain). By the 1870s a handful of nations had closed the gap with Britain, and the gap between the West and the rest of the world widened.",
+   "text": "- Others could **borrow** British methods but had less coal, capital and skilled labor.\n- **Belgium** went first on the Continent: rich in coal and iron; **Cockerill**'s firm at Liege built machines, steam engines and locomotives.\n- **France**: gradual, no sudden burst.\n- **German states**: **Harkort** used British mechanics; **Friedrich List** backed the **Zollverein** customs union.\n- Governments built railroads and used [[tariff|tariff protection]] to shield new industries.\n- **Russia** stayed a supplier of raw materials (timber, grain). By the 1870s a few nations had closed the gap with Britain. The gap between the West and the rest widened.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Work in the factory: child labor and the Factory Acts",
    "icon": "skull",
-   "text": "Factory discipline was harsh: workers had to keep up with the machine's relentless tempo, were fined and beaten, and worked long hours. **Children** were common workers, in factories and in mines (sorting coal, working ventilation doors). Poor families depended on children's wages, and parents often helped. Reformers like Robert Owen testified for limits. The [[factoryacts|Factory Acts]] (starting 1833) limited children's work and were a major victory; after 1833 the number of children in industry fell quickly. The [[mines|Mines Act of 1842]] banned underground work for all women and girls and for boys under ten.",
+   "text": "- Harsh **discipline**: workers had to keep the machine's relentless pace, and owners used fines, beatings and long hours to enforce it.\n- **Children** worked in mills and mines; poor families needed their wages, and parents often brought them.\n- Children also worked in **mines**, sorting coal and opening ventilation doors. Reformers like **Robert Owen** testified for limits.\n- [[factoryacts|Factory Act of 1833]]: limited **children's** factory work; child labor fell fast.\n- [[mines|Mines Act of 1842]]: **no underground work** for women, girls, or boys **under ten**.",
    "extra": false,
    "images": [
     {
@@ -114,31 +107,24 @@
    ]
   },
   {
-   "heading": "Women, home and the 'separate spheres'",
+   "heading": "Women and separate spheres",
    "icon": "heart",
-   "text": "A new pattern of [[spheres|separate spheres]] emerged: the husband as breadwinner outside the home, the wife as mother and homemaker. Married working-class women were far less likely to work full-time for wages after their first child (factory discipline clashed with child care), though many did putting-out work at home or took in boarders. Young single women and poor women kept working. As children and married women withdrew from paid work, household earnings stayed about the same.",
+   "text": "- [[spheres|Separate spheres]]: husband as **breadwinner** outside; wife as mother and homemaker.\n- Married working women usually left full-time wage work **after the first child**: factory discipline clashed with child care.\n- Many still earned at home (putting-out, taking in boarders). **Young single women** kept working.\n- Household earnings stayed **about the same** as children and wives withdrew, because men's wages made up the difference.",
    "extra": false,
    "images": []
   },
   {
-   "heading": "New classes: owners and workers",
+   "heading": "New classes, Luddites and unions",
    "icon": "hat",
-   "text": "Industrialization created new social groups. **Factory owners** worked in a very competitive system, and many came from well-established families with contacts. **Workers** developed [[classc|class-consciousness]]: solidarity from shared conditions in workshops and factories. Friedrich Engels charged capitalism with exploitation and growing worker poverty, which Marx later built on.\n\nWorker responses:\n- The [[luddites|Luddites]]: handicraft workers who smashed machines in northern England starting in 1811.\n- Unions: Parliament's [[combination|Combination Acts]] of 1799 outlawed unions and strikes; they were repealed in 1824. Robert Owen helped organize the Grand National Consolidated Trades Union (1834), which collapsed.\n- The **Chartist** movement, which demanded the vote for all men, and campaigns for the ten-hour day and cheaper bread.",
+   "text": "- **Factory owners**: a fiercely competitive world where many failed; most successful owners came from established families with money and contacts.\n- Workers built [[classc|class-consciousness]] from shared conditions. **Engels** charged capitalism with exploitation; Marx built on him.\n- [[luddites|Luddites]] (from 1811): **handicraft workers** in northern England who **smashed machines** they blamed for taking their jobs.\n- [[combination|Combination Acts]] (1799) **outlawed unions and strikes**; repealed **1824**.\n- **Owen**'s Grand National Consolidated Trades Union (1834) collapsed.\n- **Chartists** demanded the **vote for all men**; others campaigned for the ten-hour day and cheaper bread.",
    "extra": false,
    "images": []
   },
   {
    "heading": "Gloomy economists: Malthus and Ricardo",
    "icon": "scroll",
-   "text": "Thomas Malthus (Essay on the Principle of Population, 1798) argued population grows faster than food. David Ricardo's [[ironlaw|iron law of wages]] said that because of population pressure, wages would always sink to bare subsistence. They were proved wrong in the long run because industrialization boosted productivity beyond what they imagined.",
+   "text": "- **Thomas Malthus** (1798): **population grows faster than food**, so misery checks numbers.\n- **David Ricardo**: the [[ironlaw|iron law of wages]]: population pressure keeps **wages at subsistence**.\n- Contrast **Adam Smith** (Ch. 17), the optimist: free markets and self-interest **raise** living standards; he welcomed rising wages.\n- Malthus and Ricardo were **wrong in the long run**: industry raised productivity far beyond what they imagined.",
    "extra": false,
-   "images": []
-  },
-  {
-   "heading": "Great Exhibition timeline (extra)",
-   "icon": "scroll",
-   "text": "- 1698/1705: Savery and Newcomen steam engines\n- 1769: Watt's engine patented; 1775 Boulton partnership\n- 1799: Combination Acts; repealed 1824\n- 1811: Luddites\n- 1829: Rocket\n- 1833: Factory Act; 1842 Mines Act; 1847 Ten Hours Act\n- 1851: Great Exhibition at the Crystal Palace",
-   "extra": true,
    "images": []
   }
  ],
@@ -147,154 +133,154 @@
    "id": "indrev",
    "name": "Industrial Revolution",
    "icon": "factory",
-   "what": "The shift to machine production and new energy, starting in Britain about 1780.",
+   "what": "Shift to machines, coal and steam.",
    "who": "Inventors, entrepreneurs, workers.",
-   "why": "British advantages in resources, capital and markets.",
-   "outcome": "Sustained economic growth; new classes and cities.",
-   "whyItMatters": "Core chapter concept.",
+   "why": "Britain's resources, capital, markets, workforce.",
+   "outcome": "Sustained economic growth; new classes.",
+   "whyItMatters": "Britain first, about 1780-1850.",
    "onFinal": true
   },
   {
    "id": "jenny",
    "name": "Spinning jenny",
    "icon": "factory",
-   "what": "Hand-powered multi-spindle spinning machine invented by Hargreaves.",
+   "what": "Cheap hand-powered spinning machine.",
    "who": "James Hargreaves.",
-   "why": "To speed up thread production.",
-   "outcome": "Used in cottages, a step toward factories.",
-   "whyItMatters": "Key term.",
+   "why": "Spinning was a bottleneck.",
+   "outcome": "Used in cottages.",
+   "whyItMatters": "Hand power, home use.",
    "onFinal": true
   },
   {
    "id": "waterframe",
    "name": "Water frame",
    "icon": "factory",
-   "what": "Spinning machine invented by Richard Arkwright powered by water.",
-   "who": "Arkwright.",
-   "why": "Needed large specialized mills by rivers.",
-   "outcome": "Created the first big factories.",
-   "whyItMatters": "Key term.",
+   "what": "Water-powered spinning machine.",
+   "who": "Richard Arkwright.",
+   "why": "Needed big mills by rivers.",
+   "outcome": "Created the first factories.",
+   "whyItMatters": "Water power, factory use.",
    "onFinal": true
   },
   {
    "id": "steam",
    "name": "Steam engine",
    "icon": "fire",
-   "what": "Machine converting heat into power, improved by James Watt.",
+   "what": "Engine turning heat into power.",
    "who": "Savery, Newcomen, Watt, Boulton.",
    "why": "Mines needed pumps.",
-   "outcome": "Powered mines, factories and later railroads.",
-   "whyItMatters": "Key term.",
+   "outcome": "Watt's separate condenser made it efficient; powered factories anywhere.",
+   "whyItMatters": "Watt = condenser; Boulton = capital.",
    "onFinal": true
   },
   {
    "id": "railroad",
-   "name": "Railroad / the Rocket",
+   "name": "Railroads and the Rocket",
    "icon": "cannon",
-   "what": "Steam-powered rails, symbolized by Stephenson's Rocket (1829).",
+   "what": "Steam on iron rails.",
    "who": "George Stephenson.",
-   "why": "Cheaper, faster freight.",
-   "outcome": "Boosted industry, created demand for labor and capital.",
-   "whyItMatters": "Key term (Rocket).",
+   "why": "Cheaper, surer land transport.",
+   "outcome": "Rocket won the 1829 race; boom in capital and jobs.",
+   "whyItMatters": "Stephenson, not Watt.",
    "onFinal": true
   },
   {
    "id": "crystal",
    "name": "Crystal Palace",
    "icon": "castle",
-   "what": "Glass-and-iron building for the 1851 Great Exhibition in London.",
+   "what": "Glass-and-iron hall of the 1851 Great Exhibition.",
    "who": "Britain.",
-   "why": "Showcased industrial achievements.",
-   "outcome": "Symbol of British industrial power.",
-   "whyItMatters": "Key term.",
-   "onFinal": false
+   "why": "Show off industry.",
+   "outcome": "Symbol of British power.",
+   "whyItMatters": "London, 1851.",
+   "onFinal": true
   },
   {
    "id": "tariff",
    "name": "Tariff protection",
    "icon": "coin",
-   "what": "Government taxes on imports to protect new industries.",
-   "who": "Governments of Belgium, France, German states.",
+   "what": "Import taxes to protect new industries.",
+   "who": "Continental governments.",
    "why": "Britain was far ahead.",
-   "outcome": "Helped continental industries grow.",
-   "whyItMatters": "Key term.",
+   "outcome": "Helped Belgium, France, German states.",
+   "whyItMatters": "Opposite of Smith's free trade.",
    "onFinal": true
   },
   {
    "id": "factoryacts",
-   "name": "Factory Acts",
+   "name": "Factory Act of 1833",
    "icon": "scroll",
-   "what": "British laws limiting child labor in factories (from 1833).",
-   "who": "Parliament and reformers.",
-   "why": "Public concern over exploited children.",
-   "outcome": "Number of working children fell quickly.",
-   "whyItMatters": "Key term.",
+   "what": "Limits on children's factory work.",
+   "who": "Parliament, reformers.",
+   "why": "Concern over exploited children.",
+   "outcome": "Child labor fell quickly.",
+   "whyItMatters": "Children in factories; the Mines Act covered mines.",
    "onFinal": true
   },
   {
    "id": "mines",
    "name": "Mines Act of 1842",
    "icon": "skull",
-   "what": "Law banning underground work for women, girls and boys under ten.",
+   "what": "Banned underground work for women, girls, boys under ten.",
    "who": "Parliament.",
-   "why": "Shocking reports on child and women miners.",
-   "outcome": "Some women protested losing higher wages.",
-   "whyItMatters": "Key term.",
+   "why": "Reports on women and child miners.",
+   "outcome": "Some women protested losing wages.",
+   "whyItMatters": "Mines, not factories.",
    "onFinal": true
   },
   {
    "id": "spheres",
    "name": "Separate spheres",
    "icon": "heart",
-   "what": "The idea that men work outside the home and women manage the home.",
-   "who": "Middle and working classes.",
-   "why": "Factory discipline conflicted with child care.",
-   "outcome": "Fewer married women in paid work.",
-   "whyItMatters": "Key term.",
+   "what": "Men earn outside; women run the home.",
+   "who": "Working and middle classes.",
+   "why": "Factory discipline clashed with child care.",
+   "outcome": "Fewer married women in full-time wage work.",
+   "whyItMatters": "Single women still worked.",
    "onFinal": true
   },
   {
    "id": "classc",
    "name": "Class-consciousness",
    "icon": "hat",
-   "what": "Workers' awareness of shared interests as a class.",
-   "who": "Workers.",
-   "why": "Shared conditions in workshops and factories.",
-   "outcome": "Fueled unions and political movements.",
-   "whyItMatters": "Key term.",
+   "what": "Workers' sense of shared class interests.",
+   "who": "Workers; Engels described them.",
+   "why": "Shared factory conditions.",
+   "outcome": "Fed unions and Chartism.",
+   "whyItMatters": "Solidarity, not machine-breaking.",
    "onFinal": true
   },
   {
    "id": "luddites",
    "name": "Luddites",
    "icon": "swords",
-   "what": "Handicraft workers who smashed machines (from 1811).",
-   "who": "Northern English workers.",
-   "why": "They believed machines put them out of work.",
-   "outcome": "Failed to stop industrialization.",
-   "whyItMatters": "Key term.",
+   "what": "Machine-breakers from 1811.",
+   "who": "Northern English handicraft workers.",
+   "why": "Machines threatened their jobs.",
+   "outcome": "Failed.",
+   "whyItMatters": "Craft workers, not factory hands.",
    "onFinal": true
   },
   {
    "id": "combination",
-   "name": "Combination Acts",
+   "name": "Combination Acts (1799)",
    "icon": "scroll",
-   "what": "British laws (1799) that outlawed unions and strikes.",
+   "what": "Laws banning unions and strikes.",
    "who": "Parliament.",
-   "why": "To favor capitalist owners.",
-   "outcome": "Repealed in 1824.",
-   "whyItMatters": "Key term.",
+   "why": "Favored owners.",
+   "outcome": "Repealed 1824.",
+   "whyItMatters": "Banned, then legal again in 1824.",
    "onFinal": true
   },
   {
    "id": "ironlaw",
    "name": "Iron law of wages",
    "icon": "coin",
-   "what": "Ricardo's idea that wages sink to subsistence level.",
+   "what": "Ricardo: wages sink to subsistence.",
    "who": "David Ricardo.",
    "why": "Population pressure.",
-   "outcome": "Proved wrong in the long run.",
-   "whyItMatters": "Key term.",
+   "outcome": "Wrong in the long run.",
+   "whyItMatters": "Ricardo = wages; Malthus = population vs food.",
    "onFinal": true
   }
  ],
@@ -302,85 +288,85 @@
   {
    "type": "mc",
    "topic": "why",
-   "prompt": "What was most remarkable about the Industrial Revolution?",
+   "prompt": "What was the most remarkable feature of the Industrial Revolution?",
    "options": [
-    "It started sustained, continuous economic growth",
-    "It lasted only a few years",
-    "It began in Asia",
-    "It ended poverty at once"
+    "It raised workers' wages sharply right away in Britain",
+    "It began sustained, continuous economic growth",
+    "It spread evenly across Europe at once",
+    "It ended the need for agricultural labor"
    ],
-   "answer": 0,
-   "explanation": "Growth has continued to the present.",
+   "answer": 1,
+   "explanation": "Wages rose only modestly until the mid-1800s.",
    "id": "c20q1"
   },
   {
    "type": "mc",
    "topic": "why",
-   "prompt": "Which factor helped Britain industrialize first?",
+   "prompt": "How did enclosure help Britain industrialize?",
    "options": [
-    "Absolute monarchy",
-    "Lack of capital",
-    "Rich coal and iron resources and good water transport",
-    "A weak navy"
+    "It raised food output and left landless poor ready to work",
+    "It moved workers from towns back to the farms",
+    "It gave peasants land to start small factories",
+    "It created a large class of independent small farmers who owned land"
    ],
-   "answer": 2,
-   "explanation": "No part of England was more than fifty miles from navigable water.",
+   "answer": 0,
+   "explanation": "More food and a ready workforce.",
    "id": "c20q2"
   },
   {
    "type": "mc",
    "topic": "why",
-   "prompt": "How did enclosure help industrialization?",
+   "prompt": "Why was transport cheap in England?",
    "options": [
-    "It gave land to workers",
-    "It left landless poor who became laborers and workers",
-    "It banned cottage industry",
-    "It ended trade"
+    "Canals were built by French engineers",
+    "No place was more than 50 miles from navigable water",
+    "Coal was found only along the coasts",
+    "The state built a national railroad network in the 1700s"
    ],
    "answer": 1,
-   "explanation": "Landless poor provided cheap labor.",
+   "explanation": "Cheap water shipping.",
    "id": "c20q3"
   },
   {
    "type": "mc",
    "topic": "why",
-   "prompt": "How did the Atlantic economy help Britain's industrialization?",
+   "prompt": "Which advantage came from Britain's Atlantic trade?",
    "options": [
-    "It supplied coal",
-    "It supplied markets and capital",
-    "It banned imports",
-    "It ended colonies"
+    "Markets and capital for new industries",
+    "New coal deposits overseas",
+    "Protection from foreign competition",
+    "A large supply of free factory labor from the colonies"
    ],
-   "answer": 1,
-   "explanation": "Trade with India and China also helped.",
+   "answer": 0,
+   "explanation": "Trade with the Atlantic, India and China.",
    "id": "c20q4"
   },
   {
    "type": "mc",
-   "topic": "cot",
-   "prompt": "Which invention was a simple, cheap hand-powered spinning machine?",
+   "topic": "why",
+   "prompt": "Which set lists British advantages?",
    "options": [
-    "The spinning jenny",
-    "The water frame",
-    "The Rocket",
-    "The steam engine"
+    "A strong guild system, tariffs and cheap foreign coal",
+    "Farm improvements, population growth, coal and iron, markets",
+    "Farm improvements, guild protections, tariffs, slavery at home",
+    "State-owned factories, coal, and a large peasant class"
    ],
-   "answer": 0,
-   "explanation": "Hargreaves invented it.",
+   "answer": 1,
+   "explanation": "Guilds and state factories were not British advantages.",
    "id": "c20q5"
   },
   {
    "type": "mc",
    "topic": "cot",
-   "prompt": "Why did the water frame lead to factories?",
+   "prompt": "What was the key difference between the spinning jenny and the water frame?",
    "options": [
-    "It needed large mills to use river currents",
-    "It was hand-powered",
-    "It used steam",
-    "It was small"
+    "Jenny: hand power in cottages; frame: water power in mills",
+    "The jenny used steam; the frame used water",
+    "The jenny wove cloth; the frame spun thread",
+    "The jenny needed river mills; the frame was hand-powered for cottages"
    ],
    "answer": 0,
-   "explanation": "Arkwright's machine required big specialized mills.",
+   "explanation": "The water frame created the factory.",
    "id": "c20q6"
   },
   {
@@ -390,689 +376,613 @@
    "options": [
     "Samuel Crompton",
     "James Watt",
-    "James Hargreaves",
+    "James Hargreaves of the jenny",
     "Richard Arkwright"
    ],
    "answer": 3,
-   "explanation": "He was a barber turned manufacturer.",
+   "explanation": "Hargreaves = jenny; Crompton = mule.",
    "id": "c20q7"
   },
   {
    "type": "mc",
    "topic": "cot",
-   "prompt": "Why did early mill owners hire pauper children?",
+   "prompt": "Why did early mill owners use pauper children?",
    "options": [
-    "Children were stronger",
-    "Laws required it",
-    "Adult cottage workers refused to work in factories",
-    "Children were paid more"
+    "Cottage workers avoided the harsh factories",
+    "Children were better at running steam engines",
+    "Parliament required them to train orphans",
+    "Adult workers were banned from mills"
    ],
-   "answer": 2,
-   "explanation": "Parishes saved money and owners had control.",
+   "answer": 0,
+   "explanation": "Pauper apprentices were banned in 1802.",
    "id": "c20q8"
+  },
+  {
+   "type": "mc",
+   "topic": "cot",
+   "prompt": "What was the mule?",
+   "options": [
+    "Crompton's hybrid machine for fine, strong thread",
+    "Hargreaves's hand-powered spinner used in cottages",
+    "Stephenson's early locomotive",
+    "Arkwright's water-powered loom"
+   ],
+   "answer": 0,
+   "explanation": "About 1790.",
+   "id": "c20q9"
   },
   {
    "type": "match",
    "topic": "cot",
-   "prompt": "Match each inventor with his invention:",
+   "prompt": "Match each inventor to the invention:",
    "pairs": [
     [
-     "James Hargreaves",
+     "Hargreaves",
      "Spinning jenny"
     ],
     [
-     "Richard Arkwright",
+     "Arkwright",
      "Water frame"
     ],
     [
-     "Samuel Crompton",
-     "Hybrid spinning machine (mule)"
+     "Crompton",
+     "Mule"
     ],
     [
-     "James Watt",
-     "Separate condenser for steam engine"
+     "Watt",
+     "Separate condenser"
     ]
    ],
-   "explanation": "These inventions transformed textiles and power.",
-   "id": "c20q9"
-  },
-  {
-   "type": "mc",
-   "topic": "stm",
-   "prompt": "What did James Watt add to the steam engine?",
-   "options": [
-    "A boiler",
-    "A wheel",
-    "A separate condenser to reduce wasted energy",
-    "A rocket"
-   ],
-   "answer": 2,
-   "explanation": "This made the engine far more efficient.",
+   "explanation": "Textile inventors are easy to scramble.",
    "id": "c20q10"
   },
   {
    "type": "mc",
    "topic": "stm",
-   "prompt": "Who partnered with Watt, providing capital and sales skills?",
+   "prompt": "What was James Watt's key improvement to the steam engine?",
    "options": [
-    "George Stephenson",
-    "Henry Cort",
-    "Matthew Boulton",
-    "Josiah Wedgwood"
+    "A locomotive that ran on iron rails",
+    "Coke-fired furnaces for making iron",
+    "A separate condenser that cut wasted energy",
+    "The first engine able to pump water out of coal mines"
    ],
    "answer": 2,
-   "explanation": "The partnership began in 1775.",
+   "explanation": "Savery and Newcomen built the first pumps; Stephenson the locomotive.",
    "id": "c20q11"
   },
   {
    "type": "mc",
    "topic": "stm",
-   "prompt": "Why did steam engines first spread in mines?",
+   "prompt": "What did Matthew Boulton contribute to Watt's success?",
    "options": [
-    "They heated houses",
-    "They powered trains first",
-    "They pumped water out of flooded mines",
-    "They ran looms"
+    "Skilled mechanics from France",
+    "The idea of the separate condenser",
+    "Capital and business skill",
+    "A patent on the water frame"
    ],
    "answer": 2,
-   "explanation": "Pumping allowed more coal to be mined.",
+   "explanation": "They teamed up in 1775.",
    "id": "c20q12"
   },
   {
    "type": "mc",
    "topic": "stm",
-   "prompt": "Which two men built the first primitive steam engines?",
+   "prompt": "Why were steam engines first built?",
    "options": [
-    "Watt and Boulton",
-    "Thomas Savery and Thomas Newcomen",
-    "Hargreaves and Arkwright",
-    "Stephenson and Cort"
+    "To power the new cotton mills built beside rivers",
+    "To pump water out of flooded mines",
+    "To run locomotives",
+    "To heat London homes"
    ],
    "answer": 1,
-   "explanation": "Savery in 1698, Newcomen in 1705.",
+   "explanation": "Savery and Newcomen built early engines for mines.",
    "id": "c20q13"
+  },
+  {
+   "type": "mc",
+   "topic": "stm",
+   "prompt": "Why did steam power change where factories could be built?",
+   "options": [
+    "Factories had to move next to the coal ports on the coast",
+    "Factories no longer had to sit beside rivers",
+    "Factories moved back into cottages",
+    "Factories needed to be near iron mines"
+   ],
+   "answer": 1,
+   "explanation": "Water frames needed rivers; steam didn't.",
+   "id": "c20q14"
+  },
+  {
+   "type": "mc",
+   "topic": "stm",
+   "prompt": "Josiah Wedgwood is an example of",
+   "options": [
+    "an inventor of new cotton-spinning machines",
+    "a reformer against child labor",
+    "a Luddite leader",
+    "a new factory owner with clever marketing"
+   ],
+   "answer": 3,
+   "explanation": "The 'pottery king.'",
+   "id": "c20q15"
   },
   {
    "type": "mc",
    "topic": "rail",
    "prompt": "What was the Rocket?",
    "options": [
-    "A textile machine",
-    "A locomotive designed by George Stephenson",
-    "A canal boat",
-    "A rocket ship"
+    "Arkwright's first water-powered mill",
+    "Stephenson's locomotive that won the 1829 race",
+    "The glass-and-iron hall of the 1851 Great Exhibition",
+    "Watt's improved pumping engine"
    ],
    "answer": 1,
-   "explanation": "It won a race in 1829 on the Liverpool and Manchester Railway.",
-   "id": "c20q14"
+   "explanation": "On the Liverpool and Manchester Railway.",
+   "id": "c20q16"
   },
   {
    "type": "mc",
    "topic": "rail",
-   "prompt": "What was a major economic effect of railroads?",
+   "prompt": "What was the main economic effect of railroads?",
    "options": [
-    "They cut the cost and uncertainty of shipping freight over land",
-    "They reduced capital needs",
-    "They ended factories",
-    "They stopped coal use"
+    "They replaced all canals within a decade",
+    "They reduced demand for unskilled labor",
+    "They cut the cost and uncertainty of shipping over land",
+    "They ended Britain's need for both coal and iron imports from abroad"
    ],
-   "answer": 0,
-   "explanation": "They also needed vast amounts of capital and labor.",
-   "id": "c20q15"
+   "answer": 2,
+   "explanation": "They needed huge capital and unskilled labor.",
+   "id": "c20q17"
+  },
+  {
+   "type": "mc",
+   "topic": "rail",
+   "prompt": "What made Britain's iron boom possible?",
+   "options": [
+    "Charcoal from newly planted forests, and Watt's separate condenser",
+    "Steam looms and Crompton's mule",
+    "Imported Swedish iron and tariff protection",
+    "Coke instead of charcoal, and Cort's puddling furnace"
+   ],
+   "answer": 3,
+   "explanation": "Iron then combined with steam in railroads.",
+   "id": "c20q18"
   },
   {
    "type": "mc",
    "topic": "rail",
    "prompt": "What was the Crystal Palace?",
    "options": [
-    "A railroad station",
-    "A royal palace",
-    "A giant glass-and-iron building for the 1851 Great Exhibition",
-    "A factory"
+    "A royal palace in London funded by railroad profits",
+    "The first steam-powered cotton mill",
+    "A glass-and-iron hall for the 1851 Great Exhibition",
+    "Watt and Boulton's factory"
    ],
    "answer": 2,
-   "explanation": "It symbolized industrial power.",
-   "id": "c20q16"
-  },
-  {
-   "type": "mc",
-   "topic": "beyond",
-   "prompt": "Which country first industrialized on the Continent?",
-   "options": [
-    "Belgium",
-    "Italy",
-    "Russia",
-    "Spain"
-   ],
-   "answer": 0,
-   "explanation": "It was rich in coal and iron and independent from 1831.",
-   "id": "c20q17"
-  },
-  {
-   "type": "mc",
-   "topic": "beyond",
-   "prompt": "What was the Zollverein?",
-   "options": [
-    "A bank",
-    "A customs union of German states",
-    "A railroad",
-    "A trade union"
-   ],
-   "answer": 1,
-   "explanation": "Friedrich List supported it.",
-   "id": "c20q18"
-  },
-  {
-   "type": "mc",
-   "topic": "beyond",
-   "prompt": "What is tariff protection?",
-   "options": [
-    "Government spending",
-    "Unions",
-    "Government taxes on imports to protect new industries",
-    "Free trade"
-   ],
-   "answer": 2,
-   "explanation": "Continental governments used it.",
+   "explanation": "It showed off British industry.",
    "id": "c20q19"
   },
   {
    "type": "mc",
    "topic": "beyond",
-   "prompt": "What role did Russia play in the industrial economy?",
+   "prompt": "Which country industrialized first on the Continent?",
    "options": [
-    "Provider of raw materials like timber and grain",
-    "Industrial leader",
-    "Iron producer",
-    "Textile leader"
+    "Belgium",
+    "Prussia",
+    "Russia under the tsars",
+    "France"
    ],
    "answer": 0,
-   "explanation": "It lagged behind.",
+   "explanation": "Rich in coal and iron; Cockerill's firm at Liege.",
    "id": "c20q20"
   },
   {
    "type": "mc",
    "topic": "beyond",
-   "prompt": "How did France industrialize?",
+   "prompt": "How did continental governments help industry?",
    "options": [
-    "Gradually, with no clear revolutionary burst",
-    "Rapidly",
-    "Before Britain",
-    "Not at all"
+    "Outlawing banks that lent to industry",
+    "Lowering tariffs to copy Britain's free-trade policies",
+    "Banning British machines and mechanics",
+    "Building railroads and using tariff protection"
    ],
-   "answer": 0,
-   "explanation": "Historians detect no acceleration that can be called revolutionary.",
+   "answer": 3,
+   "explanation": "Tariffs shielded new industries from Britain.",
    "id": "c20q21"
   },
   {
    "type": "mc",
-   "topic": "fac",
-   "prompt": "What did the Factory Acts do?",
+   "topic": "beyond",
+   "prompt": "What did Friedrich List support?",
    "options": [
-    "Raised wages",
-    "Limited child labor in factories",
-    "Banned factories",
-    "Legalized strikes"
+    "Machine-breaking to save craft jobs in the German states",
+    "Free trade with Britain",
+    "A German customs union, the Zollverein",
+    "State ownership of all factories"
    ],
-   "answer": 1,
-   "explanation": "After 1833 the number of children in industry fell quickly.",
+   "answer": 2,
+   "explanation": "List wanted unified German markets.",
    "id": "c20q22"
   },
   {
    "type": "mc",
-   "topic": "fac",
-   "prompt": "What did the Mines Act of 1842 ban?",
+   "topic": "beyond",
+   "prompt": "How did French industrialization differ from Britain's?",
    "options": [
-    "Steam engines",
-    "All mining",
-    "Strikes",
-    "Underground work for all women and girls and for boys under ten"
+    "It was gradual, with no sudden burst",
+    "It was blocked by tariffs on machines",
+    "It came earlier and faster",
+    "It relied mostly on child labor"
    ],
-   "answer": 3,
-   "explanation": "Some women protested since mining paid well.",
+   "answer": 0,
+   "explanation": "France grew steadily.",
    "id": "c20q23"
   },
   {
    "type": "mc",
-   "topic": "fac",
-   "prompt": "What was factory work like?",
+   "topic": "beyond",
+   "prompt": "What role did Russia play in the early industrial economy?",
    "options": [
-    "Relentless machine tempo, strict discipline and long hours",
-    "Well paid",
-    "Safe",
-    "Flexible"
+    "Supplier of raw materials like timber and grain",
+    "Main buyer of British cotton cloth",
+    "Home of the Zollverein customs union",
+    "Leader in building steam engines and railroads for export"
    ],
    "answer": 0,
-   "explanation": "Children were often beaten.",
+   "explanation": "Russia lagged behind.",
    "id": "c20q24"
   },
   {
-   "type": "mc",
-   "topic": "fac",
-   "prompt": "Who testified before Parliament in 1816 about child labor?",
-   "options": [
-    "Ricardo",
-    "Engels",
-    "Marx",
-    "Robert Owen"
+   "type": "match",
+   "topic": "beyond",
+   "prompt": "Match each place to its industrial role:",
+   "pairs": [
+    [
+     "Belgium",
+     "First on the Continent"
+    ],
+    [
+     "France",
+     "Gradual growth"
+    ],
+    [
+     "German states",
+     "Zollverein customs union"
+    ],
+    [
+     "Russia",
+     "Raw materials supplier"
+    ]
    ],
-   "answer": 3,
-   "explanation": "He was a Scottish manufacturer.",
+   "explanation": "Different paths to industry.",
    "id": "c20q25"
   },
   {
    "type": "mc",
-   "topic": "sph",
-   "prompt": "What does 'separate spheres' mean?",
+   "topic": "fac",
+   "prompt": "What did the Factory Act of 1833 do?",
    "options": [
-    "Children rule",
-    "Men and women work together",
-    "Women work in factories",
-    "Men work outside the home and women manage the home"
+    "Set a ten-hour day for all adult workers",
+    "Banned underground work for women",
+    "Limited children's work in factories",
+    "Legalized trade unions"
    ],
-   "answer": 3,
-   "explanation": "A new pattern for industrial families.",
+   "answer": 2,
+   "explanation": "Mines Act = underground; Combination Acts repeal = unions.",
    "id": "c20q26"
   },
   {
    "type": "mc",
-   "topic": "sph",
-   "prompt": "Why did married women often leave factory work?",
+   "topic": "fac",
+   "prompt": "What did the Mines Act of 1842 do?",
    "options": [
-    "Factory discipline conflicted with child care",
-    "They were rich",
-    "Pay was high",
-    "Laws banned it"
+    "Banned all children under fourteen from working in any factory",
+    "Outlawed coal mining unions",
+    "Banned underground work for women, girls and boys under ten",
+    "Limited all miners to ten hours"
+   ],
+   "answer": 2,
+   "explanation": "It covered mines, not factories.",
+   "id": "c20q27"
+  },
+  {
+   "type": "mc",
+   "topic": "fac",
+   "prompt": "Why did many poor families send children to work?",
+   "options": [
+    "They depended on children's wages",
+    "Factory owners paid children more than adults",
+    "Schools were closed by the Factory Acts",
+    "The law required child apprenticeships"
    ],
    "answer": 0,
-   "explanation": "They often did home work instead.",
-   "id": "c20q27"
+   "explanation": "Parents often helped bring children to the mills.",
+   "id": "c20q28"
+  },
+  {
+   "type": "mc",
+   "topic": "fac",
+   "prompt": "Which reformer testified for limits on child labor?",
+   "options": [
+    "Thomas Malthus",
+    "Robert Owen",
+    "Friedrich List",
+    "David Ricardo"
+   ],
+   "answer": 1,
+   "explanation": "Owen also helped found a national union.",
+   "id": "c20q29"
+  },
+  {
+   "type": "mc",
+   "topic": "fac",
+   "prompt": "What made factory work so hard for workers?",
+   "options": [
+    "Rules forcing workers to live in the mill",
+    "The lack of any fixed working hours",
+    "Pay that was much lower than in the old cottage industry",
+    "The machine's relentless pace and strict discipline"
+   ],
+   "answer": 3,
+   "explanation": "Fines and beatings enforced discipline.",
+   "id": "c20q30"
+  },
+  {
+   "type": "match",
+   "topic": "fac",
+   "prompt": "Match each law to what it did:",
+   "pairs": [
+    [
+     "Combination Acts (1799)",
+     "Outlawed unions and strikes"
+    ],
+    [
+     "Factory Act (1833)",
+     "Limited children's factory work"
+    ],
+    [
+     "Mines Act (1842)",
+     "Barred women from underground work"
+    ],
+    [
+     "1802 law",
+     "Banned pauper apprentices"
+    ]
+   ],
+   "explanation": "Know which law covered what.",
+   "id": "c20q31"
+  },
+  {
+   "type": "mc",
+   "topic": "sph",
+   "prompt": "The idea of separate spheres held that",
+   "options": [
+    "children earned wages while parents stayed home",
+    "the wife earned factory wages while the husband ran the home",
+    "husband and wife both earned in the factory",
+    "the husband earned outside the home while the wife ran it"
+   ],
+   "answer": 3,
+   "explanation": "Married women's full-time wage work fell.",
+   "id": "c20q32"
+  },
+  {
+   "type": "mc",
+   "topic": "sph",
+   "prompt": "Why did many married women leave full-time factory work?",
+   "options": [
+    "Husbands' wages had risen sharply",
+    "Unions excluded women from mills",
+    "Factory discipline clashed with caring for children",
+    "The Mines Act of 1842 banned women from all factories"
+   ],
+   "answer": 2,
+   "explanation": "The Mines Act covered underground work only.",
+   "id": "c20q33"
+  },
+  {
+   "type": "mc",
+   "topic": "sph",
+   "prompt": "Which women were most likely to keep working for wages?",
+   "options": [
+    "Married women with young children",
+    "Women in mining families after 1842",
+    "Young single women and poor women",
+    "Middle-class wives"
+   ],
+   "answer": 2,
+   "explanation": "Many married women still earned at home.",
+   "id": "c20q34"
+  },
+  {
+   "type": "mc",
+   "topic": "sph",
+   "prompt": "What happened to total household earnings as wives and children left paid work?",
+   "options": [
+    "They fell to subsistence, as Ricardo predicted",
+    "They stayed about the same",
+    "They doubled",
+    "They fell by half"
+   ],
+   "answer": 1,
+   "explanation": "Men's wages made up the difference.",
+   "id": "c20q35"
   },
   {
    "type": "mc",
    "topic": "cls",
    "prompt": "Who were the Luddites?",
    "options": [
-    "Reformers",
+    "Reformers who passed the Factory Acts",
     "Handicraft workers who smashed machines",
-    "Factory owners",
-    "Chartists"
+    "Factory workers who formed the first unions",
+    "Economists who opposed machines"
    ],
    "answer": 1,
-   "explanation": "They believed machines put them out of work.",
-   "id": "c20q28"
+   "explanation": "Northern England, from 1811.",
+   "id": "c20q36"
   },
   {
    "type": "mc",
    "topic": "cls",
-   "prompt": "What did the Combination Acts of 1799 do?",
+   "prompt": "What did the Combination Acts do?",
    "options": [
-    "Outlawed unions and strikes",
-    "Created unions",
-    "Banned machines",
-    "Limited hours"
+    "Limited child labor in factories",
+    "Legalized unions and strikes in 1799",
+    "Outlawed unions and strikes until repealed in 1824",
+    "Created Owen's national union in 1834"
    ],
-   "answer": 0,
-   "explanation": "They were repealed in 1824.",
-   "id": "c20q29"
+   "answer": 2,
+   "explanation": "Repealed in 1824.",
+   "id": "c20q37"
   },
   {
    "type": "mc",
    "topic": "cls",
    "prompt": "What did the Chartists demand?",
    "options": [
-    "Free trade",
-    "Machine bans",
-    "Child labor limits",
+    "An end to machines in textile mills",
+    "Tariff protection for British goods",
+    "A ban on child labor in mines",
     "The vote for all men"
    ],
    "answer": 3,
-   "explanation": "A movement for political democracy.",
-   "id": "c20q30"
+   "explanation": "Also the ten-hour day and cheaper bread.",
+   "id": "c20q38"
   },
   {
    "type": "mc",
    "topic": "cls",
-   "prompt": "What is class-consciousness?",
+   "prompt": "Class-consciousness grew mainly from",
    "options": [
-    "A school class",
-    "Wealth",
-    "Workers' awareness of shared interests as a class",
-    "A prize"
+    "the Great Exhibition's displays",
+    "factory owners' shared family contacts",
+    "the Combination Acts' official support for unions",
+    "workers' shared conditions in workshops and factories"
    ],
-   "answer": 2,
-   "explanation": "It developed in workshops and factories.",
-   "id": "c20q31"
+   "answer": 3,
+   "explanation": "Engels described exploitation.",
+   "id": "c20q39"
+  },
+  {
+   "type": "mc",
+   "topic": "cls",
+   "prompt": "Who charged that capitalism exploited workers, influencing Marx?",
+   "options": [
+    "David Ricardo",
+    "Friedrich Engels",
+    "Robert Owen",
+    "Matthew Boulton, Watt's partner"
+   ],
+   "answer": 1,
+   "explanation": "Owen was a reformer and union organizer.",
+   "id": "c20q40"
   },
   {
    "type": "match",
    "topic": "cls",
-   "prompt": "Match each movement or law with its goal:",
+   "prompt": "Match each worker response to its description:",
    "pairs": [
     [
      "Luddites",
-     "Smash machines"
+     "Smashed machines"
     ],
     [
-     "Combination Acts",
-     "Ban unions"
+     "Grand National union",
+     "Owen's union that collapsed"
     ],
     [
      "Chartists",
      "Vote for all men"
     ],
     [
-     "Grand National Consolidated Trades Union",
-     "Early national union (1834)"
+     "Class-consciousness",
+     "Shared sense of class interest"
     ]
    ],
-   "explanation": "Workers and the state clashed over power.",
-   "id": "c20q32"
-  },
-  {
-   "type": "mc",
-   "topic": "eco",
-   "prompt": "What did Ricardo's iron law of wages say?",
-   "options": [
-    "Wages always rise",
-    "Wages tend to sink to subsistence level",
-    "Wages are fixed by law",
-    "Wages equal profits"
-   ],
-   "answer": 1,
-   "explanation": "Population pressure was the cause.",
-   "id": "c20q33"
-  },
-  {
-   "type": "mc",
-   "topic": "eco",
-   "prompt": "What did Malthus argue in 1798?",
-   "options": [
-    "Machines are bad",
-    "Food is unlimited",
-    "Population grows faster than food supply",
-    "Population shrinks"
-   ],
-   "answer": 2,
-   "explanation": "He wrote Essay on the Principle of Population.",
-   "id": "c20q34"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did Watt's partner Matthew Boulton provide?",
-   "options": [
-    "Labor",
-    "Capital and salesmanship",
-    "Iron",
-    "Land"
-   ],
-   "answer": 1,
-   "explanation": "The relatively advanced British economy proved essential.",
-   "id": "c20q35"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which potter exemplified the new factory owners?",
-   "options": [
-    "Watt",
-    "Arkwright",
-    "Boulton",
-    "Josiah Wedgwood"
-   ],
-   "answer": 3,
-   "explanation": "He marketed 'Queen's ware'.",
-   "id": "c20q36"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which man developed the puddling furnace?",
-   "options": [
-    "Newcomen",
-    "Stephenson",
-    "Henry Cort",
-    "Watt"
-   ],
-   "answer": 2,
-   "explanation": "It refined pig iron with coke.",
-   "id": "c20q37"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "In what year was the Rocket's race?",
-   "options": [
-    "1851",
-    "1799",
-    "1829",
-    "1769"
-   ],
-   "answer": 2,
-   "explanation": "It reached 24 mph.",
-   "id": "c20q38"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which Belgian entrepreneur built a big industrial firm in Liege?",
-   "options": [
-    "John Cockerill",
-    "Friedrich List",
-    "Watt",
-    "Fritz Harkort"
-   ],
-   "answer": 0,
-   "explanation": "His firm built steam engines and locomotives.",
-   "id": "c20q39"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which German economist backed a customs union?",
-   "options": [
-    "Ricardo",
-    "Fritz Harkort",
-    "Marx",
-    "Friedrich List"
-   ],
-   "answer": 3,
-   "explanation": "The Zollverein was the result.",
-   "id": "c20q40"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What did Parliament do in 1802 about pauper apprentices?",
-   "options": [
-    "Forbade their use",
-    "Ignored them",
-    "Encouraged them",
-    "Taxed them"
-   ],
-   "answer": 0,
-   "explanation": "Their use was in decline.",
+   "explanation": "Different responses to industry.",
    "id": "c20q41"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "What did Friedrich Engels charge?",
+   "topic": "eco",
+   "prompt": "Which idea belongs to David Ricardo?",
    "options": [
-    "Capitalism's success",
-    "Capitalist exploitation and increasing worker poverty",
-    "Free trade",
-    "Child labor"
+    "Population pressure keeps wages at bare subsistence",
+    "Population grows faster than the food supply",
+    "Free markets and self-interest raise living standards",
+    "Government should limit itself to defense, courts and works"
    ],
-   "answer": 1,
-   "explanation": "Marx later built on this.",
+   "answer": 0,
+   "explanation": "Malthus = population vs food; Smith = free markets.",
    "id": "c20q42"
   },
   {
    "type": "mc",
-   "topic": "",
-   "prompt": "What was one effect of railroad construction on labor?",
+   "topic": "eco",
+   "prompt": "Which idea belongs to Thomas Malthus?",
    "options": [
-    "Fewer factories",
-    "Higher wages for all",
-    "A strong demand for unskilled labor and growth of urban workers",
-    "Fewer workers"
+    "Population grows faster than food",
+    "Workers will overthrow the owners",
+    "Wages sink to subsistence by an iron law",
+    "Competition raises wages over time"
    ],
-   "answer": 2,
-   "explanation": "Railroads required huge amounts of labor.",
+   "answer": 0,
+   "explanation": "Ricardo = iron law; Marx = revolution.",
    "id": "c20q43"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Which industry led early industrialization in Britain?",
-   "options": [
-    "Cotton textiles",
-    "Glass",
-    "Pottery",
-    "Shipbuilding"
-   ],
-   "answer": 0,
-   "explanation": "Technological innovation created a new production system.",
-   "id": "c20q44"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "Why did cottage workers dislike factories?",
-   "options": [
-    "Noisy, dangerous, strict, with air full of cotton fibers",
-    "They were too close",
-    "They paid too much",
-    "They were too clean"
-   ],
-   "answer": 0,
-   "explanation": "They resembled poorhouses.",
-   "id": "c20q45"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was one effect of cotton trade in West Africa?",
-   "options": [
-    "Cotton was banned",
-    "Cotton ended slavery",
-    "Cotton cloth was traded for slaves",
-    "Africans made cotton"
-   ],
-   "answer": 2,
-   "explanation": "English traders exchanged cotton for slaves.",
-   "id": "c20q46"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What helped Watt succeed with his engine?",
-   "options": [
-    "Free land",
-    "Foreign engineers",
-    "Royal funding only",
-    "Skilled workers, precision parts and capital in Britain"
-   ],
-   "answer": 3,
-   "explanation": "The advanced British economy was essential.",
-   "id": "c20q47"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What happened to wages in Britain until the mid-nineteenth century?",
-   "options": [
-    "Wage increases were modest",
-    "They were fixed",
-    "They doubled",
-    "They fell to zero"
-   ],
-   "answer": 0,
-   "explanation": "Household earnings stayed roughly the same.",
-   "id": "c20q48"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "What was one result of the Great Exhibition?",
-   "options": [
-    "It banned machines",
-    "It showed the world Britain's industrial power",
-    "It created unions",
-    "It ended wars"
-   ],
-   "answer": 1,
-   "explanation": "It was held in the Crystal Palace.",
-   "id": "c20q49"
-  },
-  {
-   "type": "mc",
-   "topic": "",
-   "prompt": "How did the gap between the West and rest of world change?",
-   "options": [
-    "It widened",
-    "It disappeared",
-    "It narrowed",
-    "It reversed"
-   ],
-   "answer": 0,
-   "explanation": "Industrialization gave Western countries an advantage.",
-   "id": "c20q50"
-  },
-  {
-   "type": "mc",
-   "topic": "sph",
-   "prompt": "Which statement about women's work in industrial Britain is accurate?",
-   "options": [
-    "Young single women and poor women continued to work, while married women limited paid work when possible",
-    "Only married women worked",
-    "All women worked in factories",
-    "No women worked"
-   ],
-   "answer": 0,
-   "explanation": "This fits the separate-spheres pattern.",
-   "id": "c20q51"
   },
   {
    "type": "mc",
    "topic": "eco",
    "prompt": "Why were Malthus and Ricardo proved wrong in the long run?",
    "options": [
-    "Population shrank",
-    "Unions won",
-    "Industrialization improved productivity beyond what they imagined",
-    "Wages were fixed"
+    "Governments set high minimum wages",
+    "Emigration to America removed most surplus workers and their families",
+    "Industry raised productivity far beyond their expectations",
+    "Population stopped growing after 1800"
    ],
    "answer": 2,
-   "explanation": "Their pessimism did not account for productivity gains.",
-   "id": "c20q52"
+   "explanation": "Growth outran their gloomy predictions.",
+   "id": "c20q44"
   },
   {
    "type": "match",
-   "topic": "sph",
-   "prompt": "Match each person or group with their role in the new industrial family:",
+   "topic": "eco",
+   "prompt": "Match each economist to his idea:",
    "pairs": [
     [
-     "Husband",
-     "Breadwinner outside the home"
+     "Adam Smith",
+     "Free markets raise living standards"
     ],
     [
-     "Wife",
-     "Mother and homemaker"
+     "Thomas Malthus",
+     "Population outgrows food"
     ],
     [
-     "Young single women",
-     "Often continued to work for wages"
+     "David Ricardo",
+     "Iron law of wages"
     ],
     [
-     "Pauper children",
-     "Early cotton mill workers"
+     "Friedrich List",
+     "German customs union"
     ]
    ],
-   "explanation": "Industrialization reshaped households.",
-   "id": "c20q53"
+   "explanation": "Smith vs. Malthus vs. Ricardo is a classic mix-up.",
+   "id": "c20q45"
+  },
+  {
+   "type": "mc",
+   "topic": "eco",
+   "prompt": "How did Adam Smith's view of wages differ from Ricardo's?",
+   "options": [
+    "Both said wages must stay at subsistence",
+    "Both said governments should set wages",
+    "Smith welcomed rising wages; Ricardo: wages sink to subsistence",
+    "Smith said wages sink to subsistence; Ricardo welcomed rising wages"
+   ],
+   "answer": 2,
+   "explanation": "Smith was more optimistic.",
+   "id": "c20q46"
   }
  ]
 }
