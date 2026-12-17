@@ -41,7 +41,7 @@ S("Popular culture: blood sports and carnival", "fire", """
 """),
 S("Food and the just price", "coin", """
 - Peasants ate mostly **bread** (in one French region, two pounds a day); townspeople ate more varied food.
-- The **potato** became an important new food.
+- The **potato** became an important new food, adding calories for the poor.
 - The [[justprice|just price]]: a price **fair to both buyers and producers**, set by government if needed. It was a moral idea, not a market one.
 - Don't mix up: the **just price** is about fairness in food prices; the **consumer revolution** is about buying new goods for status and style.
 """),
