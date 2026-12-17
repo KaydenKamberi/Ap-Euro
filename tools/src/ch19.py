@@ -1,142 +1,301 @@
 from lib import *
-TITLE = "Revolutions in Politics: The French Revolution and Napoleon"
-INTRO = "Between 1775 and 1815 the Atlantic world exploded: Americans broke from Britain, the French overthrew their king, a slave revolt created Haiti, and a young general named [[napoleon|Napoleon]] built an empire. The big ideas were liberty, equality and nationalism, and they changed politics forever."
+
+TITLE = "Revolutions in Politics (1775-1815)"
+INTRO = "Enlightenment ideas plus huge war debts blew up into revolutions in North America, France and Haiti. France went from absolute monarchy to constitutional monarchy, to radical republic and Terror, to Napoleon's empire."
+
 SECTIONS = [
-S("Why revolutions? Background","globe","""
-No single cause explains the revolutions in British North America, France and Haiti. But the big forces were the same: the **Enlightenment** ideas of liberty and equality, **huge war debts** after the Seven Years' War (1756-1763), and growing resentment of privilege. By 1763 Britain was the leading European power in trade and empire, but it was deeply in debt. France came out humiliated and broke.
+S("Background and the American Revolution", "globe", """
+- Shared causes: **Enlightenment** ideas of liberty and equality, **war debts** from the Seven Years' War, resentment of privilege.
+- Britain taxed colonists to pay war costs; the **Stamp Act** set off riots and boycotts. Colonists saw their old self-government threatened.
+- **Declaration of Independence** (1776). **France helped** the Americans to weaken Britain, deepening French debt.
+- **Treaty of Paris (1783):** Britain recognized independence and gave up land to the **Mississippi**.
+- Limits: no protection for Native Americans; women and enslaved people left unequal. The example **inspired France**.
 """),
-S("The American Revolution","flag","""
-After the Seven Years' War, Britain tried to make colonists help pay the war's costs through new taxes. Colonists vigorously protested the **Stamp Act** by rioting and boycotting British goods. They felt their long-enjoyed liberties and self-government were under threat. In 1776 the Second Continental Congress adopted the **Declaration of Independence** (July 4). France, wanting to weaken Britain, helped the Americans. In the **Treaty of Paris of 1783** Britain recognized American independence and gave up its territory between the Allegheny Mountains and the Mississippi River. The new republic failed to protect Native Americans, and women's and enslaved people's rights remained unequal. The American example inspired the French.
+S("The Estates General and National Assembly", "castle", """
+- **Louis XVI** faced bankruptcy. A plan to **tax all landed property** was blocked by nobles and clergy, so he called the [[estatesgen|Estates General]] (1789), the first in **175 years**.
+- The three [[estates|estates]]: **First** = clergy, **Second** = nobles, **Third** = everyone else (the vast majority).
+- Voting **by estate** let the first two outvote the Third **two to one**.
+- **Sieyes**, a priest, wrote "What Is the Third Estate?": the Third Estate **is** the nation.
+- June 17: the Third Estate declared itself the [[natassembly|National Assembly]]. June 20: the **Tennis Court Oath**: no disbanding until France had a constitution.
 """),
-S("France on the eve of revolution: the Estates General","castle","""
-France's king, Louis XVI, faced a financial crisis: a depressed economy, falling tax revenues and huge debts. His finance minister proposed taxing all landed property, but nobles and clergy resisted. So in 1789 the king called a meeting of the [[estatesgen|Estates General]] for the first time in 175 years.
-
-French society was divided into three [[estates|estates]]: the **First Estate** (clergy), the **Second Estate** (nobles), and the **Third Estate** (everybody else: peasants, workers, and middle class, the vast majority). Voting by estate meant the Third Estate could always be outvoted two to one. The priest Emmanuel Joseph Sieyes wrote the most influential pamphlet, "What Is the Third Estate?", arguing the Third Estate *was* the nation.
+S("1789: National Assembly, Bastille, Great Fear", "fire", """
+- **July 14:** Parisians stormed the **Bastille**, symbol of royal tyranny.
+- Summer: the [[greatfear|Great Fear]]: **peasants** attacked manor houses and burned records of feudal dues.
+- **August 4:** the Assembly **abolished feudal privileges**, answering the Great Fear.
+- **August 27:** the [[rights|Declaration of the Rights of Man and of the Citizen]]: liberty, equality before the law, popular sovereignty.
+- **October 5:** poor Parisian **women marched to Versailles** and forced the royal family to Paris.
 """),
-S("1789: National Assembly, Bastille, Great Fear","fire","""
-When the Estates General met in May 1789, the Third Estate demanded joint voting. On June 17 it declared itself the [[natassembly|National Assembly]]. Locked out of their meeting hall, they swore the **Tennis Court Oath** (June 20): never to disband until France had a constitution. On **July 14, 1789**, Parisians stormed the **Bastille**, the royal prison, a symbol of royal tyranny.
-
-In the summer, peasants rose up in the [[greatfear|Great Fear]], attacking manor houses and burning documents recording feudal obligations. On August 4 the Assembly abolished feudal privileges, and on **August 27** it issued the **Declaration of the Rights of Man and of the Citizen**, proclaiming liberty, equality before the law, and popular sovereignty. On October 5 a crowd of poor Parisian women marched to Versailles and forced the royal family to move to Paris.
+S("The constitutional monarchy, 1789-1791", "crown", """
+- A **constitutional monarchy**: limited king, elected legislature; noble privileges gone; **church lands seized**.
+- The [[civilconst|Civil Constitution of the Clergy]] (1790) put priests **under state control** and **split French Catholics**.
+- [[gouges|Olympe de Gouges]] argued the rights of man must include **women**; women won no equal political rights.
+- **Flight to Varennes** (June 1791): the king and queen were caught fleeing, destroying trust in the monarchy.
 """),
-S("A constitutional monarchy, 1789-1791","crown","""
-The Assembly reorganized France: abolished noble privileges, created a constitutional monarchy with limited royal power and an elected legislature, and took church lands. The 1790 Civil Constitution of the Clergy put priests under state control and divided French Catholics. Women like Olympe de Gouges argued that the "rights of man" should include women, but women did not win equal political rights. In June 1791 the king and queen tried to flee France and were caught at Varennes; this destroyed trust in the monarchy. The kings of Europe feared the Revolution would spread.
+S("The radical turn: war and the second revolution", "swords", """
+- War with **Austria and Prussia** (1792); defeats and fear of traitors radicalized Paris.
+- **August 1792:** a crowd attacked the palace; the monarchy fell: the [[secondrev|second revolution]].
+- The **National Convention** declared a **republic**; **Louis XVI executed** (January 1793).
+- Many deputies were [[jacobins|Jacobins]], a radical political club. The Convention split: the radical [[mountain|Mountain]] vs. the more moderate [[girondists|Girondists]].
+- 1793: war also with Britain, the Dutch Republic and Spain.
 """),
-S("The Revolution turns radical: war and the second revolution","swords","""
-France went to war with Austria and Prussia in 1792. Military setbacks and fear of traitors radicalized Paris. In August 1792 a crowd attacked the king's palace, and the monarchy fell; this is called the [[secondrev|second revolution]]. A new assembly, the **National Convention**, abolished the monarchy and declared a republic. Louis XVI was tried and **executed in January 1793**. Many deputies belonged to the [[jacobins|Jacobin Club]]. The Convention split between the radical [[mountain|Mountain]] and the more moderate [[girondists|Girondists]]. In 1793 France also declared war on Britain, the Dutch Republic and Spain.
+S("The Reign of Terror", "skull", """
+- The Mountain and the **Committee of Public Safety**, led by [[robespierre|Robespierre]], took power.
+- The [[sans|sans-culottes]] (Paris laboring poor) pushed for **price controls** and harsh measures.
+- **Planned economy** plus a mass army, the [[levee|levee en masse]]: the war turned in France's favor.
+- The [[terror|Reign of Terror]] (1793-1794): about **40,000** executed or died in prison; the guillotine its symbol.
+- **July 1794:** Robespierre guillotined. The [[thermidor|Thermidorian reaction]] ended radicalism; the **Directory**, a **five-man executive**, followed.
 """),
-S("The Reign of Terror","skull","""
-With war abroad and revolt at home, power passed to the Mountain and the Committee of Public Safety, led by Maximilien [[robespierre|Robespierre]]. The laboring poor of Paris, the [[sans|sans-culottes]], pushed for harsh measures and price controls. The government set up a planned economy and a mass army (levee en masse), and it turned the war around. At the same time, revolutionary tribunals tried and executed thousands of suspected counter-revolutionaries. This is the [[terror|Reign of Terror]] (1793-1794); about forty thousand French men and women were executed or died in prison. The guillotine became its symbol.
-
-In July 1794 Robespierre himself was guillotined. The [[thermidor|Thermidorian reaction]] ended the radical phase. A new constitution created the Directory, a five-man executive meant to prevent another dictator.
+S("Napoleon takes power", "crown", """
+- [[napoleon|Napoleon]] overthrew the Directory (**1799**, coup of Brumaire) and became **first consul**, confirmed by a national vote.
+- [[concordat|Concordat]] (1801): Catholics could worship freely, but **the state nominated bishops and paid clergy**.
+- Invited **emigres** home.
+- [[code|Napoleonic Code]] (1804): **legal equality for men**, protected property, ended feudal privilege, but **restored husbands' and fathers' authority** over women and children.
+- **Crowned himself emperor** (1804); new nobility based on talent.
 """),
-S("Napoleon takes power","crown","""
-[[napoleon|Napoleon Bonaparte]] (1769-1821) rose quickly in the army. In November 1799 (the coup of 18 Brumaire) he overthrew the Directory and was named **first consul**; a new constitution was approved by a nationwide vote. He aimed to end civil strife and unite France.
-
-He kept some Revolution gains and restored order: the **Concordat** with the pope (1801) let French Catholics practice freely but gave Napoleon's government power to nominate bishops and pay clergy; he invited émigrés to return; and he created the [[code|Napoleonic Code]] (1804), which gave legal equality to men, protected property and ended feudal privileges, but restored father/husband authority over family. He crowned himself emperor in 1804 and created a new imperial nobility to reward talent.
+S("The Grand Empire and its fall", "cannon", """
+- The [[grandempire|Grand Empire]]: France, dependent states and allies. After crushing **Prussia** (Jena, 1806) he reorganized the German states.
+- [[continental|Continental System]]: a ban on trade between **Britain** and the Continent, to ruin Britain's economy. It **backfired**.
+- **Spain:** occupation sparked fierce **guerrilla** resistance (Goya's Third of May).
+- **Russia (1812):** Russia broke with the System; Napoleon reached **Moscow**, then a disastrous retreat.
+- Exiled to **Elba**; escaped for the **Hundred Days**; beaten at **Waterloo (1815)**; exiled to **St. Helena**.
+- Legacy: spread **legal equality and nationalism**, including nationalism **against France**.
 """),
-S("The Grand Empire and its fall","cannon","""
-Napoleon's armies won victories across Europe, creating the [[grandempire|Grand Empire]] of French territory, dependent states and allies. After defeating Prussia at Jena and Auerstadt (1806) he reorganized the German states. To ruin Britain's economy, he created the [[continental|Continental System]]: a ban on trade between Britain and continental Europe.
-
-It backfired. When Russia refused to follow it, Napoleon invaded in 1812 and pressed on to Moscow; after five weeks in the abandoned city he ordered a retreat, one of the greatest military disasters in history. Occupation of Spain had created fierce guerrilla resistance (Goya painted the brutality in The Third of May 1808). The allies defeated him and he was exiled to Elba. When he escaped and returned for the Hundred Days, he was crushed at **Waterloo on June 18, 1815** and sent to St. Helena. French rule had spread revolutionary ideas of nationalism and legal equality across Europe.
+S("The Haitian Revolution", "heart", """
+- **Saint-Domingue**: the richest Caribbean colony; white planters, **free people of color**, and about 500,000 enslaved people.
+- The rights of man inspired first **free people of color**, then **enslaved people** (revolt from **1791**).
+- [[louverture|Toussaint L'Ouverture]], a former slave, became its military and political leader.
+- **Napoleon tried to restore slavery**; L'Ouverture was captured and died in a French prison; L'Ouverture's lieutenant **Dessalines** led the final victory.
+- **Haiti independent (1804)**: the first Black republic and the **only successful slave revolt** in history.
 """),
-S("The Haitian Revolution","heart","""
-Saint-Domingue was the most profitable Caribbean colony and full of tensions among white planters, free people of color, and half a million enslaved people. When the French Revolution proclaimed the rights of man, free people of color and then enslaved people rose up to claim freedom (revolt began in 1791). Former slave [[louverture|Toussaint L'Ouverture]] (1743-1803) became the brilliant military and political leader. Napoleon tried to re-establish slavery, but L'Ouverture's lieutenant Jean-Jacques Dessalines led the resistance to a crushing victory. **Haiti became independent in 1804**, the first independent Black republic and the only successful slave revolt in history.
-"""),
-S("Revolutionary culture and daily life (extra)","hat","""
-The Revolution created a new republican calendar, new festivals, and new symbols like the tricolor flag. It tried to remove old distinctions of rank in dress and address.
-""", extra=True),
 ]
+
 TERMS = [
-T("estatesgen","Estates General","The French representative assembly of the three estates, called by Louis XVI in 1789.","Clergy, nobles and commoners.","The king's financial crisis.","Led to the creation of the National Assembly.","Key term.","scroll",True),
-T("estates","Estates","The three legal orders of French society: clergy, nobles, commoners.","First, Second and Third Estate.","Old regime hierarchy.","Third Estate demanded equal voice.","Key term.","castle",True),
-T("natassembly","National Assembly","The assembly formed by the Third Estate on June 17, 1789.","Third Estate deputies led by figures like Sieyes.","They demanded voting by head and a constitution.","Began the French Revolution; produced the Declaration of the Rights of Man.","Key term.","scroll",True),
-T("greatfear","Great Fear","Peasant uprisings in summer 1789 against lords.","French peasants.","Rumors of aristocratic plots and anger at feudal dues.","Peasants burned feudal documents; the Assembly abolished feudal privileges.","Key term.","fire",True),
-T("secondrev","Second revolution","The radical overthrow of the monarchy in August 1792.","Parisian crowds and radicals.","War crisis and distrust of the king.","Led to the Republic and the execution of the king.","Key term.","fire",True),
-T("jacobins","Jacobin Club","A political club of radicals in Paris that many deputies joined.","Robespierre and radicals.","Political debate during the Revolution.","Supported the radical phase and the Terror.","Key term.","hat",True),
-T("girondists","Girondists","Moderate republican faction in the National Convention.","Moderate deputies.","Disputes with radicals over the king and war.","Lost power to the Mountain in 1793.","Key term.","quill",True),
-T("mountain","The Mountain","Radical faction in the National Convention led by Robespierre.","Radical Jacobins.","Seated high in the hall.","Took power in 1793 and ruled through the Terror.","Key term.","skull",True),
-T("sans","Sans-culottes","Laboring poor of Paris who pushed the Revolution to radical action.","Artisans, shopkeepers, workers.","Wanted price controls and punishment of enemies.","Supported the Terror.","Key term.","hat",True),
-T("robespierre","Maximilien Robespierre","Leader of the Committee of Public Safety during the Terror.","Robespierre.","Wanted a republic of virtue.","Guillotined in July 1794.","Symbol of the Terror.","skull",True),
-T("terror","Reign of Terror","The period (1793-1794) of mass executions of suspected counter-revolutionaries.","Committee of Public Safety.","War, civil war and fear.","About 40,000 executed or died in prison; ended with Robespierre's fall.","Key term.","guillotine",True),
-T("thermidor","Thermidorian reaction","The move away from radicalism after Robespierre's fall in 1794.","Moderates in the Convention.","Reaction to the Terror.","Led to the Directory.","Key term.","scroll",True),
-T("napoleon","Napoleon Bonaparte","French military leader (1769-1821) who took power in 1799 and became emperor.","Napoleon.","Wanted to end civil strife and build unity.","Built a Grand Empire but fell in 1815.","Central figure.","crown",True),
-T("code","Napoleonic Code","Napoleon's legal code (1804).","Napoleon and his advisers.","To create uniform laws.","Legal equality for men, protected property, restored father's authority.","Key term.","scroll",True),
-T("grandempire","Grand Empire","The French-dominated European territory under Napoleon.","France, dependent states and allies.","Napoleon's conquests.","Spread revolutionary ideas; collapsed 1814-15.","Key term.","globe",True),
-T("continental","Continental System","Napoleon's ban on trade between Britain and the Continent.","Napoleon vs Britain.","To destroy Britain's economy.","Failed and led to the invasion of Russia.","Key term.","ship",True),
-T("louverture","Toussaint L'Ouverture","Former slave who led the Haitian Revolution.","L'Ouverture; Dessalines.","Slaves wanted freedom after 1789.","Haiti became independent in 1804.","Haitian leader.","star",True),
+T("estatesgen","Estates General","France's assembly of the three estates.","Called by Louis XVI in 1789.","Bankruptcy; nobles and clergy blocked new taxes.","First meeting in 175 years; became the National Assembly.","Called to solve a money crisis.","castle",True),
+T("estates","Estates","France's three legal orders.","First = clergy; Second = nobles; Third = everyone else.","Old social structure.","Third Estate outvoted 2-1 when voting by estate.","Know which estate is which.","crown",True),
+T("natassembly","National Assembly","Body formed by the Third Estate (June 17, 1789).","Third Estate deputies, joined by some clergy and nobles.","Dispute over voting by estate.","Tennis Court Oath; wrote a constitution.","Third Estate claimed to be the nation (Sieyes).","scroll",True),
+T("greatfear","Great Fear","Peasant uprisings in summer 1789.","French peasants.","Rumors and hatred of feudal dues.","Manors attacked; led to the August 4 abolition of feudal privileges.","Rural, peasant revolt, not Parisian.","fire",True),
+T("rights","Declaration of the Rights of Man","August 27, 1789 statement of principles.","National Assembly.","Enlightenment ideas and the American example.","Liberty, equality before the law, popular sovereignty.","Excluded women; de Gouges answered it.","scroll",True),
+T("civilconst","Civil Constitution of the Clergy","1790 law putting the church under state control.","National Assembly; French clergy.","State had seized church lands.","Divided Catholics; many turned against the Revolution.","Not the Concordat (Napoleon, 1801).","cross",True),
+T("gouges","Olympe de Gouges","Writer who demanded rights for women.","De Gouges.","The Declaration ignored women.","Women still won no political equality.","Rights of man should include women.","quill",True),
+T("secondrev","Second revolution","Fall of the monarchy, August 1792.","Paris crowds and radicals.","War defeats, fear of traitors, Varennes.","Convention, republic, king executed.","The radical turn.","fire",True),
+T("jacobins","Jacobin Club","Radical political club.","Robespierre and many deputies.","Wanted a republic.","Both Mountain and Girondists were Jacobins.","The club, not a faction of the Convention.","hat",True),
+T("girondists","Girondists","More moderate republican faction.","Convention deputies.","Clashed with the Mountain over radical policy.","Purged in 1793.","Moderate vs the Mountain.","scroll",True),
+T("mountain","The Mountain","Radical Convention faction.","Robespierre.","Sat in the highest seats.","Led the Terror.","Radical vs the Girondists.","castle",True),
+T("sans","Sans-culottes","Paris laboring poor.","Artisans, shopkeepers, workers.","Food prices and fear of counter-revolution.","Pushed for price controls and the Terror.","Urban, not peasant.","hat",True),
+T("robespierre","Maximilien Robespierre","Leader of the Committee of Public Safety.","The Mountain.","Wanted to save the republic and create virtue.","Guillotined July 1794.","The face of the Terror.","skull",True),
+T("levee","Levee en masse","Mass draft of the whole nation for war.","Committee of Public Safety.","Foreign war and invasion.","Huge army turned the war around.","Total war, nationalism.","swords",True),
+T("terror","Reign of Terror","1793-1794 mass executions.","Committee of Public Safety, tribunals.","War and internal revolt.","About 40,000 dead; ended with Robespierre.","The radical peak.","skull",True),
+T("thermidor","Thermidorian reaction","Retreat from radicalism after July 1794.","Moderates; the propertied.","Fear of Robespierre.","The Directory: a five-man executive.","Moderation, not restored monarchy.","scroll",True),
+T("napoleon","Napoleon Bonaparte","General who took power in 1799.","Napoleon.","People wanted order after years of strife.","First consul, then emperor (1804).","Kept equality, ended liberty.","crown",True),
+T("concordat","Concordat (1801)","Napoleon's deal with the pope.","Napoleon and Pope Pius VII.","Heal the religious split.","Free worship; state named bishops and paid clergy.","Made peace with the church but kept state control.","cross",True),
+T("code","Napoleonic Code","Legal code of 1804.","Napoleon.","Uniform law.","Equality for men, property rights; women and children under male authority.","Equality for men, not women.","scroll",True),
+T("grandempire","Grand Empire","French-ruled Europe under Napoleon.","France, dependents, allies.","Conquest.","Spread legal equality and nationalism.","Nationalism turned against France.","cannon",True),
+T("continental","Continental System","Ban on trade between Britain and the Continent.","Napoleon vs Britain.","Ruin Britain's economy.","Backfired; Russia's break led to the 1812 invasion.","Economic war, not a military alliance.","ship",True),
+T("louverture","Toussaint L'Ouverture","Former slave who led the Haitian Revolution.","With Dessalines.","Slaves claimed the rights of man.","Haiti independent 1804 (after his death).","Only successful slave revolt.","heart",True),
 ]
-FT_ = [
-FT("bg","Background: war debts, Enlightenment and the American Revolution","estates"),
+
+FINAL_TOPICS = [
+FT("bg","Background and the American Revolution","estates"),
 FT("ests","The Estates General and National Assembly","natassembly"),
-FT("fr89","The events of 1789: Bastille, Great Fear, Declaration of Rights","greatfear"),
-FT("const","The constitutional monarchy and its problems"),
-FT("conv","The radical turn: war, the National Convention and the second revolution","secondrev"),
-FT("ter","The Reign of Terror and the Thermidorian reaction","terror"),
+FT("fr89","The events of 1789","greatfear"),
+FT("const","The constitutional monarchy","civilconst"),
+FT("conv","The radical turn and the second revolution","secondrev"),
+FT("ter","The Reign of Terror and Thermidor","terror"),
 FT("nap","Napoleon's rise and rule","napoleon"),
 FT("emp","The Grand Empire and Napoleon's fall","grandempire"),
 FT("hai","The Haitian Revolution","louverture"),
 ]
+
 QUESTIONS = [
-Q("bg","What did the American, French and Haitian revolutions have in common?","They were all inspired by ideas of liberty and equality and by war debts","They were all led by kings","They all occurred in Asia","They all began with religious wars","Their origins were complex but shared Enlightenment ideas."),
-Q("bg","Which colonial tax did Americans protest with riots and boycotts?","The Stamp Act","The Corn Laws","The Navigation Acts","The Tithe","They felt their liberties were threatened."),
-Q("bg","What did the Treaty of Paris of 1783 do?","Britain recognized American independence","France gained Louisiana","The Seven Years' War ended","Britain ceded Canada","It also ceded land to the Mississippi."),
-Q("bg","Which document did the Second Continental Congress adopt on July 4, 1776?","The Declaration of Independence","The Constitution","The Bill of Rights","The Magna Carta","It declared independence from Britain."),
-Q("ests","What were the three estates of French society?","Clergy, nobles and commoners","King, queen and nobles","Peasants, workers and bankers","Church, army and merchants","The Third Estate was the vast majority."),
-Q("ests","Why was the Estates General called in 1789?","The king faced a financial crisis","The nobles demanded it","War with Britain","A peasant revolt","Louis XVI's finance minister proposed taxing landed property."),
-Q("ests","What was Sieyes's argument in 'What Is the Third Estate?'","The Third Estate was the nation","The nobility should rule","The king was a god","Revolution was wrong","It was the most influential pamphlet of 1789."),
-Q("ests","What did the Third Estate declare itself on June 17, 1789?","The National Assembly","The Convention","The Directory","The Senate","They then swore the Tennis Court Oath."),
-Q("ests","What was the Tennis Court Oath?","A pledge not to disband until France had a constitution","A treaty with Britain","A royal decree","A military order","It happened on June 20, 1789."),
-M("ests","Match each estate with who belonged to it:",[("First Estate","Clergy"),("Second Estate","Nobles"),("Third Estate","Commoners (peasants, workers, middle class)"),("National Assembly","Formed by the Third Estate in June 1789")],"The Third Estate pushed for change."),
-Q("fr89","What happened on July 14, 1789?","Parisians stormed the Bastille","The king was executed","The Declaration was issued","Napoleon took power","The Bastille was a royal prison and a symbol of tyranny."),
-Q("fr89","What was the Great Fear?","Peasant uprisings against lords in the summer of 1789","A plague","A war","A famine","Peasants burned documents recording feudal obligations."),
-Q("fr89","What did the Declaration of the Rights of Man and of the Citizen proclaim?","Liberty, equality before the law and popular sovereignty","Absolute monarchy","The rights of nobles","Religious unity","Issued August 27, 1789."),
-Q("fr89","What did the women who marched to Versailles on October 5, 1789 force?","The royal family to move to Paris","The king to abdicate","Napoleon to rule","A war","They were poor Parisian women protesting bread prices."),
-Q("fr89","What happened on August 4, 1789?","The Assembly abolished feudal privileges","The Bastille fell","The king fled","The Terror began","It responded to the peasant uprisings."),
-M("fr89","Match each 1789 event with its description:",[("Tennis Court Oath","Pledge to write a constitution"),("Storming of the Bastille","Parisians attack the royal prison"),("Great Fear","Peasants attack manor houses"),("Declaration of Rights","Issued August 27")],"1789 was a year of sudden change."),
-Q("const","What type of government did France create in 1789-1791?","A constitutional monarchy","An absolute monarchy","A republic","A dictatorship","The king kept limited power."),
-Q("const","What happened at Varennes in 1791?","The king and queen were caught trying to flee France","The Bastille fell","The Terror began","Napoleon won a battle","It destroyed trust in the monarchy."),
-Q("const","Why did European monarchs fear the French Revolution?","They feared its ideas would spread","They wanted its land","They liked it","It was Catholic","Kings and nobles feared its impact."),
-Q("conv","What was the 'second revolution'?","The overthrow of the monarchy in August 1792","The American Revolution","The Industrial Revolution","The Haitian Revolution","It led to the Republic."),
-Q("conv","What happened to Louis XVI in January 1793?","He was executed","He fled","He abdicated","He was exiled","The National Convention tried him."),
-Q("conv","Who were the Girondists?","Moderate republicans in the Convention","Radical Jacobins","Royalists","The army","They lost to the Mountain."),
-Q("conv","Who were the Mountain?","Radical deputies led by Robespierre","Moderates","Nobles","Clergy","They took power in 1793."),
-Q("conv","What was the Jacobin Club?","A political club of radicals in Paris","A prison","A bank","A church","Many deputies belonged to it."),
-Q("ter","Who were the sans-culottes?","The laboring poor of Paris who pushed for radical measures","The nobles","The clergy","Foreign soldiers","They supported price controls and terror."),
-Q("ter","What was the Reign of Terror?","Mass executions of suspected counter-revolutionaries in 1793-1794","A royal massacre","A war with Britain","A plague","About 40,000 died."),
-Q("ter","Who led the Committee of Public Safety?","Robespierre","Napoleon","Louis XVI","Sieyes","He was guillotined in July 1794."),
-Q("ter","What was the Thermidorian reaction?","The move away from radicalism after Robespierre's fall","The start of the Terror","A war","A peasant revolt","It led to the Directory."),
-Q("ter","What was the Directory?","A five-man executive meant to prevent another dictator","A king's council","A legislative body","A court","It ruled France until Napoleon."),
-M("ter","Match each term with its meaning:",[("Mountain","Radical faction led by Robespierre"),("Girondists","Moderate faction"),("Sans-culottes","Laboring poor of Paris"),("Thermidorian reaction","Retreat from radicalism after 1794")],"These terms describe the revolution's radical phase."),
-Q("nap","How did Napoleon take power in 1799?","By overthrowing the Directory and becoming first consul","By being elected king","By inheriting the throne","By a foreign invasion","A new constitution was approved by a nationwide vote."),
-Q("nap","What did the Concordat of 1801 do?","Let French Catholics practice freely while the government nominated bishops","Abolished the church","Made France Protestant","Gave the pope power","Napoleon gained political influence over the church."),
-Q("nap","What did the Napoleonic Code do?","Gave legal equality to men but restored father's authority in the family","Gave women equality","Restored feudalism","Ended property","It protected property."),
-Q("nap","What did Napoleon call himself in 1804?","Emperor","King","President","First consul","He created a new imperial nobility."),
-Q("nap","Why did Napoleon invite émigrés to return in 1802?","To unite France under a loyalty oath","To expel them","To tax them","To fight","He granted amnesty to 100,000."),
-Q("emp","What was the Grand Empire?","French territory, dependent states and allies of Napoleon","The Holy Roman Empire","The British Empire","The Ottoman Empire","It spread French ideas."),
-Q("emp","What was the Continental System?","A ban on trade between Britain and continental Europe","A free trade union","A military alliance","A currency","It aimed to destroy Britain's economy."),
-Q("emp","What disaster began for Napoleon in 1812?","The invasion of Russia and retreat from Moscow","The battle of Jena","The Hundred Days","The Haitian revolt","It was one of history's greatest military disasters."),
-Q("emp","Where was Napoleon finally defeated in 1815?","Waterloo","Moscow","Jena","Trafalgar","He was sent to St. Helena."),
-Q("emp","What was the Hundred Days?","Napoleon's brief return to power after escaping Elba","The Terror","A war","The Congress of Vienna","It ended at Waterloo."),
-M("emp","Match each Napoleonic event with its description:",[("Jena and Auerstadt (1806)","Victories over Prussia"),("Continental System","Trade ban on Britain"),("Invasion of Russia (1812)","Retreat from Moscow"),("Waterloo (1815)","Final defeat")],"Napoleon's rise and fall."),
-Q("hai","Who led the Haitian Revolution as a former slave?","Toussaint L'Ouverture","Dessalines","Napoleon","Robespierre","He became military and political leader."),
-Q("hai","Who won independence for Haiti after L'Ouverture?","Jean-Jacques Dessalines","Napoleon","Cortes","Washington","Haiti became independent in 1804."),
-Q("hai","What was Saint-Domingue?","The most profitable French Caribbean colony","A Spanish colony","A British island","An American state","It had half a million slaves."),
-Q("hai","What did Napoleon try to do in Saint-Domingue?","Re-establish slavery","End slavery","Give independence","Sell it","His forces were defeated."),
-Q("hai","What was unique about Haiti's independence?","First independent Black republic after a successful slave revolt","First Spanish colony","First European colony","First Asian republic","It was achieved in 1804."),
-Q("","What caused France's financial crisis before 1789?","War debts and a depressed economy","The king's extravagance only","The Church","A poor harvest only","The finance minister proposed taxing property."),
-Q("","How did the National Assembly change France?","It abolished privileges and created a constitutional monarchy","It restored absolutism","It crowned a new king","It banned reading","It also took church lands."),
-Q("","What did Olympe de Gouges argue?","That women should have the rights of man","That the king was divine","That the church should rule","That revolution was wrong","Women did not win equality."),
-Q("","What did France do in 1792?","Declared war on Austria","Made peace with Austria","Invaded Britain","Joined Prussia","War radicalized the Revolution."),
-Q("","What symbol is associated with the Terror?","The guillotine","The cross","The Bastille","The fleur-de-lis","It was used to execute enemies."),
-Q("","Who painted The Third of May 1808 about Napoleon's brutality in Spain?","Francisco Goya","David","Delacroix","Friedrich","It shows Spanish rebels being executed."),
-Q("","How did the American Revolution influence the French?","It showed liberty ideas could succeed","It discouraged revolution","It ended slavery","It stopped the war","France helped Americans and absorbed their ideals."),
-Q("","What did Napoleon's rule do for revolutionary ideas?","Spread them across Europe","Ended them","Restored feudalism","Banned the Code","French conquest spread legal equality and nationalism."),
-Q("","What event caused Napoleon's loss of Spain support?","Guerrilla resistance in Spain","Peace","Alliance","Trade","Occupation caused fierce resistance."),
-Q("","What was one result of the Revolution for religion in France?","Church lands were taken and priests put under state control","The church grew stronger","Protestants banned","Judaism banned","The Civil Constitution of the Clergy divided Catholics."),
-Q("","Which colonial war left Britain with huge debts?","The Seven Years' War","The Hundred Years' War","The Thirty Years' War","The War of 1812","Britain taxed colonists to pay."),
-Q("","What was one effect of the Great Fear?","Feudal privileges were abolished","The king was executed","Napoleon rose","Bastille fell","Peasants burned feudal records."),
-Q("","Why did the Terror end?","Robespierre was overthrown and executed in July 1794","The king returned","Napoleon invaded","Britain intervened","The Thermidorian reaction followed."),
-Q("","Which nation did France NOT declare war on in 1793?","Russia","Britain","Spain","Dutch Republic","France also fought Austria and Prussia."),
-Q("","What made Napoleon unpopular in conquered lands?","The Continental System and conscription and taxes","His generosity","His peace","His absence","French rule hurt local interests."),
+# bg
+Q("bg","Which cause was shared by the American, French and Haitian revolutions?",
+ "Enlightenment ideas of liberty and equality","A shared alliance against the Ottoman Empire","Protests against new taxes on stamped paper","Peasant revolts against feudal dues",
+ "Enlightenment ideas plus war debts; the Stamp Act was only American."),
+Q("bg","Why did Britain tax its American colonies after 1763?",
+ "To help pay debts from the Seven Years' War","To punish them for helping France in the war","To fund the conquest of India","To pay for the Navigation Acts",
+ "War debts drove the new taxes."),
+Q("bg","Why did France help the Americans?",
+ "To weaken Britain","To spread Catholicism","To win back Canada by treaty","To end slavery in the colonies",
+ "Helping them also deepened France's debts."),
+Q("bg","What did Britain give up in the 1783 Treaty of Paris?",
+ "Its land between the Alleghenies and the Mississippi","Canada and its valuable Caribbean sugar islands","India and its trading posts","Louisiana and Florida",
+ "It recognized independence and gave up that land."),
+Q("bg","What did colonists protest most strongly with riots and boycotts?",
+ "The Stamp Act","The Navigation Acts","The Tennis Court Oath","The Continental System",
+ "They felt self-government was threatened."),
+Q("bg","Which limit of the American Revolution does the textbook stress?",
+ "It left women and enslaved people unequal","It kept the British king as the new nation's head of state","It gave voting rights only to Catholics","It restored noble privileges",
+ "It also failed to protect Native Americans."),
+# ests
+Q("ests","Why did Louis XVI call the Estates General in 1789?",
+ "Nobles and clergy blocked a tax on all landed property","Peasants demanded an end to feudal dues","Paris crowds stormed the Bastille","Austria and Prussia declared war on France and invaded it",
+ "A financial crisis led him to call it."),
+Q("ests","Who made up the Second Estate?",
+ "The nobles","The clergy","The middle class","The peasants",
+ "First = clergy; Second = nobles; Third = everyone else."),
+Q("ests","Why did voting by estate anger the Third Estate?",
+ "The first two estates could outvote it two to one","The Third Estate had no deputies at all in the assembly","The king cast the deciding vote","The clergy voted with the Third Estate",
+ "So the Third Estate demanded joint voting."),
+Q("ests","What did Sieyes argue in 'What Is the Third Estate?'",
+ "The Third Estate was the nation","The clergy should lead the nation","The king should rule without the estates","The nobles deserved more votes",
+ "It was the most influential pamphlet of 1789."),
+Q("ests","What was the Tennis Court Oath?",
+ "A pledge not to disband until France had a constitution","A pledge to defend the king against Paris","A pledge to abolish all feudal privileges at once in France","A pledge by the clergy to obey the state",
+ "Sworn June 20, 1789."),
+Q("ests","When the Third Estate declared itself the National Assembly, it claimed to",
+ "represent the whole nation","represent only the middle class","replace the king as head of state","speak for the clergy and nobles",
+ "Sieyes's idea put into action."),
+M("ests","Match each estate or body to its members:",
+ [("First Estate","Clergy"),("Second Estate","Nobles"),("Third Estate","Everyone else"),("National Assembly","Third Estate deputies claiming the nation")],
+ "Easy to flip the first two."),
+# fr89
+Q("fr89","What was the Great Fear?",
+ "Peasant attacks on manor houses and feudal records","The Paris crowd storming the Bastille prison in July","Mass executions under Robespierre","The women's march to Versailles",
+ "It led to the August 4 abolition of feudal privileges."),
+Q("fr89","What did the Assembly do on August 4, 1789?",
+ "Abolished feudal privileges","Issued the Declaration of the Rights of Man","Declared France a republic","Seized church lands",
+ "The Declaration came August 27; the republic in 1792."),
+Q("fr89","Which principles did the Declaration of the Rights of Man proclaim?",
+ "Liberty, equality before the law, popular sovereignty","Liberty, equality for women, and abolition of all slavery","Order, legal equality for men, protected property","Liberty, a right to work, price controls",
+ "The third option sounds like the Napoleonic Code; the last like the sans-culottes."),
+Q("fr89","What did the October 1789 march to Versailles achieve?",
+ "Women forced the royal family to move to Paris","Women won the right to vote","Peasants burned the king's palace","Soldiers freed the political prisoners held in the Bastille",
+ "Poor Parisian women led it."),
+Q("fr89","Why did Parisians storm the Bastille?",
+ "It was a royal prison and symbol of tyranny","It held the king and queen after Varennes","It was the meeting hall of the Estates General","It stored grain hoarded by nobles",
+ "July 14, 1789."),
+M("fr89","Match each 1789 event to who carried it out:",
+ [("Storming of the Bastille","Paris crowds"),("Great Fear","Peasants"),("March to Versailles","Poor Parisian women"),("Tennis Court Oath","Third Estate deputies")],
+ "Different groups drove different events."),
+# const
+Q("const","What did the Civil Constitution of the Clergy do?",
+ "Put priests under state control, splitting Catholics","Let Catholics worship freely under the pope's full authority","Restored church lands seized in 1789","Made Protestantism the state religion",
+ "Free worship plus state-named bishops = Napoleon's Concordat."),
+Q("const","What did Olympe de Gouges argue?",
+ "The rights of man should include women","Women should stay in the home","The king should rule without limits from any assembly","The clergy should keep its lands",
+ "Women gained no equal political rights."),
+Q("const","Why was the flight to Varennes so damaging?",
+ "It destroyed trust in the king","It started a war with Britain and Spain","It caused the Great Fear","It ended the Terror",
+ "The king and queen were caught fleeing."),
+Q("const","What kind of government did the Assembly create by 1791?",
+ "A constitutional monarchy with an elected legislature","A republic led by a five-man Directory","An absolute monarchy with new tax powers","A republic run by the Committee of Public Safety and Robespierre",
+ "The republic came after 1792."),
+Q("const","Which is the key difference between the Civil Constitution (1790) and the Concordat (1801)?",
+ "The Concordat restored free worship while keeping state control","The Concordat abolished the church's official role in French life","The Civil Constitution was made with the pope","The Civil Constitution returned church lands",
+ "Both kept state control; the Concordat made peace with the pope."),
+# conv
+Q("conv","What was the 'second revolution' of August 1792?",
+ "The fall of the monarchy after a crowd attacked the palace","The Third Estate's break from the Estates General at Versailles","The overthrow of Robespierre","Napoleon's coup against the Directory",
+ "It led to the Convention and the republic."),
+Q("conv","What pushed the Revolution toward radicalism in 1792?",
+ "War with Austria and Prussia and fear of traitors","Napoleon's early victories over Austria in northern Italy","The Concordat with the pope","Britain's Continental System",
+ "Defeats and suspicion radicalized Paris."),
+Q("conv","How did the Mountain differ from the Girondists?",
+ "The Mountain was more radical","The Mountain was royalist","The Girondists ran the Terror","The Girondists opposed any republic",
+ "Both were Jacobin republicans; the Mountain led the Terror."),
+Q("conv","What happened to Louis XVI in January 1793?",
+ "He was executed","He was exiled to Elba","He fled to Varennes","He was restored to power",
+ "The Convention tried and executed him."),
+Q("conv","The Jacobin Club was",
+ "a radical political club many deputies joined","the moderate republican faction of the National Convention","the Paris laboring poor","the king's council of nobles",
+ "Both Mountain and Girondists came from it."),
+M("conv","Match each group to its description:",
+ [("Jacobins","Radical political club"),("The Mountain","Radical Convention faction"),("Girondists","More moderate Convention faction"),("Sans-culottes","Paris laboring poor")],
+ "The classic group mix-up."),
+Q("conv","Which body declared France a republic?",
+ "The National Convention","The National Assembly","The Estates General","The Directory",
+ "Elected after August 1792."),
+# terror
+Q("ter","Which best describes the Thermidorian reaction?",
+ "A retreat from radicalism after Robespierre's fall","A return of the Bourbon monarchy after the Terror","A peasant revolt against the Directory","A radical push for price controls",
+ "Moderates created the Directory."),
+Q("ter","Who led the Committee of Public Safety?",
+ "Robespierre","Sieyes","Napoleon","the Marquis de Lafayette",
+ "Robespierre led the Terror."),
+Q("ter","What did the sans-culottes demand?",
+ "Price controls and harsh measures against enemies","An end to the remaining feudal dues owed in the countryside","A constitutional monarchy","A return of church lands",
+ "Feudal dues were a peasant demand."),
+Q("ter","What was the levee en masse?",
+ "A mass draft of the whole nation for war","A tax on all landed property","A peasant attack on manor houses and feudal records","A ban on trade with Britain",
+ "It helped turn the war around."),
+Q("ter","Roughly how many people were executed or died in prison during the Terror?",
+ "About 40,000","About 4,000","About 400,000","About 4 million",
+ "About 40,000."),
+Q("ter","What ended the Reign of Terror?",
+ "Robespierre's own execution in July 1794","Napoleon's coup in 1799","The king's return from Varennes","Britain's defeat of the French navy at sea",
+ "The Thermidorian reaction followed."),
+Q("ter","The Directory was",
+ "a five-man executive set up after the Terror","the committee that ran the Terror","Napoleon's council of advisers as first consul","the king's ministry in 1791",
+ "Designed to prevent another dictator."),
+Q("ter","How did the radical government turn the war in France's favor?",
+ "A planned economy and a mass army","An alliance with Britain","The Concordat with the pope","A truce with Austria",
+ "Planned economy plus levee en masse."),
+M("ter","Match each phase to its government:",
+ [("1789-1791","Constitutional monarchy"),("1793-1794","Committee of Public Safety"),("After Thermidor","The Directory"),("1799-1804","Napoleon as first consul")],
+ "Four governments in fifteen years."),
+# napoleon
+Q("nap","How did Napoleon take power in 1799?",
+ "A coup against the Directory","An election as king","A victory over the Committee of Public Safety","A treaty with Austria",
+ "He became first consul."),
+Q("nap","The Concordat of 1801 gave",
+ "Catholics free worship but the state power to name bishops","the pope power to name bishops and keep church lands","the state ownership of all churches and no pay at all for clergy","Protestants the status of an official state religion",
+ "Peace with the church, under state control."),
+Q("nap","The Napoleonic Code is best described as",
+ "legal equality for men, with male authority over families","legal equality for men and women alike","restored noble privileges along with equal property rights for all","equal political rights for all citizens",
+ "It restored husbands' and fathers' authority."),
+Q("nap","Which revolutionary gain did Napoleon keep?",
+ "Legal equality for men","Freedom of the press","Elected legislature with real power","Equal rights for women",
+ "He kept equality, not liberty."),
+Q("nap","How did Napoleon become emperor?",
+ "He crowned himself in 1804","The pope chose him in the Concordat of 1801","The Convention elected him","He inherited the title",
+ "He also created a new nobility of talent."),
+Q("nap","Why did many French people accept Napoleon's rule?",
+ "He promised order after years of strife","He restored the Bourbon king as a figurehead","He ended all wars at once","He gave women the vote",
+ "A national vote approved his constitution."),
+# empire
+Q("emp","Which best explains why the Continental System backfired?",
+ "The ban hurt Europe, and Russia's break led to 1812","Britain joined it and grew richer from French trade","Spain enforced it so well that Spanish trade collapsed","It forced Napoleon to restore slavery to raise money",
+ "Russia's refusal to follow it led to the invasion."),
+Q("emp","What was the Continental System?",
+ "A ban on trade between Britain and the Continent","An alliance of Britain, Russia and Austria","Napoleon's reorganization of the German states after Jena","A plan to restore slavery in the colonies",
+ "Meant to ruin Britain; it backfired."),
+Q("emp","What led Napoleon to invade Russia in 1812?",
+ "Russia refused to follow the Continental System","Russia invaded Prussia","Russia openly backed the Haitian Revolution against France","Russia restored the Bourbon king",
+ "The invasion ended in disaster."),
+Q("emp","Where did Napoleon face fierce guerrilla resistance?",
+ "Spain","Prussia","Italy","Holland",
+ "Goya painted it in The Third of May 1808."),
+Q("emp","Where was Napoleon exiled after Waterloo?",
+ "St. Helena","Elba","Corsica, his birthplace","Moscow",
+ "Elba was the first exile, before the Hundred Days."),
+Q("emp","What unintended effect did Napoleon's conquests have?",
+ "They spread nationalism that turned against France","They restored old feudal privileges","They united Europe under French law and kept it united for good","They ended the slave trade",
+ "Legal equality and nationalism spread."),
+M("emp","Match each place to its role in Napoleon's fall:",
+ [("Spain","Guerrilla war"),("Russia","Disastrous 1812 invasion"),("Elba","First exile"),("Waterloo","Final defeat in 1815")],
+ "Steps to his downfall."),
+Q("emp","Which battle crushed Prussia in 1806?",
+ "Jena","Waterloo","Austerlitz","Moscow",
+ "After Jena he reorganized the German states."),
+# haiti
+Q("hai","Which statement about Saint-Domingue before 1791 is accurate?",
+ "It was the richest Caribbean colony, with 500,000 slaves","It was a poor colony that France planned to sell to Spain","It had already abolished slavery under Louis XVI","It was ruled by free people of color",
+ "Its wealth and tensions made it explosive."),
+Q("hai","Who led the Haitian Revolution?",
+ "Toussaint L'Ouverture","Jean-Jacques Rousseau","Olympe de Gouges","Simon Bolivar of Venezuela",
+ "His lieutenant Dessalines finished the fight."),
+Q("hai","Which group in Saint-Domingue claimed the rights of man first?",
+ "Free people of color","White planters","Enslaved people on sugar plantations","French soldiers",
+ "Then enslaved people rose in 1791."),
+Q("hai","Why did Haitians fight Napoleon's forces?",
+ "Napoleon tried to restore slavery","Napoleon tried to free all slaves","Napoleon sold the colony to Britain","Napoleon wanted to make Haiti a kingdom",
+ "Dessalines led them to victory."),
+Q("hai","Why is the Haitian Revolution unique?",
+ "It was the only successful slave revolt in history","It was the first revolution against Britain","It created the first constitutional monarchy in the Americas","It was led by white planters",
+ "Haiti became the first Black republic (1804)."),
+Q("hai","Who led Haiti's final victory over the French?",
+ "Jean-Jacques Dessalines","Toussaint L'Ouverture","Napoleon Bonaparte","Maximilien Robespierre of the Mountain",
+ "L'Ouverture died before independence."),
 ]
-CH = dict(id=19, title=TITLE, intro=INTRO, sections=SECTIONS, terms=TERMS, finalTopics=FT_, questions=QUESTIONS)
+
+CH = dict(id=19, title=TITLE, intro=INTRO, sections=SECTIONS, terms=TERMS, finalTopics=FINAL_TOPICS, questions=QUESTIONS)
