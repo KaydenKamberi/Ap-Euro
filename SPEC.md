@@ -88,6 +88,10 @@ The PDFs are long. Don't read every page at full depth.
 - Sync code (section 9).
 - **Checkpoint:** run a full Final Boss and confirm the counts are right (30 from Ch 21, 10 from each of 11–20), scoring works, and the average bar updates.
 
+### Stage 2b: "Read to me" (after Stage 2)
+- A "🔊 Read to me" button on every lesson page (section 12).
+- **Checkpoint:** on a phone and on desktop, it reads a lesson top to bottom, highlights and scrolls, and every control works.
+
 ### Stage 3: Highlighted terms
 - Clickable yellow-highlighted key terms in every lesson (section 3).
 - **Checkpoint:** every chapter has its terms, and they open and close smoothly on mobile.
@@ -169,6 +173,19 @@ The PDFs are long. Don't read every page at full depth.
 - Each chapter file holds: `title`, `sections[]` (heading, text with marked term IDs, image refs, pixel icon ID), `terms[]` (id, name, what, who, why, outcome, whyItMatters), and `questions[]` (id, type `mc` or `match`, prompt, options or pairs, answer, explanation).
 - Validate every JSON file on load. One broken chapter must not crash the app.
 
+## 12. Read to me (text-to-speech)
+
+A **"🔊 Read to me"** button on every lesson page. Use the browser's built-in `speechSynthesis` only: no libraries, no API keys, no audio files.
+
+- **Reads the lesson out loud, top to bottom:** title, intro, every section (headings included), and the "Extra details" at the end. It skips captions and the term-card text, and opens the "Extra details" box when it reaches it.
+- **Follow along:** the sentence being read is highlighted, and the page auto-scrolls to keep it on screen. Long sentences are split at commas or semicolons so the browser doesn't cut them off.
+- **Controls** (a bar that sticks to the top while reading): play/pause, skip forward and back one sentence, a speed control with 0.75x, 1x, 1.25x, 1.5x, 1.75x and 2x (saved), and a stop button. It also shows "Sentence N of M".
+- **Term cards:** opening a card reads it aloud (name, "on the final" if it is, then what / who / why / outcome / why it matters). If the lesson is playing, it pauses for the card and picks up again when the card finishes or is closed. A "Read term cards aloud" checkbox turns this off (saved, on by default).
+- **Phone screen on:** hold a Screen Wake Lock while reading so the screen doesn't sleep and cut the voice off. Take it again if the tab comes back to the front, and release it on pause or stop.
+- **Stops when leaving:** navigating to another page or closing the tab stops the voice, the highlight and the wake lock.
+- **Robust:** pause = stop and re-read the current sentence on resume (browser pause is unreliable). Pick an English voice if there is one. If the browser has no `speechSynthesis`, show a short "not supported" note instead of the button. Don't hang if the browser drops an `end` event.
+- Respect `prefers-reduced-motion` for the auto-scroll.
+
 ## 11. Done means
 
 - [ ] Works on iPhone Safari and on Chrome on Windows, through GitHub Pages
@@ -180,5 +197,6 @@ The PDFs are long. Don't read every page at full depth.
 - [ ] Chapter quizzes mix in older chapters, tapering off
 - [ ] Archive works and new chapters plug in with data only
 - [ ] Sync code moves progress between devices
+- [ ] "Read to me" works on every lesson: highlight, auto-scroll, play/pause, skip, speed, term cards, stops when leaving
 - [ ] Sounds (with mute), animations, combos, confetti
 - [ ] No console errors. Any blockers are written down in `BLOCKERS.md`

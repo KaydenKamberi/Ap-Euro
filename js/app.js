@@ -84,7 +84,7 @@ var App={
   syncMute:function(){var b=$('#muteBtn');b.textContent=Sound.isMuted()?'🔇':'🔊';b.setAttribute('aria-pressed',Sound.isMuted());},
   route:function(){
     var parts=(location.hash.replace(/^#\/?/,'')||'home').split('/'), a=parts[0], b=parts[1];
-    Quiz.leave(); Sound.swoosh();
+    Quiz.leave(); if(window.Speech) Speech.stop(); Sound.swoosh();
     if(a==='lesson'&&b) return App.lesson(+b);
     if(a==='quiz'&&b) return Quiz.intro('chapter',+b);
     if(a==='boss'&&(b==='final'||b==='mini')) return Quiz.intro(b);
