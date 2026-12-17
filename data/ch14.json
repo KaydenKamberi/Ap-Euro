@@ -1,0 +1,1286 @@
+{
+ "title": "European Exploration and Conquest (1450-1650)",
+ "intro": "Europe in 1450 was a small player in a giant world trade network run by Asians, Africans and Muslims. Within about a century, Portuguese and Spanish sailors had rewired the whole globe, [[conquistador|conquistadors]] had toppled two empires, and a deadly [[columbian|Columbian exchange]] of plants, animals and diseases had changed life on every continent.",
+ "finalTopics": [
+  {
+   "id": "afroT",
+   "name": "The Afroeurasian trade world and why Europeans explored",
+   "term": "afro"
+  },
+  {
+   "id": "tech",
+   "name": "Technology and ideas that made voyages possible",
+   "term": "caravel"
+  },
+  {
+   "id": "port",
+   "name": "Portuguese exploration and empire",
+   "term": "henry"
+  },
+  {
+   "id": "col",
+   "name": "Columbus and the Treaty of Tordesillas",
+   "term": "columbus"
+  },
+  {
+   "id": "mag",
+   "name": "Magellan and other explorers",
+   "term": "magellan"
+  },
+  {
+   "id": "mex",
+   "name": "Conquest of the Mexica Empire",
+   "term": "cortes"
+  },
+  {
+   "id": "inc",
+   "name": "Conquest of the Inca Empire",
+   "term": "inca"
+  },
+  {
+   "id": "spain",
+   "name": "Running the Spanish empire",
+   "term": "viceroyalties"
+  },
+  {
+   "id": "exch",
+   "name": "The Columbian exchange",
+   "term": "columbian"
+  },
+  {
+   "id": "slaveE",
+   "name": "Slavery and the global economy",
+   "term": ""
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The world before Columbus",
+   "icon": "globe",
+   "text": "Before Columbus there was already a huge [[afro|Afroeurasian trade world]] linking Asia, Africa and Europe. Europe was a minor outpost: Europeans made few goods Asians wanted, and Venetian middlemen bought only small amounts of spices from Muslim traders. China (under the Ming Dynasty after the Mongols fell in 1368) was booming, and Admiral [[zheng|Zheng He]] sailed fleets as far as Egypt; one voyage covered 12,000 miles, far more than Columbus's 2,400. China abandoned those voyages after Zheng He and the emperor died.\n\nThe big game-changer was the [[ottomans|Ottoman Empire]], which captured Constantinople in 1453 and controlled trade routes to the East. Europeans wanted spices and luxury goods and wanted routes that bypassed the Ottomans.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Why Europeans went exploring",
+   "icon": "ship",
+   "text": "Several things pushed Europeans out to sea:\n- **Money and spices**: spices were used for food, medicine, perfume and religion, and the Ottomans blocked the old routes.\n- **Crusading spirit**: Spain's reconquista (conquest of Muslim Granada in 1492) energized Iberians to carry the Christian crusade overseas. Just seven months separated the conquest of Granada from Columbus's departure.\n- **Few opportunities at home**: after the reconquista younger sons of the Spanish upper classes looked overseas for fortune. Stronger monarchies could pay for voyages.\n- **Technology**: the [[caravel|caravel]] (a small, light, three-mast Portuguese ship), the lateen sail, the compass and astrolabe, and [[ptolemy|Ptolemy's Geography]] (which showed a round world with latitude and longitude but also wrongly made the world too small, so Asia seemed close to Europe's west coast).\n- **Genoese money and skill**: Genoese merchants and bankers helped finance and run the Iberian expansion.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Portugal leads the way",
+   "icon": "ship",
+   "text": "Tiny Portugal went first. [[henry|Prince Henry the Navigator]] (1394-1460) backed expeditions to settle Atlantic islands such as Madeira, where sugar plantations soon thrived, and to explore Africa's coast for gold, slaves and a sea route to India. Portuguese forts and trading posts appeared along the Guinea coast.\n\nIn 1498 [[gama|Vasco da Gama]] reached Calicut, India, by sailing around Africa's Cape of Good Hope, with an Indian pilot's help. The Portuguese then used bombardment and treaties to set up trading forts at Calicut, Malacca, Hormuz and Goa (1500-1511), laying the base for Portuguese imperialism. They fought the Muslim traders who had controlled the Indian Ocean spice trade. In 1500 Pedro Cabral landed on Brazil and claimed it for Portugal.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Columbus and Spain",
+   "icon": "star",
+   "text": "[[columbus|Christopher Columbus]], a Genoese sailor, dreamed of a westward route to the Indies (\"The Enterprise of the Indies\") and shared the Genoese wish to beat Venice's grip on eastern trade. Portugal turned him down in 1483, Spain in 1486, but in 1492 Ferdinand and Isabella backed him. They named him viceroy of lands he found and promised him one-tenth of the rewards. Based on Ptolemy, he expected to reach Japan and China.\n\nOn October 12, 1492 he landed at San Salvador, believing he was near Japan. He called the natives handsome, peaceful and primitive, and decided they would make good slaves and could be converted. He insisted Cuba was part of Asia. On his second voyage he forcibly subjugated Hispaniola and enslaved its people, and brought settlers, seeds and livestock. He wasn't a good governor, and the Crown kept control. The Florentine navigator Amerigo Vespucci realized it was a new continent.\n\nTo prevent Spanish-Portuguese conflict, the [[tordesillas|Treaty of Tordesillas]] (1494) drew an imaginary line down the Atlantic: Spain got everything to the west, Portugal everything to the east. (This helped Portugal claim Brazil in 1500.)",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Magellan and other explorers",
+   "icon": "ship",
+   "text": "Spain kept looking for a western route to Asian spices because the Caribbean offered little profit. In 1519 Charles V sent Portuguese mariner [[magellan|Ferdinand Magellan]] with five ships and about 270 men. They went around the tip of South America, crossed the Pacific (98 days; men ate rats and sawdust), and Magellan died in the Philippines. Only one ship with 18 men returned in 1522 via the Indian Ocean. The voyage proved the earth was much larger than Columbus thought and that a western route was too long for trade.\n\nOthers explored too. John Cabot (a Genoese merchant in London) reached Newfoundland in 1497. Jacques Cartier explored the St. Lawrence River (1534-1541), and French fishermen worked the cod-rich waters. The English founded Roanoke (1585, short-lived) and Jamestown (1607); the French founded Quebec in 1608 (Samuel de Champlain). English settlements hugged the Atlantic coast and developed their own assemblies, while the Spanish conquered whole empires.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Conquest of the Mexica (Aztec) and Inca Empires",
+   "icon": "cannon",
+   "text": "In 1519 [[cortes|Hernando Cortes]] landed on the Gulf of Mexico with about 600 men, 16 horses and 10 cannon. The [[mexica|Mexica (Aztec) Empire]], ruled by [[montezuma|Montezuma II]] from the huge island capital Tenochtitlan (now Mexico City), was powerful but resented by neighbors. Cortes made alliances with other native kingdoms, aided by his interpreter [[marina|Dona Marina]] (Malintzin), a woman given to the Spanish as a slave who spoke Nahuatl and Mayan.\n\nMontezuma welcomed Cortes into the city. In May 1520 Spanish forces massacred Mexica warriors at a festival, causing an uprising in which Montezuma died. The Spaniards fled, regrouped, and in 1521 besieged Tenochtitlan with about 1,000 Spaniards and 75,000 native allies. Disease devastated the defenders.\n\nEven more surprising was the fall of the remote [[inca|Inca Empire]] in the Andes, with its network of roads and efficient postal service. It was weakened by an epidemic (possibly smallpox) and a civil war. Francisco [[pizarro|Pizarro]], with a small force, landed in 1532, the day Atahualpa won control of the empire. Pizarro captured Atahualpa; Cuzco fell in 1533 and the Spanish seized huge amounts of gold and silver.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Running the Spanish Empire",
+   "icon": "castle",
+   "text": "Spain split its New World lands into [[viceroyalties|viceroyalties]]: New Spain (capital Mexico City) and Peru (capital Lima), later adding New Granada and La Plata. A viceroy was an imperial governor with broad military and civil power, advised by an audiencia (a board of judges).\n\nConquerors got the [[encomienda|encomienda system]]: the Crown granted them the right to use groups of Native Americans as laborers or to collect tribute, supposedly in return for food, shelter and Christian instruction. They also built big haciendas (estates). Around 1550 silver was discovered in present-day Bolivia and Mexico, and Native Americans worked in the mines.\n\nIndigenous people suffered horribly: smallpox, typhus and influenza (they had no immunity), forced labor, hunger and violence. Some, like the missionary Bartolome de Las Casas, strongly criticized Spanish brutality.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "The Columbian exchange",
+   "icon": "fire",
+   "text": "The [[columbian|Columbian exchange]] was the swapping of plants, animals and diseases between the Old and New Worlds. Europeans brought horses, cattle, sheep, pigs and chickens (the horse transformed travel and warfare), as well as wheat, rice, sugar and bananas. New World foods transformed European diets: **maize (corn), potatoes, tomatoes, beans, squash, peppers**. Europeans resisted tomatoes and potatoes at first (thinking them poisonous or fit only for livestock), but over time they helped feed Europe. The big negative: Old World diseases killed huge numbers of indigenous people.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Slavery, silver and the first global economy",
+   "icon": "coin",
+   "text": "For the first time a truly **global economy** formed. Spanish silver flowed to China, which had huge demand for it. Spain built a trans-Pacific link through Manila in the Philippines. Sugar plantations (first on Atlantic islands, then in Brazil and the Caribbean) used enslaved Africans, and European traders shipped over 10 million Africans across the Atlantic. Deaths on sugar plantations were extremely high, which kept demand for new shipments of slaves. Brazil, with its slave-based plantations, large indigenous population and low Portuguese immigration, developed a very complex racial mosaic. Over time slavery fostered a new level of racial inequality.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "New ideas: Montaigne and Shakespeare",
+   "icon": "bulb",
+   "text": "Encounters with new peoples brought new racial prejudice, but also new curiosity and doubt. The French essayist [[montaigne|Michel de Montaigne]] argued that people call \"barbaric\" whatever differs from their own customs, inaugurating an era of doubt about European superiority. English literature flourished under Elizabeth I and James I, with William Shakespeare reflecting the age's encounters with new peoples and places.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Juan de Pareja (extra)",
+   "icon": "hat",
+   "text": "Juan de Pareja's life story illustrates the complexities of Iberian slavery: not all people of African descent were slaves, and some achieved freedom and success. Slavery in Iberia had roots in the long reconquista wars, when Muslims and Christians enslaved captured enemies.",
+   "extra": true,
+   "images": []
+  },
+  {
+   "heading": "Exploration timeline (extra)",
+   "icon": "scroll",
+   "text": "- 1453: Ottomans take Constantinople\n- 1460: Prince Henry dies\n- 1492: Granada falls; Columbus lands in the Caribbean\n- 1494: Treaty of Tordesillas\n- 1497: Cabot reaches Newfoundland\n- 1498: Da Gama reaches Calicut\n- 1500: Cabral claims Brazil\n- 1519-1522: Magellan's expedition circles the world\n- 1521: Cortes takes Tenochtitlan\n- 1533: Pizarro takes Cuzco\n- 1585: Roanoke; 1607: Jamestown; 1608: Quebec",
+   "extra": true,
+   "images": []
+  }
+ ],
+ "terms": [
+  {
+   "id": "afro",
+   "name": "Afroeurasian trade world",
+   "icon": "globe",
+   "what": "The giant late medieval trade network linking Asia, Africa and Europe.",
+   "who": "Chinese, Indian, Arab, African and Mediterranean merchants; Europe was a minor player.",
+   "why": "Demand for spices, silks, porcelain and luxury goods.",
+   "outcome": "European voyages came from the desire to share in and control this wealth.",
+   "whyItMatters": "Shows why Europeans went exploring.",
+   "onFinal": true
+  },
+  {
+   "id": "zheng",
+   "name": "Zheng He",
+   "icon": "ship",
+   "what": "Chinese admiral whose fleets sailed the Indian Ocean as far as Egypt.",
+   "who": "Ming Dynasty China.",
+   "why": "China's wealth and power after the Mongols fell (1368).",
+   "outcome": "The voyages were abandoned after his death and the emperor's.",
+   "whyItMatters": "Shows China as a bigger sea power than Europe at first.",
+   "onFinal": false
+  },
+  {
+   "id": "ottomans",
+   "name": "Ottoman Empire",
+   "icon": "crown",
+   "what": "Muslim empire that took Constantinople in 1453 and dominated trade routes to the East.",
+   "who": "Ottoman Turks.",
+   "why": "Expansion and control of eastern Mediterranean trade.",
+   "outcome": "Europeans sought new routes that bypassed them and felt a missionary urgency.",
+   "whyItMatters": "A big cause of exploration.",
+   "onFinal": true
+  },
+  {
+   "id": "conquistador",
+   "name": "Conquistador",
+   "icon": "swords",
+   "what": "Spanish for 'conqueror': Spanish soldier-explorers such as Cortes and Pizarro.",
+   "who": "Spanish adventurers.",
+   "why": "Wealth, glory and religion; few opportunities at home.",
+   "outcome": "Conquered the Mexica and Inca Empires and carved out estates.",
+   "whyItMatters": "Key term from the chapter's list.",
+   "onFinal": true
+  },
+  {
+   "id": "caravel",
+   "name": "Caravel",
+   "icon": "ship",
+   "what": "A small, light, maneuverable three-mast sailing ship developed by the Portuguese.",
+   "who": "Portuguese shipbuilders.",
+   "why": "Galleys could not handle the rough Atlantic.",
+   "outcome": "Allowed Atlantic and African voyages.",
+   "whyItMatters": "Key technology.",
+   "onFinal": true
+  },
+  {
+   "id": "ptolemy",
+   "name": "Ptolemy's Geography",
+   "icon": "book",
+   "what": "Classical work reintroduced to Europe around 1410 that shows the world as round and uses latitude and longitude.",
+   "who": "Ptolemy; Arab scholars; European mapmakers.",
+   "why": "Cartographers combined it with new information.",
+   "outcome": "Its error made the world too small, so Columbus expected Asia to be close.",
+   "whyItMatters": "Explains Columbus's mistake.",
+   "onFinal": true
+  },
+  {
+   "id": "henry",
+   "name": "Prince Henry the Navigator",
+   "icon": "crown",
+   "what": "Portuguese prince (1394-1460) who sponsored exploration.",
+   "who": "Henry, younger son of the Portuguese king.",
+   "why": "Wanted gold, slaves, converts and a sea route to the spice markets.",
+   "outcome": "Led to Atlantic island sugar plantations, African gold access and later da Gama's route.",
+   "whyItMatters": "Early leader of Portuguese expansion.",
+   "onFinal": false
+  },
+  {
+   "id": "gama",
+   "name": "Vasco da Gama",
+   "icon": "ship",
+   "what": "Portuguese explorer who reached India (Calicut) in 1498 by sea around Africa.",
+   "who": "Da Gama, with an Indian pilot.",
+   "why": "To find a sea route to India's spices.",
+   "outcome": "Led to Portuguese forts at Calicut, Malacca, Hormuz and Goa.",
+   "whyItMatters": "Opened the sea route to Asia.",
+   "onFinal": false
+  },
+  {
+   "id": "columbus",
+   "name": "Christopher Columbus",
+   "icon": "ship",
+   "what": "Genoese navigator who sailed west for Spain in 1492 and reached the Americas.",
+   "who": "Columbus; backed by Ferdinand and Isabella.",
+   "why": "He wanted a direct ocean route to Asia and to spread Christianity.",
+   "outcome": "Thought he reached Asia; enslaved Taino people on Hispaniola; opened European colonization.",
+   "whyItMatters": "A controversial figure.",
+   "onFinal": true
+  },
+  {
+   "id": "tordesillas",
+   "name": "Treaty of Tordesillas",
+   "icon": "scroll",
+   "what": "1494 agreement dividing the New World between Spain and Portugal.",
+   "who": "Spain and Portugal.",
+   "why": "To avoid conflict over new lands.",
+   "outcome": "Spain got everything west of an imaginary Atlantic line; Portugal everything east (so Portugal got Brazil).",
+   "whyItMatters": "Know who got what.",
+   "onFinal": true
+  },
+  {
+   "id": "magellan",
+   "name": "Ferdinand Magellan",
+   "icon": "ship",
+   "what": "Portuguese mariner who led Spain's 1519 expedition to sail west to the spice islands.",
+   "who": "Magellan; Charles V.",
+   "why": "To find a western sea route to Asian spices.",
+   "outcome": "Died in the Philippines; one ship completed the first circumnavigation in 1522.",
+   "whyItMatters": "Showed the earth was much larger.",
+   "onFinal": true
+  },
+  {
+   "id": "cortes",
+   "name": "Hernando Cortes",
+   "icon": "swords",
+   "what": "Spanish conquistador who conquered the Mexica Empire (1519-1521).",
+   "who": "Cortes with allies and Dona Marina.",
+   "why": "Gold and glory; native resentment of Mexica rule.",
+   "outcome": "Took Tenochtitlan in 1521.",
+   "whyItMatters": "Top conquest example.",
+   "onFinal": true
+  },
+  {
+   "id": "mexica",
+   "name": "Mexica (Aztec) Empire",
+   "icon": "castle",
+   "what": "Large, complex Native American empire in Mexico and Central America with capital Tenochtitlan.",
+   "who": "Ruled by Montezuma II.",
+   "why": "Constant war to take captives for sacrifice and laborers.",
+   "outcome": "Fell to Cortes and his native allies in 1521.",
+   "whyItMatters": "Know it was conquered with help from native allies and disease.",
+   "onFinal": true
+  },
+  {
+   "id": "montezuma",
+   "name": "Montezuma II",
+   "icon": "crown",
+   "what": "Ruler of the Mexica Empire (r. 1502-1520).",
+   "who": "Montezuma and his divided state council.",
+   "why": "He welcomed Cortes rather than attacking.",
+   "outcome": "Killed during the uprising in 1520.",
+   "whyItMatters": "Mexica ruler.",
+   "onFinal": false
+  },
+  {
+   "id": "marina",
+   "name": "Dona Marina (Malintzin)",
+   "icon": "quill",
+   "what": "Native woman who served as Cortes's interpreter and guide.",
+   "who": "Given to the Spanish as a slave; spoke Nahuatl and Mayan.",
+   "why": "Cortes needed translation and diplomacy.",
+   "outcome": "Helped Cortes make alliances; bore his son in 1522.",
+   "whyItMatters": "Shows the role of women in conquest.",
+   "onFinal": false
+  },
+  {
+   "id": "inca",
+   "name": "Inca Empire",
+   "icon": "castle",
+   "what": "Andean empire with roads and a postal system.",
+   "who": "Rulers like Atahualpa; Pizarro conquered it.",
+   "why": "Weakened by disease and civil war.",
+   "outcome": "Fell after Cuzco was taken in 1533.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "pizarro",
+   "name": "Francisco Pizarro",
+   "icon": "swords",
+   "what": "Spanish conquistador who conquered the Incas.",
+   "who": "Pizarro and Atahualpa.",
+   "why": "Wanted gold and silver.",
+   "outcome": "Captured Atahualpa and took Cuzco.",
+   "whyItMatters": "Conquistador.",
+   "onFinal": false
+  },
+  {
+   "id": "viceroyalties",
+   "name": "Viceroyalties",
+   "icon": "scroll",
+   "what": "Large administrative divisions of the Spanish empire ruled by viceroys.",
+   "who": "New Spain (Mexico City), Peru (Lima); later New Granada and La Plata.",
+   "why": "Spain needed to control its huge empire.",
+   "outcome": "Viceroys had broad powers and an audiencia of judges.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "encomienda",
+   "name": "Encomienda system",
+   "icon": "scroll",
+   "what": "System in which the Crown granted conquerors the right to use Native Americans as laborers or demand tribute.",
+   "who": "Spanish conquerors and indigenous people.",
+   "why": "To supply labor for farms, ranches and mines.",
+   "outcome": "Native peoples suffered terribly; critics like Las Casas protested.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "columbian",
+   "name": "Columbian exchange",
+   "icon": "fire",
+   "what": "The transfer of animals, plants and diseases between the Old and New Worlds.",
+   "who": "Europeans, Africans and Native Americans.",
+   "why": "Triggered by Columbus's voyages and European settlement.",
+   "outcome": "New crops fed Europe; diseases devastated Native Americans.",
+   "whyItMatters": "Big global effect.",
+   "onFinal": true
+  },
+  {
+   "id": "montaigne",
+   "name": "Michel de Montaigne",
+   "icon": "book",
+   "what": "French essayist who questioned European ideas of 'barbarism'.",
+   "who": "Montaigne.",
+   "why": "He saw that Europeans judged others by their own customs.",
+   "outcome": "Began an era of doubt.",
+   "whyItMatters": "Shows changing attitudes.",
+   "onFinal": false
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "topic": "afroT",
+   "prompt": "Before Columbus, what role did Europe play in the Afroeurasian trade world?",
+   "options": [
+    "The only supplier of spices",
+    "The dominant center",
+    "Its military ruler",
+    "A minor outpost that produced few goods Asians wanted"
+   ],
+   "answer": 3,
+   "explanation": "The West wanted to share in and control Indian Ocean wealth.",
+   "id": "c14q1"
+  },
+  {
+   "type": "mc",
+   "topic": "afroT",
+   "prompt": "What event in 1453 made European merchants want new routes to Asia?",
+   "options": [
+    "Columbus's voyage",
+    "The Ottoman capture of Constantinople",
+    "The fall of Granada",
+    "The Black Death"
+   ],
+   "answer": 1,
+   "explanation": "Ottoman control of eastern trade routes pushed Europeans to look for routes that bypassed them.",
+   "id": "c14q2"
+  },
+  {
+   "type": "mc",
+   "topic": "afroT",
+   "prompt": "Which Chinese admiral sailed huge fleets across the Indian Ocean before Columbus?",
+   "options": [
+    "Kublai Khan",
+    "Mehmed II",
+    "Marco Polo",
+    "Zheng He"
+   ],
+   "answer": 3,
+   "explanation": "His voyages were abandoned after his death and the emperor's.",
+   "id": "c14q3"
+  },
+  {
+   "type": "mc",
+   "topic": "afroT",
+   "prompt": "Which Italian city-state dominated the spice trade through middlemen?",
+   "options": [
+    "Florence",
+    "Venice",
+    "Milan",
+    "Rome"
+   ],
+   "answer": 1,
+   "explanation": "Genoese merchants shifted to finance and helped the Iberians.",
+   "id": "c14q4"
+  },
+  {
+   "type": "mc",
+   "topic": "afroT",
+   "prompt": "How did the reconquista influence exploration?",
+   "options": [
+    "It stopped exploration",
+    "It ended Muslim power",
+    "It united all of Europe",
+    "It carried the crusading spirit overseas"
+   ],
+   "answer": 3,
+   "explanation": "Only seven months separated the fall of Granada from Columbus's departure.",
+   "id": "c14q5"
+  },
+  {
+   "type": "match",
+   "topic": "afroT",
+   "prompt": "Match each factor to its role in exploration:",
+   "pairs": [
+    [
+     "Ottoman control of trade routes",
+     "Pushed Europeans to find new routes"
+    ],
+    [
+     "Reconquista",
+     "Spread the crusading spirit overseas"
+    ],
+    [
+     "Genoese bankers",
+     "Financed Iberian ventures"
+    ],
+    [
+     "Spices",
+     "Prized for food, medicine, perfume and religion"
+    ]
+   ],
+   "explanation": "Many forces pushed European exploration.",
+   "id": "c14q6"
+  },
+  {
+   "type": "mc",
+   "topic": "tech",
+   "prompt": "What was the caravel?",
+   "options": [
+    "A Spanish warship only",
+    "A galley with oars",
+    "A small, maneuverable three-mast Portuguese ship",
+    "A Chinese junk"
+   ],
+   "answer": 2,
+   "explanation": "It could handle Atlantic conditions.",
+   "id": "c14q7"
+  },
+  {
+   "type": "mc",
+   "topic": "tech",
+   "prompt": "What was Ptolemy's major error that influenced Columbus?",
+   "options": [
+    "He mapped only Africa",
+    "He ignored longitude",
+    "He made the world too small, so Asia seemed close to Europe's west",
+    "He said the world was flat"
+   ],
+   "answer": 2,
+   "explanation": "Columbus expected to reach Asia quickly.",
+   "id": "c14q8"
+  },
+  {
+   "type": "mc",
+   "topic": "tech",
+   "prompt": "Which Indian Ocean innovation helped European ships sail against the wind?",
+   "options": [
+    "The steam engine",
+    "The rudder only",
+    "The cannon",
+    "The lateen sail"
+   ],
+   "answer": 3,
+   "explanation": "European sailors drew on knowledge from China, the Muslim world and the Indian Ocean.",
+   "id": "c14q9"
+  },
+  {
+   "type": "match",
+   "topic": "tech",
+   "prompt": "Match each navigation item with what it did:",
+   "pairs": [
+    [
+     "Caravel",
+     "Light maneuverable ship"
+    ],
+    [
+     "Astrolabe",
+     "Plotted ship position"
+    ],
+    [
+     "Lateen sail",
+     "Allowed tacking against the wind"
+    ],
+    [
+     "Ptolemy's Geography",
+     "Mapped a round world with latitude and longitude"
+    ]
+   ],
+   "explanation": "These tools made long voyages possible.",
+   "id": "c14q10"
+  },
+  {
+   "type": "mc",
+   "topic": "port",
+   "prompt": "Who sponsored Portuguese exploration and settlement of Atlantic islands?",
+   "options": [
+    "Cabral",
+    "Prince Henry the Navigator",
+    "Vasco da Gama",
+    "King Ferdinand"
+   ],
+   "answer": 1,
+   "explanation": "He wanted gold, slaves, converts and a route to Asia.",
+   "id": "c14q11"
+  },
+  {
+   "type": "mc",
+   "topic": "port",
+   "prompt": "What did Vasco da Gama achieve in 1498?",
+   "options": [
+    "Crossed the Pacific",
+    "Discovered America",
+    "Conquered Mexico",
+    "Reached Calicut, India by sailing around Africa"
+   ],
+   "answer": 3,
+   "explanation": "The Portuguese then built trading forts in the Indian Ocean.",
+   "id": "c14q12"
+  },
+  {
+   "type": "mc",
+   "topic": "port",
+   "prompt": "Which of these was a Portuguese trading fort in Asia?",
+   "options": [
+    "Jamestown",
+    "Goa",
+    "Havana",
+    "Cuzco"
+   ],
+   "answer": 1,
+   "explanation": "Others were at Calicut, Malacca and Hormuz.",
+   "id": "c14q13"
+  },
+  {
+   "type": "mc",
+   "topic": "port",
+   "prompt": "What crop thrived on Portuguese Atlantic islands like Madeira?",
+   "options": [
+    "Tobacco",
+    "Sugar",
+    "Cotton",
+    "Maize"
+   ],
+   "answer": 1,
+   "explanation": "It used enslaved labor and was later spread to Brazil.",
+   "id": "c14q14"
+  },
+  {
+   "type": "mc",
+   "topic": "port",
+   "prompt": "Who claimed Brazil for Portugal in 1500?",
+   "options": [
+    "Magellan",
+    "Columbus",
+    "Cortes",
+    "Pedro Cabral"
+   ],
+   "answer": 3,
+   "explanation": "Tordesillas gave Portugal everything east of the line.",
+   "id": "c14q15"
+  },
+  {
+   "type": "mc",
+   "topic": "col",
+   "prompt": "What did Columbus believe he had reached in 1492?",
+   "options": [
+    "Islands off the east coast of Asia",
+    "Africa",
+    "India",
+    "A new continent"
+   ],
+   "answer": 0,
+   "explanation": "He insisted until the end that he had reached Asia.",
+   "id": "c14q16"
+  },
+  {
+   "type": "mc",
+   "topic": "col",
+   "prompt": "Which monarchs backed Columbus's voyage?",
+   "options": [
+    "Charles V",
+    "Ferdinand and Isabella of Spain",
+    "The king of Portugal",
+    "Henry VIII"
+   ],
+   "answer": 1,
+   "explanation": "Portugal had rejected him in 1483.",
+   "id": "c14q17"
+  },
+  {
+   "type": "mc",
+   "topic": "col",
+   "prompt": "What did the Treaty of Tordesillas (1494) do?",
+   "options": [
+    "Divided the New World: Spain to the west of an Atlantic line, Portugal to the east",
+    "Created the Holy Alliance",
+    "Ended the Hundred Years' War",
+    "Gave Spain everything"
+   ],
+   "answer": 0,
+   "explanation": "It helped Portugal claim Brazil.",
+   "id": "c14q18"
+  },
+  {
+   "type": "mc",
+   "topic": "col",
+   "prompt": "Who realized the lands Columbus reached were a new continent?",
+   "options": [
+    "Cortes",
+    "Magellan",
+    "Amerigo Vespucci",
+    "Cabot"
+   ],
+   "answer": 2,
+   "explanation": "He explored the coast of modern Venezuela.",
+   "id": "c14q19"
+  },
+  {
+   "type": "mc",
+   "topic": "col",
+   "prompt": "What did Columbus do on his second voyage?",
+   "options": [
+    "Founded Jamestown",
+    "Forcibly subjugated Hispaniola and enslaved its people",
+    "Reached China",
+    "Returned to Genoa"
+   ],
+   "answer": 1,
+   "explanation": "He also brought settlers, seeds and livestock.",
+   "id": "c14q20"
+  },
+  {
+   "type": "match",
+   "topic": "col",
+   "prompt": "Match each person with what he did:",
+   "pairs": [
+    [
+     "Columbus",
+     "Sailed west for Spain in 1492"
+    ],
+    [
+     "Vasco da Gama",
+     "Reached India by sea in 1498"
+    ],
+    [
+     "John Cabot",
+     "Reached Newfoundland in 1497"
+    ],
+    [
+     "Amerigo Vespucci",
+     "Recognized a new continent"
+    ]
+   ],
+   "explanation": "Several explorers shaped early voyages.",
+   "id": "c14q21"
+  },
+  {
+   "type": "mc",
+   "topic": "mag",
+   "prompt": "What did Magellan's expedition prove?",
+   "options": [
+    "Spices are cheap",
+    "Asia is near Spain",
+    "The earth was much larger than Columbus thought and a western route was too long for trade",
+    "The earth is flat"
+   ],
+   "answer": 2,
+   "explanation": "Only one ship and 18 men returned.",
+   "id": "c14q22"
+  },
+  {
+   "type": "mc",
+   "topic": "mag",
+   "prompt": "Where did Magellan die?",
+   "options": [
+    "In Brazil",
+    "In Spain",
+    "In Mexico",
+    "In the Philippines"
+   ],
+   "answer": 3,
+   "explanation": "His expedition continued and completed the circumnavigation.",
+   "id": "c14q23"
+  },
+  {
+   "type": "mc",
+   "topic": "mag",
+   "prompt": "Which French explorer explored the St. Lawrence River (1534-1541)?",
+   "options": [
+    "Samuel de Champlain",
+    "Jacques Cartier",
+    "Henry Hudson",
+    "Francis Drake"
+   ],
+   "answer": 1,
+   "explanation": "Champlain founded Quebec in 1608.",
+   "id": "c14q24"
+  },
+  {
+   "type": "mc",
+   "topic": "mag",
+   "prompt": "What was the first English colony, founded in 1585?",
+   "options": [
+    "Quebec",
+    "Jamestown",
+    "Roanoke",
+    "Plymouth"
+   ],
+   "answer": 2,
+   "explanation": "It was short-lived.",
+   "id": "c14q25"
+  },
+  {
+   "type": "mc",
+   "topic": "mex",
+   "prompt": "Who led the conquest of the Mexica (Aztec) Empire?",
+   "options": [
+    "Columbus",
+    "Magellan",
+    "Francisco Pizarro",
+    "Hernando Cortes"
+   ],
+   "answer": 3,
+   "explanation": "He landed in 1519.",
+   "id": "c14q26"
+  },
+  {
+   "type": "mc",
+   "topic": "mex",
+   "prompt": "What was the Mexica capital?",
+   "options": [
+    "Cuzco",
+    "Lima",
+    "Havana",
+    "Tenochtitlan"
+   ],
+   "answer": 3,
+   "explanation": "It was on an island and is now Mexico City.",
+   "id": "c14q27"
+  },
+  {
+   "type": "mc",
+   "topic": "mex",
+   "prompt": "Which factor helped Cortes defeat the Mexica?",
+   "options": [
+    "Native allies resentful of Mexica rule and disease",
+    "Large Spanish armies of 50,000",
+    "A large cavalry",
+    "Naval power"
+   ],
+   "answer": 0,
+   "explanation": "He also had an interpreter, Dona Marina.",
+   "id": "c14q28"
+  },
+  {
+   "type": "mc",
+   "topic": "mex",
+   "prompt": "Who was Dona Marina (Malintzin)?",
+   "options": [
+    "A Mexica queen",
+    "An Inca princess",
+    "A Spanish nun",
+    "An interpreter and guide for Cortes"
+   ],
+   "answer": 3,
+   "explanation": "She spoke Nahuatl and Mayan.",
+   "id": "c14q29"
+  },
+  {
+   "type": "mc",
+   "topic": "mex",
+   "prompt": "What happened to Montezuma II?",
+   "options": [
+    "He led the siege",
+    "He moved to Spain",
+    "He defeated Cortes",
+    "He was killed during the uprising in Tenochtitlan in 1520"
+   ],
+   "answer": 3,
+   "explanation": "The Spaniards fled but returned in 1521.",
+   "id": "c14q30"
+  },
+  {
+   "type": "mc",
+   "topic": "inc",
+   "prompt": "Who conquered the Inca Empire?",
+   "options": [
+    "Francisco Pizarro",
+    "Cabral",
+    "Cortes",
+    "Cabot"
+   ],
+   "answer": 0,
+   "explanation": "He landed in 1532.",
+   "id": "c14q31"
+  },
+  {
+   "type": "mc",
+   "topic": "inc",
+   "prompt": "What weakened the Inca Empire before Pizarro arrived?",
+   "options": [
+    "A Spanish alliance",
+    "Drought only",
+    "An epidemic of disease and civil war",
+    "The Mexica"
+   ],
+   "answer": 2,
+   "explanation": "Atahualpa had just won a five-year struggle.",
+   "id": "c14q32"
+  },
+  {
+   "type": "mc",
+   "topic": "inc",
+   "prompt": "What was a notable feature of the Inca Empire?",
+   "options": [
+    "A network of roads with an efficient postal service",
+    "Iron weapons",
+    "Naval fleets",
+    "Printing presses"
+   ],
+   "answer": 0,
+   "explanation": "Its capital was Cuzco.",
+   "id": "c14q33"
+  },
+  {
+   "type": "match",
+   "topic": "mex",
+   "prompt": "Match each conquest with its details:",
+   "pairs": [
+    [
+     "Cortes",
+     "Mexica Empire and Tenochtitlan"
+    ],
+    [
+     "Pizarro",
+     "Inca Empire and Cuzco"
+    ],
+    [
+     "Montezuma II",
+     "Mexica ruler killed in 1520"
+    ],
+    [
+     "Atahualpa",
+     "Inca ruler captured by Pizarro"
+    ]
+   ],
+   "explanation": "Both empires fell to small Spanish forces with local help and disease.",
+   "id": "c14q34"
+  },
+  {
+   "type": "mc",
+   "topic": "spain",
+   "prompt": "What were the two original Spanish viceroyalties?",
+   "options": [
+    "New Spain and Peru",
+    "Peru and La Plata",
+    "Cuba and Florida",
+    "Brazil and Mexico"
+   ],
+   "answer": 0,
+   "explanation": "New Granada and La Plata were added later.",
+   "id": "c14q35"
+  },
+  {
+   "type": "mc",
+   "topic": "spain",
+   "prompt": "What was the encomienda system?",
+   "options": [
+    "A trade monopoly",
+    "A tax on silver",
+    "A school system",
+    "Crown grants allowing conquerors to use Native Americans as labor or collect tribute"
+   ],
+   "answer": 3,
+   "explanation": "Native peoples suffered under it.",
+   "id": "c14q36"
+  },
+  {
+   "type": "mc",
+   "topic": "spain",
+   "prompt": "What was discovered around 1550 in Bolivia and Mexico?",
+   "options": [
+    "Oil",
+    "Diamonds",
+    "Spices",
+    "Silver"
+   ],
+   "answer": 3,
+   "explanation": "Silver mining shaped the Spanish economy.",
+   "id": "c14q37"
+  },
+  {
+   "type": "mc",
+   "topic": "spain",
+   "prompt": "Who strongly criticized Spanish treatment of Native Americans?",
+   "options": [
+    "Cortes",
+    "Montaigne",
+    "Pizarro",
+    "Bartolome de Las Casas"
+   ],
+   "answer": 3,
+   "explanation": "He documented the abuses.",
+   "id": "c14q38"
+  },
+  {
+   "type": "mc",
+   "topic": "spain",
+   "prompt": "What did a viceroy do?",
+   "options": [
+    "Sailed ships",
+    "Taught Native Americans",
+    "Governed as the king's direct representative with broad military and civil power",
+    "Led the church"
+   ],
+   "answer": 2,
+   "explanation": "He presided over an audiencia of judges.",
+   "id": "c14q39"
+  },
+  {
+   "type": "mc",
+   "topic": "exch",
+   "prompt": "What was the Columbian exchange?",
+   "options": [
+    "A treaty with Portugal",
+    "The transfer of plants, animals and diseases between the Old and New Worlds",
+    "A banking system",
+    "Trade in spices"
+   ],
+   "answer": 1,
+   "explanation": "It transformed the whole world.",
+   "id": "c14q40"
+  },
+  {
+   "type": "mc",
+   "topic": "exch",
+   "prompt": "Which New World crop proved especially important for Europeans because of its high yield?",
+   "options": [
+    "Rice",
+    "Sugar",
+    "Maize (corn)",
+    "Wheat"
+   ],
+   "answer": 2,
+   "explanation": "It can grow in many climates.",
+   "id": "c14q41"
+  },
+  {
+   "type": "mc",
+   "topic": "exch",
+   "prompt": "What was the deadliest effect of the exchange on Native Americans?",
+   "options": [
+    "New crops",
+    "Missionaries",
+    "Horses",
+    "Old World diseases like smallpox"
+   ],
+   "answer": 3,
+   "explanation": "Natives had no resistance.",
+   "id": "c14q42"
+  },
+  {
+   "type": "mc",
+   "topic": "exch",
+   "prompt": "Which animals did Europeans bring to the Americas?",
+   "options": [
+    "Turkeys",
+    "Llamas",
+    "Horses, cattle, sheep, pigs",
+    "Alpacas"
+   ],
+   "answer": 2,
+   "explanation": "The horse transformed travel and warfare.",
+   "id": "c14q43"
+  },
+  {
+   "type": "match",
+   "topic": "exch",
+   "prompt": "Match each item with its origin:",
+   "pairs": [
+    [
+     "Potatoes",
+     "The Americas"
+    ],
+    [
+     "Wheat",
+     "Europe/Old World"
+    ],
+    [
+     "Maize",
+     "The Americas"
+    ],
+    [
+     "Horses",
+     "Europe/Old World"
+    ]
+   ],
+   "explanation": "Crops and animals crossed both ways.",
+   "id": "c14q44"
+  },
+  {
+   "type": "mc",
+   "topic": "slaveE",
+   "prompt": "About how many Africans did European traders embark across the Atlantic?",
+   "options": [
+    "Over 10 million",
+    "About 50 million",
+    "About 100,000",
+    "About 1 million"
+   ],
+   "answer": 0,
+   "explanation": "Sugar plantations had high death rates.",
+   "id": "c14q45"
+  },
+  {
+   "type": "mc",
+   "topic": "slaveE",
+   "prompt": "What did Spanish silver do in the global economy?",
+   "options": [
+    "Flowed to China, which had huge demand for it",
+    "Was banned",
+    "Became worthless",
+    "Stayed in Spain"
+   ],
+   "answer": 0,
+   "explanation": "It linked world markets.",
+   "id": "c14q46"
+  },
+  {
+   "type": "mc",
+   "topic": "slaveE",
+   "prompt": "What did Michel de Montaigne argue about 'barbarism'?",
+   "options": [
+    "Europe is superior",
+    "People call 'barbaric' whatever differs from their own customs",
+    "Native Americans were savage",
+    "Exploration is evil"
+   ],
+   "answer": 1,
+   "explanation": "He began an era of doubt.",
+   "id": "c14q47"
+  },
+  {
+   "type": "mc",
+   "topic": "slaveE",
+   "prompt": "Which port was the center of Spain's trans-Pacific link?",
+   "options": [
+    "Panama",
+    "Lima",
+    "Goa",
+    "Manila"
+   ],
+   "answer": 3,
+   "explanation": "Spain built a seaborne empire across the Pacific.",
+   "id": "c14q48"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What empire did the Genoese help finance?",
+   "options": [
+    "Spanish colonization",
+    "Ottoman",
+    "Russian",
+    "Mongol"
+   ],
+   "answer": 0,
+   "explanation": "Genoese bankers and merchants helped the Iberians.",
+   "id": "c14q49"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "How did Portugal's geography favor exploration?",
+   "options": [
+    "Wealthy nobles",
+    "Mountain ranges",
+    "Its Atlantic coast, winds and a long seafaring history",
+    "A large population"
+   ],
+   "answer": 2,
+   "explanation": "Blocked from western Europe by Spain, it looked to the sea.",
+   "id": "c14q50"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Who founded Quebec in 1608?",
+   "options": [
+    "Cartier",
+    "Hudson",
+    "Cabot",
+    "Samuel de Champlain"
+   ],
+   "answer": 3,
+   "explanation": "A year after Jamestown.",
+   "id": "c14q51"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What was Jamestown (1607)?",
+   "options": [
+    "A Dutch port",
+    "A French fort",
+    "An English colony in Virginia",
+    "A Spanish mission"
+   ],
+   "answer": 2,
+   "explanation": "It undermined cooperation with the Powhatan Confederacy.",
+   "id": "c14q52"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Why did the English colonies develop their own assemblies?",
+   "options": [
+    "Spanish law",
+    "Church rule",
+    "English traditions of representative government",
+    "Royal decree"
+   ],
+   "answer": 2,
+   "explanation": "They became proudly autonomous.",
+   "id": "c14q53"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did the Genoese Columbus hope to circumvent?",
+   "options": [
+    "Spanish rule",
+    "Portuguese ships",
+    "Venetian domination of eastward trade",
+    "Ottoman armies"
+   ],
+   "answer": 2,
+   "explanation": "He wanted a direct route to Asia.",
+   "id": "c14q54"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Where did John Cabot land in 1497 while looking for Asia?",
+   "options": [
+    "Newfoundland",
+    "Florida",
+    "Brazil",
+    "Mexico"
+   ],
+   "answer": 0,
+   "explanation": "Cabot, a Genoese merchant living in London, sailed for England.",
+   "id": "c14q55"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did Spanish settlers use hacienda estates for?",
+   "options": [
+    "Building forts only",
+    "Mining silver only",
+    "Teaching religion only",
+    "Raising livestock and crops on vast lands"
+   ],
+   "answer": 3,
+   "explanation": "After helping conquer the Mexica and Incas they carved out vast estates.",
+   "id": "c14q56"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Which people were allied with Cortes against the Mexica?",
+   "options": [
+    "The Portuguese",
+    "The Incas",
+    "Other native kingdoms resentful of Mexica rule",
+    "The English"
+   ],
+   "answer": 2,
+   "explanation": "They provided about 75,000 warriors at the siege.",
+   "id": "c14q57"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Why were the English colonies different from Spanish ones?",
+   "options": [
+    "They ruled natives",
+    "They hugged the coast and did not conquer large empires",
+    "They found gold",
+    "They were bigger"
+   ],
+   "answer": 1,
+   "explanation": "Spanish conquered Mexico and Peru.",
+   "id": "c14q58"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Which empire's strength explained missionary fervor among Christians?",
+   "options": [
+    "The Mexica Empire",
+    "Mughal India",
+    "The Ottoman Empire",
+    "The Inca Empire"
+   ],
+   "answer": 2,
+   "explanation": "Ottoman expansion frightened Europeans.",
+   "id": "c14q59"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did Columbus conclude about the native people he met?",
+   "options": [
+    "They would make good slaves and could be easily converted",
+    "They were Chinese",
+    "They were dangerous",
+    "They were equals"
+   ],
+   "answer": 0,
+   "explanation": "This reflected his missionary and commercial aims.",
+   "id": "c14q60"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What were haciendas?",
+   "options": [
+    "Spanish forts",
+    "Churches",
+    "Mines",
+    "Vast estates established by conquerors"
+   ],
+   "answer": 3,
+   "explanation": "They raised livestock and crops.",
+   "id": "c14q61"
+  }
+ ]
+}
