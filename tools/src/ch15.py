@@ -98,4 +98,8 @@ Q("","Which treaty ended the War of the Spanish Succession?","Peace of Utrecht",
 Q("","What did the Commons pass in 1641?","The Triennial Act requiring a Parliament every three years","The Bill of Rights","The Restoration","A tax","It limited the king."),
 Q("","What was a result of the Fronde?","The French wished for a strong monarch to restore order","The king abdicated","A republic","Nobles won","Noble rebellion and riots caused fear."),
 ]
+QUESTIONS += [
+M("lou","Match each French figure with his role:",[("Richelieu","First minister under Louis XIII"),("Mazarin","Chief minister during Louis XIV's childhood"),("Colbert","Controller general applying mercantilism"),("Louis XIV","Sun King who built Versailles")],"Key figures in French absolutism."),
+M("rus","Match each ruler with his action:",[("Ivan the Terrible","Created a service nobility"),("Michael Romanov","First Romanov tsar"),("Peter the Great","Built St. Petersburg"),("Frederick William the Great Elector","Built a Prussian army")],"Eastern absolutist rulers."),
+]
 CH = dict(id=15, title=TITLE, intro=INTRO, sections=SECTIONS, terms=TERMS, finalTopics=FT_, questions=QUESTIONS)

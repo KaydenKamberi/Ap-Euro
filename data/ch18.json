@@ -1,0 +1,784 @@
+{
+ "title": "Life in the Era of Expansion",
+ "intro": "How did ordinary people actually live in the 1700s? This chapter covers marriage and families, children, what people read, ate and wore, how they worshipped, and how they got treated when they were sick.",
+ "finalTopics": [
+  {
+   "id": "mar",
+   "name": "Marriage, family and community controls",
+   "term": "communitycontrols"
+  },
+  {
+   "id": "chi",
+   "name": "Children, wet-nursing and education",
+   "term": "wetnursing"
+  },
+  {
+   "id": "cul",
+   "name": "Popular culture: blood sports and carnival",
+   "term": "carnival"
+  },
+  {
+   "id": "con",
+   "name": "The consumer revolution and just price",
+   "term": "consumerrev"
+  },
+  {
+   "id": "rel",
+   "name": "Religion: Pietism, Methodists and Jansenism",
+   "term": "methodists"
+  },
+  {
+   "id": "med",
+   "name": "Medicine and smallpox inoculation",
+   "term": ""
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Marriage and family",
+   "icon": "heart",
+   "text": "Western Europeans married **late** and lived in **nuclear-family** households (parents and children), a pattern that set western Europe apart from other regions. Late marriage and a pattern of cooperation allowed a greater degree of equality between husband and wife. Service in another family's household was the most common job for girls.\n\nIn traditional villages, [[communitycontrols|community controls]] (cooperation and common action) policed sexual behavior; communities used rituals like the [[charivari|charivari]] (public shaming of people who broke social norms), and pressure to marry was strong. Low illegitimacy rates and many pregnant brides reflected this. Marriage was a public event with village celebrations. In the later 1700s these controls loosened, especially for young people who left home to work. The result was an [[illegitimacy|illegitimacy explosion]] in the second half of the century. Poor couples faced officials who feared more paupers and abandoned children.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Children and education",
+   "icon": "book",
+   "text": "Women married late but then had children quickly. [[wetnursing|Wet-nursing]], sending a baby to a paid nurse, was common among wealthy and working women in cities, and Enlightenment thinkers criticized it. Unwanted children, often of single women, were abandoned as **foundlings**, and some were killed (infanticide). Enlightenment educators saw nature as positive and wanted to develop children's natural qualities. **Rousseau's Emile, or On Education (1762)** was one of the most influential works on child rearing. Charity schools (France from the 1660s) taught poor children catechism, reading and writing.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Popular culture: reading, sports and carnival",
+   "icon": "fire",
+   "text": "Literacy rose, spreading new ideas even to ordinary people, though most peasants did not read the great Enlightenment works. Leisure included storytelling, fairs and sports. [[bloodsports|Blood sports]] like bullbaiting and cockfighting remained popular with the masses. [[carnival|Carnival]] was a time of reveling in Catholic Europe, when the social order was playfully turned upside down (peasants dressed as nobles, masters waited on servants).",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Food and the consumer revolution",
+   "icon": "coin",
+   "text": "Peasants ate mostly bread (in one French region two pounds a day), while townspeople had more varied diets. The humble **potato** became an important new food. Many believed in a [[justprice|just price]], a fair price for both consumers and producers, set by government if necessary. From the mid-1700s a [[consumerrev|consumer revolution]] brought a flood of consumer goods in western European cities: clothing, fashion, coffee, sugar, and more. People used goods to express individuality and status, and there were new gender distinctions in consumption.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Religion",
+   "icon": "cross",
+   "text": "Popular religion mixed with Enlightenment ideas. Some Catholic rulers wanted monasteries and convents to be more practical. In Protestant lands, [[pietism|Pietism]] began in Germany in the late 1600s, calling for warm, emotional religion and the priesthood of all believers; Pietists were behind educational reforms in Prussia. In England, **John Wesley** formed the Holy Club at Oxford, whose members were mocked as [[methodists|Methodists]] for their methodical devotion. After a mystical conversion in 1738, Wesley rejected Calvinist predestination and appealed to ordinary people. In France, [[jansenism|Jansenism]], a strict Catholic sect, attracted many judicial nobles and parish priests.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Medical practice",
+   "icon": "plague",
+   "text": "Medicine was a mixed bag. Faith healers believed illness came from evil spirits and used exorcism. **Physicians** had expensive training and treated mostly wealthy city patients. **Apothecaries** advertised cures in newspapers. **Surgeons**, often army surgeons on battlefields, amputated limbs; even simple wounds could kill. Women's traditional roles as healers and midwives eroded in the 1700s, though women ran many hospitals and did home nursing. Madame du Coudray trained thousands of French midwives.\n\nThe greatest triumph was against **smallpox**. Lady Mary Wortley Montagu learned about inoculation in the Ottoman Empire; it was risky (about one in fifty died) but spread, and smallpox eventually declined and disappeared.",
+   "extra": false,
+   "images": []
+  }
+ ],
+ "terms": [
+  {
+   "id": "communitycontrols",
+   "name": "Community controls",
+   "icon": "castle",
+   "what": "The cooperation and common action in traditional villages that policed behavior.",
+   "who": "Villagers.",
+   "why": "Village survival depended on cooperation.",
+   "outcome": "Limited premarital sex and illegitimacy.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "charivari",
+   "name": "Charivari",
+   "icon": "fire",
+   "what": "A noisy public shaming ritual for those who broke social norms.",
+   "who": "Villagers.",
+   "why": "To enforce community standards.",
+   "outcome": "Showed community control over marriage and behavior.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "illegitimacy",
+   "name": "Illegitimacy explosion",
+   "icon": "heart",
+   "what": "A big rise in births outside marriage in the later 1700s.",
+   "who": "Young single women, especially servants.",
+   "why": "Loosened community controls.",
+   "outcome": "More abandoned children.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "wetnursing",
+   "name": "Wet-nursing",
+   "icon": "heart",
+   "what": "Sending babies to paid nurses to be breast-fed.",
+   "who": "Urban working and wealthy women.",
+   "why": "Women needed to work or could not nurse.",
+   "outcome": "Higher infant mortality, criticized by Enlightenment thinkers.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "bloodsports",
+   "name": "Blood sports",
+   "icon": "swords",
+   "what": "Popular animal-fighting sports such as bullbaiting and cockfighting.",
+   "who": "The masses.",
+   "why": "Popular entertainment.",
+   "outcome": "Remained popular.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "carnival",
+   "name": "Carnival",
+   "icon": "star",
+   "what": "A time of reveling before Lent in Catholic Europe.",
+   "who": "Villagers and townspeople.",
+   "why": "Religious calendar; release.",
+   "outcome": "Social roles were reversed playfully.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "justprice",
+   "name": "Just price",
+   "icon": "coin",
+   "what": "The belief that prices should be fair to consumers and producers.",
+   "who": "Ordinary people and governments.",
+   "why": "Moral economy.",
+   "outcome": "Government should impose prices if needed.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "consumerrev",
+   "name": "Consumer revolution",
+   "icon": "coin",
+   "what": "A flood of consumer goods in cities from the mid-1700s.",
+   "who": "Urban buyers.",
+   "why": "Trade and rising demand.",
+   "outcome": "New ideas of individuality and fashion.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "pietism",
+   "name": "Pietism",
+   "icon": "cross",
+   "what": "A Protestant movement stressing warm emotional religion.",
+   "who": "German Protestants.",
+   "why": "Reaction to dry religion.",
+   "outcome": "Educational reforms in Prussia.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "methodists",
+   "name": "Methodists",
+   "icon": "cross",
+   "what": "Followers of John Wesley, named for their methodical devotion.",
+   "who": "Wesley and ordinary people.",
+   "why": "Wesley's conversion and rejection of predestination.",
+   "outcome": "Spread to the poor and workers.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "jansenism",
+   "name": "Jansenism",
+   "icon": "cross",
+   "what": "A strict Catholic sect originating in France.",
+   "who": "Judicial nobles and priests.",
+   "why": "Desire for deep piety.",
+   "outcome": "Spread in French elite.",
+   "whyItMatters": "Key term.",
+   "onFinal": false
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "topic": "mar",
+   "prompt": "What distinguished western European society from much of the world?",
+   "options": [
+    "Extended clans",
+    "Arranged polygamy",
+    "Early marriage",
+    "Late marriage and nuclear-family households"
+   ],
+   "answer": 3,
+   "explanation": "Women married late but had children quickly.",
+   "id": "c18q1"
+  },
+  {
+   "type": "mc",
+   "topic": "mar",
+   "prompt": "What were community controls?",
+   "options": [
+    "A guild",
+    "A tax",
+    "A law code",
+    "Village cooperation and common action that policed behavior"
+   ],
+   "answer": 3,
+   "explanation": "They limited premarital sex.",
+   "id": "c18q2"
+  },
+  {
+   "type": "mc",
+   "topic": "mar",
+   "prompt": "What was a charivari?",
+   "options": [
+    "A tax",
+    "A public shaming ritual for those who broke norms",
+    "A court",
+    "A dance"
+   ],
+   "answer": 1,
+   "explanation": "It enforced community standards.",
+   "id": "c18q3"
+  },
+  {
+   "type": "mc",
+   "topic": "mar",
+   "prompt": "What was the illegitimacy explosion?",
+   "options": [
+    "A rise in marriage",
+    "A fall in births",
+    "A plague",
+    "A big rise in births outside marriage in the later 1700s"
+   ],
+   "answer": 3,
+   "explanation": "Loosened controls allowed more choice.",
+   "id": "c18q4"
+  },
+  {
+   "type": "mc",
+   "topic": "chi",
+   "prompt": "What was wet-nursing?",
+   "options": [
+    "Midwifery",
+    "Hiring teachers",
+    "Sending infants to paid nurses",
+    "Using hospitals"
+   ],
+   "answer": 2,
+   "explanation": "Criticized by Enlightenment thinkers.",
+   "id": "c18q5"
+  },
+  {
+   "type": "mc",
+   "topic": "chi",
+   "prompt": "Which work on child rearing was influential in 1762?",
+   "options": [
+    "Rousseau's Emile",
+    "Candide",
+    "Smith's Wealth of Nations",
+    "Locke's Essay"
+   ],
+   "answer": 0,
+   "explanation": "It argued for developing children's natural qualities.",
+   "id": "c18q6"
+  },
+  {
+   "type": "mc",
+   "topic": "chi",
+   "prompt": "What were foundlings?",
+   "options": [
+    "Abandoned children",
+    "Orphans of war",
+    "Servants",
+    "Apprentices"
+   ],
+   "answer": 0,
+   "explanation": "Many were children of single women.",
+   "id": "c18q7"
+  },
+  {
+   "type": "mc",
+   "topic": "cul",
+   "prompt": "What was carnival?",
+   "options": [
+    "A war",
+    "A time of reveling in Catholic Europe with reversed roles",
+    "A trade fair",
+    "A church service"
+   ],
+   "answer": 1,
+   "explanation": "Peasants dressed as nobles.",
+   "id": "c18q8"
+  },
+  {
+   "type": "mc",
+   "topic": "cul",
+   "prompt": "Which were popular blood sports?",
+   "options": [
+    "Football",
+    "Chess",
+    "Tennis",
+    "Bullbaiting and cockfighting"
+   ],
+   "answer": 3,
+   "explanation": "They remained popular with the masses.",
+   "id": "c18q9"
+  },
+  {
+   "type": "mc",
+   "topic": "con",
+   "prompt": "What is a 'just price'?",
+   "options": [
+    "A fair price protecting consumers and producers, imposed by government if needed",
+    "A tax",
+    "A free-market price",
+    "The highest price"
+   ],
+   "answer": 0,
+   "explanation": "It reflected moral economy.",
+   "id": "c18q10"
+  },
+  {
+   "type": "mc",
+   "topic": "con",
+   "prompt": "What was the consumer revolution?",
+   "options": [
+    "A strike",
+    "A war",
+    "A flood of consumer goods in cities from the mid-1700s",
+    "A tax revolt"
+   ],
+   "answer": 2,
+   "explanation": "It encouraged individuality.",
+   "id": "c18q11"
+  },
+  {
+   "type": "mc",
+   "topic": "con",
+   "prompt": "Which food became an important new food for the poor?",
+   "options": [
+    "Pasta",
+    "Tea",
+    "Rice",
+    "The potato"
+   ],
+   "answer": 3,
+   "explanation": "It provided a good new food source.",
+   "id": "c18q12"
+  },
+  {
+   "type": "mc",
+   "topic": "rel",
+   "prompt": "What did Pietism emphasize?",
+   "options": [
+    "Predestination",
+    "Warm, emotional religion and the priesthood of all believers",
+    "Rationalism",
+    "Ritual"
+   ],
+   "answer": 1,
+   "explanation": "It began in Germany.",
+   "id": "c18q13"
+  },
+  {
+   "type": "mc",
+   "topic": "rel",
+   "prompt": "How did the Methodists get their name?",
+   "options": [
+    "From Methodius",
+    "From Methodist church",
+    "From a city",
+    "They were mocked for being methodical in devotion"
+   ],
+   "answer": 3,
+   "explanation": "John Wesley's Holy Club at Oxford.",
+   "id": "c18q14"
+  },
+  {
+   "type": "mc",
+   "topic": "rel",
+   "prompt": "What did Wesley reject?",
+   "options": [
+    "The Bible",
+    "Christianity",
+    "Calvinist predestination",
+    "The church"
+   ],
+   "answer": 2,
+   "explanation": "He offered salvation to all.",
+   "id": "c18q15"
+  },
+  {
+   "type": "mc",
+   "topic": "rel",
+   "prompt": "What was Jansenism?",
+   "options": [
+    "A political party",
+    "A Protestant sect",
+    "A strict Catholic sect from France",
+    "A pagan cult"
+   ],
+   "answer": 2,
+   "explanation": "It attracted judicial nobles.",
+   "id": "c18q16"
+  },
+  {
+   "type": "mc",
+   "topic": "med",
+   "prompt": "What was the greatest medical triumph of the 1700s?",
+   "options": [
+    "Anesthesia",
+    "Surgery",
+    "Inoculation against smallpox",
+    "Antibiotics"
+   ],
+   "answer": 2,
+   "explanation": "It spread from the Ottoman world.",
+   "id": "c18q17"
+  },
+  {
+   "type": "mc",
+   "topic": "med",
+   "prompt": "Who introduced smallpox inoculation to Britain from the Ottoman world?",
+   "options": [
+    "Madame du Coudray",
+    "Jenner",
+    "Florence Nightingale",
+    "Lady Mary Wortley Montagu"
+   ],
+   "answer": 3,
+   "explanation": "She learned of it while her husband was ambassador.",
+   "id": "c18q18"
+  },
+  {
+   "type": "mc",
+   "topic": "med",
+   "prompt": "Who trained thousands of French midwives?",
+   "options": [
+    "Curie",
+    "Montagu",
+    "Wesley",
+    "Madame du Coudray"
+   ],
+   "answer": 3,
+   "explanation": "She was a skilled midwife and surgeon's guild member.",
+   "id": "c18q19"
+  },
+  {
+   "type": "mc",
+   "topic": "med",
+   "prompt": "What did army surgeons do?",
+   "options": [
+    "Delivered babies",
+    "Amputated limbs to reduce death",
+    "Cured plague",
+    "Taught Latin"
+   ],
+   "answer": 1,
+   "explanation": "They had endless practice.",
+   "id": "c18q20"
+  },
+  {
+   "type": "match",
+   "topic": "con",
+   "prompt": "Match each term with its meaning:",
+   "pairs": [
+    [
+     "Just price",
+     "Fair price protecting both sides"
+    ],
+    [
+     "Consumer revolution",
+     "Flood of consumer goods"
+    ],
+    [
+     "Blood sports",
+     "Bullbaiting and cockfighting"
+    ],
+    [
+     "Carnival",
+     "Reveling with reversed roles"
+    ]
+   ],
+   "explanation": "Popular culture and consumption.",
+   "id": "c18q21"
+  },
+  {
+   "type": "match",
+   "topic": "rel",
+   "prompt": "Match each religious movement with its description:",
+   "pairs": [
+    [
+     "Pietism",
+     "Warm emotional Protestantism from Germany"
+    ],
+    [
+     "Methodists",
+     "Followers of John Wesley"
+    ],
+    [
+     "Jansenism",
+     "Strict French Catholic sect"
+    ],
+    [
+     "Faith healers",
+     "Exorcised evil spirits"
+    ]
+   ],
+   "explanation": "Religion in the 1700s.",
+   "id": "c18q22"
+  },
+  {
+   "type": "match",
+   "topic": "mar",
+   "prompt": "Match each term with its meaning:",
+   "pairs": [
+    [
+     "Charivari",
+     "Public shaming ritual"
+    ],
+    [
+     "Community controls",
+     "Village cooperation policing behavior"
+    ],
+    [
+     "Illegitimacy explosion",
+     "Rise in births outside marriage"
+    ],
+    [
+     "Wet-nursing",
+     "Paid breast-feeding for infants"
+    ]
+   ],
+   "explanation": "Family life in the 1700s.",
+   "id": "c18q23"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Why did poor couples find it hard to marry?",
+   "options": [
+    "Taxes",
+    "Priests banned it",
+    "War",
+    "Officials feared more paupers and abandoned children"
+   ],
+   "answer": 3,
+   "explanation": "They needed approval.",
+   "id": "c18q24"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What was the most common job for girls?",
+   "options": [
+    "Service in another family's household",
+    "Farming",
+    "Factory work",
+    "Teaching"
+   ],
+   "answer": 0,
+   "explanation": "Even middle-class families sent daughters.",
+   "id": "c18q25"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Which women's role eroded in the 1700s?",
+   "options": [
+    "Nuns",
+    "Midwives and healers",
+    "Teachers",
+    "Servants"
+   ],
+   "answer": 1,
+   "explanation": "Men gained training and guilds.",
+   "id": "c18q26"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did Enlightenment thinkers say about wet-nursing?",
+   "options": [
+    "It was required",
+    "It was ignored",
+    "It was good",
+    "It robbed society of reaching its potential"
+   ],
+   "answer": 3,
+   "explanation": "They criticized it.",
+   "id": "c18q27"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did peasants in Beauvais eat daily?",
+   "options": [
+    "Cake",
+    "Meat",
+    "About two pounds of bread",
+    "Rice"
+   ],
+   "answer": 2,
+   "explanation": "Bread washed down with water, wine or beer.",
+   "id": "c18q28"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did physicians' training cost mean?",
+   "options": [
+    "They were poor",
+    "They were women",
+    "They treated peasants",
+    "They came mostly from prosperous families"
+   ],
+   "answer": 3,
+   "explanation": "They treated mainly wealthy urban patients.",
+   "id": "c18q29"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "How risky was smallpox inoculation?",
+   "options": [
+    "None",
+    "Half",
+    "About one in fifty died",
+    "All"
+   ],
+   "answer": 2,
+   "explanation": "It was widely condemned at first.",
+   "id": "c18q30"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What distinguished the Pietist reforms in Prussia?",
+   "options": [
+    "Educational reforms",
+    "Military reforms",
+    "Trade",
+    "Taxes"
+   ],
+   "answer": 0,
+   "explanation": "Pietists were responsible for them.",
+   "id": "c18q31"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did literacy rising do?",
+   "options": [
+    "Banned books",
+    "Ended festivals",
+    "Closed schools",
+    "Spread new ideas to ordinary people"
+   ],
+   "answer": 3,
+   "explanation": "Even ordinary people assimilated some ideals.",
+   "id": "c18q32"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did charity schools in France teach?",
+   "options": [
+    "Science",
+    "Catechism, prayers, reading and writing",
+    "Trade",
+    "Latin"
+   ],
+   "answer": 1,
+   "explanation": "They began in the 1660s.",
+   "id": "c18q33"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did consumer goods help people express?",
+   "options": [
+    "Individuality and self-expression",
+    "Wealth only",
+    "Politics",
+    "Religion"
+   ],
+   "answer": 0,
+   "explanation": "Clothing was a chief indicator.",
+   "id": "c18q34"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did breast-feeding do for births?",
+   "options": [
+    "Delayed pregnancy by delaying ovulation",
+    "Ensured it",
+    "Prevented marriage",
+    "Had no effect"
+   ],
+   "answer": 0,
+   "explanation": "It wasn't foolproof.",
+   "id": "c18q35"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Which diet was less monotonous?",
+   "options": [
+    "Peasants",
+    "Nobles",
+    "Small traders and artisans in towns",
+    "Soldiers"
+   ],
+   "answer": 2,
+   "explanation": "Peasants ate mostly bread.",
+   "id": "c18q36"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did Wesley organize at Oxford?",
+   "options": [
+    "The Holy Club",
+    "A hospital",
+    "A school",
+    "A parliament"
+   ],
+   "answer": 0,
+   "explanation": "Members were called Methodists.",
+   "id": "c18q37"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What were traditional healers' beliefs about illness?",
+   "options": [
+    "Stars cause illness",
+    "Water causes illness",
+    "Evil spirits caused illness and had to be exorcised",
+    "Germs cause illness"
+   ],
+   "answer": 2,
+   "explanation": "Faith healers used exorcism.",
+   "id": "c18q38"
+  },
+  {
+   "type": "mc",
+   "topic": "cul",
+   "prompt": "Which activity was part of popular leisure in the 1700s?",
+   "options": [
+    "Only reading novels",
+    "Only hunting",
+    "Storytelling, fairs, festivals and sports",
+    "Only church services"
+   ],
+   "answer": 2,
+   "explanation": "Leisure was lively across classes.",
+   "id": "c18q39"
+  }
+ ]
+}

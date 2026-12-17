@@ -809,6 +809,56 @@
    "answer": 3,
    "explanation": "Noble rebellion and riots caused fear.",
    "id": "c15q40"
+  },
+  {
+   "type": "match",
+   "topic": "lou",
+   "prompt": "Match each French figure with his role:",
+   "pairs": [
+    [
+     "Richelieu",
+     "First minister under Louis XIII"
+    ],
+    [
+     "Mazarin",
+     "Chief minister during Louis XIV's childhood"
+    ],
+    [
+     "Colbert",
+     "Controller general applying mercantilism"
+    ],
+    [
+     "Louis XIV",
+     "Sun King who built Versailles"
+    ]
+   ],
+   "explanation": "Key figures in French absolutism.",
+   "id": "c15q41"
+  },
+  {
+   "type": "match",
+   "topic": "rus",
+   "prompt": "Match each ruler with his action:",
+   "pairs": [
+    [
+     "Ivan the Terrible",
+     "Created a service nobility"
+    ],
+    [
+     "Michael Romanov",
+     "First Romanov tsar"
+    ],
+    [
+     "Peter the Great",
+     "Built St. Petersburg"
+    ],
+    [
+     "Frederick William the Great Elector",
+     "Built a Prussian army"
+    ]
+   ],
+   "explanation": "Eastern absolutist rulers.",
+   "id": "c15q42"
   }
  ]
 }

@@ -1,0 +1,775 @@
+{
+ "title": "Reformations and Religious Wars",
+ "intro": "In 1517 a German monk named Martin Luther started a fight over [[indulgences|indulgences]] that split Western Christianity in two. The next 130 years brought new Protestant churches, a Catholic comeback, and some of the bloodiest wars in European history.",
+ "finalTopics": [
+  {
+   "id": "luther",
+   "name": "Luther, indulgences and the Ninety-five Theses",
+   "term": "indulgences"
+  },
+  {
+   "id": "spread",
+   "name": "How politics shaped the Reformation in Germany",
+   "term": "protestant"
+  },
+  {
+   "id": "calv",
+   "name": "Calvin, Geneva and predestination",
+   "term": "calvin"
+  },
+  {
+   "id": "eng",
+   "name": "The Reformation in England and the Armada",
+   "term": "armada"
+  },
+  {
+   "id": "cath",
+   "name": "The Catholic Reformation and the Jesuits",
+   "term": "jesuits"
+  },
+  {
+   "id": "fr",
+   "name": "The French wars of religion and the Edict of Nantes",
+   "term": "nantes"
+  },
+  {
+   "id": "dutch",
+   "name": "The Dutch Revolt and the Union of Utrecht",
+   "term": "utrecht"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Luther and the start of the Reformation",
+   "icon": "cross",
+   "text": "Before the Reformation, **anticlericalism** (resentment of the clergy's wealth and privilege) was common. The spark was the sale of [[indulgences|indulgences]]: papal certificates promising to reduce time in purgatory. Sellers used slogans like \"As soon as coin in coffer rings, the soul from purgatory springs.\" In **1517** Martin Luther, a professor, published his Ninety-five Theses attacking this practice. He argued that people are saved by **faith alone**, not by good works or buying indulgences, and that Scripture alone is the authority. Printing spread his ideas quickly. Luther was excommunicated and was called before the emperor at the Diet of Worms (1521).",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Politics and the spread of Protestantism",
+   "icon": "crown",
+   "text": "Two years after the Theses, **Charles V** (a nineteen-year-old Habsburg) became Holy Roman Emperor. He opposed Luther but was distracted by wars with France and the Ottoman Turks, and German princes protected Luther. Princes and city councils often decided religion for their territories. Charles called a Diet at Augsburg in 1530 to halt religious division. The [[protestant|Protestant]] label came from princes who \"protested\" attempts to stop reform. Ulrich Zwingli led reform in Zurich with the city council, saying Scripture is the sole basis of religious truth. [[anabaptists|Anabaptists]] insisted on adult baptism and separation of church from state and were persecuted.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "John Calvin and Geneva",
+   "icon": "bulb",
+   "text": "[[calvin|John Calvin]] was the most important second-generation reformer. His book The Institutes of the Christian Religion set out his ideas, and his Geneva became a model of strict moral discipline. His key teaching was [[predestination|predestination]]: God has decreed in advance who will be saved or damned. Calvinism spread to Scotland, France (the Huguenots), the Netherlands and England (the Puritans). It stressed intellectual seriousness and moral gravity.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "England: Henry VIII, Mary and Elizabeth",
+   "icon": "crown",
+   "text": "Henry VIII broke with Rome mainly because he wanted an annulment of his marriage to Catherine of Aragon (whose nephew was Emperor Charles V, so the pope wouldn't agree). Parliament made Henry head of the English church. Under his Catholic daughter Mary I (r. 1553-1558) hundreds of Protestants were executed, which turned the English against her. **Elizabeth I** chose a **middle course** between Catholic and Puritan extremes, creating the Anglican Church. Puritans wanted to \"purify\" it more. In 1588 Philip II's [[armada|Spanish Armada]], more than 130 ships, sailed to invade England and was defeated.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "The Catholic Reformation",
+   "icon": "swords",
+   "text": "The Catholic Church responded with the Catholic Reformation (also called the Counter-Reformation). The Council of Trent tackled abuses: bishops had to live in their dioceses, the sale of indulgences was forbidden, and doctrine was reaffirmed. The [[holyoffice|Holy Office]] (Inquisition) published the **Index of Prohibited Books**. The [[jesuits|Jesuits]], founded by Ignatius Loyola, were disciplined and flexible, becoming great teachers, missionaries and advisers to kings. New orders such as the Ursulines educated girls. Catholic reform also revived piety in places like Bohemia.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "Wars of religion in France",
+   "icon": "fire",
+   "text": "In France the Calvinists, called [[huguenots|Huguenots]], lived in cities like Paris, Lyon and Rouen. Religious wars shook France in the later 1500s, including the St. Bartholomew's Day Massacre. The moderate [[politiques|politiques]] put the unity of France above religion and favored accepting the Huguenots. In 1598 Henry IV issued the [[nantes|Edict of Nantes]], granting Huguenots toleration and ending the wars.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "The Dutch Revolt",
+   "icon": "castle",
+   "text": "Charles V had inherited the seventeen provinces of present-day Belgium and the Netherlands. His son Philip II, a strict Catholic, tried to impose Spanish rule and religious conformity; Calvinists rebelled and Philip sent 20,000 troops under the duke of Alva. The northern provinces formed the [[utrecht|Union of Utrecht]] (1579) and declared independence, forming the United Provinces of the Netherlands.",
+   "extra": false,
+   "images": []
+  },
+  {
+   "heading": "The witch hunts",
+   "icon": "skull",
+   "text": "Religious tension and fear of divine wrath helped fuel witch-hunts in the 1500s-1600s. The idea of a witch changed to someone who made a pact with the Devil, and ideas about women shaped who was accused. Cheap pamphlets spread stories. As science and reason advanced, many began to doubt witchcraft.",
+   "extra": false,
+   "images": []
+  }
+ ],
+ "terms": [
+  {
+   "id": "indulgences",
+   "name": "Indulgences",
+   "icon": "scroll",
+   "what": "Church certificates reducing punishment for sins, often sold for money.",
+   "who": "Popes, sellers like Tetzel, Luther as critic.",
+   "why": "Raising money; belief in purgatory.",
+   "outcome": "Luther's attack on them started the Reformation.",
+   "whyItMatters": "Starting point.",
+   "onFinal": true
+  },
+  {
+   "id": "protestant",
+   "name": "Protestant",
+   "icon": "cross",
+   "what": "Followers of reform movements that broke with Rome.",
+   "who": "Lutherans, Calvinists, Anglicans.",
+   "why": "Princes 'protested' attempts to halt reform.",
+   "outcome": "New churches.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "anabaptists",
+   "name": "Anabaptists",
+   "icon": "cross",
+   "what": "Radical Protestants who insisted on adult baptism.",
+   "who": "Persecuted by Catholics and Protestants.",
+   "why": "They wanted a church of believers separate from the state.",
+   "outcome": "Many migrated to tolerant lands.",
+   "whyItMatters": "Radical reformers.",
+   "onFinal": false
+  },
+  {
+   "id": "calvin",
+   "name": "John Calvin",
+   "icon": "book",
+   "what": "Second-generation reformer whose Geneva was a model Protestant city.",
+   "who": "Calvin.",
+   "why": "Wrote The Institutes of the Christian Religion.",
+   "outcome": "Calvinism spread widely.",
+   "whyItMatters": "Key figure.",
+   "onFinal": true
+  },
+  {
+   "id": "predestination",
+   "name": "Predestination",
+   "icon": "bulb",
+   "what": "The teaching that God decided in advance who will be saved or damned.",
+   "who": "Calvin.",
+   "why": "Stress on God's power.",
+   "outcome": "Shaped Calvinist moral seriousness.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "armada",
+   "name": "Spanish Armada",
+   "icon": "ship",
+   "what": "Philip II's 1588 fleet of 130+ ships sent against England.",
+   "who": "Philip II vs Elizabeth I.",
+   "why": "To restore Catholicism in England.",
+   "outcome": "Defeated, weakening Spain.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "holyoffice",
+   "name": "Holy Office",
+   "icon": "scroll",
+   "what": "The Inquisition, which published the Index of Prohibited Books.",
+   "who": "The Catholic Church.",
+   "why": "To fight heresy.",
+   "outcome": "Banned books even by humanists such as Erasmus.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "jesuits",
+   "name": "Jesuits",
+   "icon": "hat",
+   "what": "Catholic order founded by Ignatius Loyola.",
+   "who": "Jesuits.",
+   "why": "To renew Catholicism.",
+   "outcome": "Became teachers, missionaries and royal confessors.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "huguenots",
+   "name": "Huguenots",
+   "icon": "cross",
+   "what": "French Calvinists.",
+   "who": "Huguenots vs Catholics.",
+   "why": "Calvinist conversion in France.",
+   "outcome": "Fought religious wars; protected by the Edict of Nantes.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "politiques",
+   "name": "Politiques",
+   "icon": "scroll",
+   "what": "French moderates who put peace and unity above religion.",
+   "who": "Moderate Catholics.",
+   "why": "They wanted an end to civil war.",
+   "outcome": "Supported accepting Huguenots.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "nantes",
+   "name": "Edict of Nantes (1598)",
+   "icon": "scroll",
+   "what": "Henry IV's decree granting toleration to Huguenots.",
+   "who": "Henry IV.",
+   "why": "To end the wars of religion.",
+   "outcome": "Ended the wars for a time.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  },
+  {
+   "id": "utrecht",
+   "name": "Union of Utrecht (1579)",
+   "icon": "flag",
+   "what": "Alliance of northern Dutch provinces against Spain.",
+   "who": "The northern provinces and Philip II.",
+   "why": "Resistance to Spanish rule and Catholicism.",
+   "outcome": "Led to the independent United Provinces.",
+   "whyItMatters": "Key term.",
+   "onFinal": true
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "topic": "luther",
+   "prompt": "What practice did Luther first criticize openly?",
+   "options": [
+    "Priests marrying",
+    "Pilgrimages",
+    "The sale of indulgences",
+    "Latin Mass"
+   ],
+   "answer": 2,
+   "explanation": "Indulgences were sold widely in Germany.",
+   "id": "c13q1"
+  },
+  {
+   "type": "mc",
+   "topic": "luther",
+   "prompt": "What did indulgences promise?",
+   "options": [
+    "A place in government",
+    "Reduced time in purgatory",
+    "Free land",
+    "A pardon from the emperor"
+   ],
+   "answer": 1,
+   "explanation": "Sellers used slogans about coins and souls.",
+   "id": "c13q2"
+  },
+  {
+   "type": "mc",
+   "topic": "luther",
+   "prompt": "What year did Luther publish the Ninety-five Theses?",
+   "options": [
+    "1618",
+    "1555",
+    "1492",
+    "1517"
+   ],
+   "answer": 3,
+   "explanation": "It began the Reformation.",
+   "id": "c13q3"
+  },
+  {
+   "type": "mc",
+   "topic": "luther",
+   "prompt": "What is Luther's central teaching?",
+   "options": [
+    "Salvation by faith alone and Scripture alone",
+    "Salvation by indulgences",
+    "Salvation by works",
+    "Predestination"
+   ],
+   "answer": 0,
+   "explanation": "He rejected papal authority.",
+   "id": "c13q4"
+  },
+  {
+   "type": "mc",
+   "topic": "spread",
+   "prompt": "Why could Luther survive despite opposing the emperor?",
+   "options": [
+    "Charles V supported him",
+    "The pope protected him",
+    "He fled to England",
+    "German princes protected him and Charles V was distracted by wars"
+   ],
+   "answer": 3,
+   "explanation": "Charles V faced France and the Ottomans.",
+   "id": "c13q5"
+  },
+  {
+   "type": "mc",
+   "topic": "spread",
+   "prompt": "Who became Holy Roman Emperor in 1519?",
+   "options": [
+    "Ferdinand",
+    "Henry VIII",
+    "Philip II",
+    "Charles V"
+   ],
+   "answer": 3,
+   "explanation": "He was a nineteen-year-old Habsburg.",
+   "id": "c13q6"
+  },
+  {
+   "type": "mc",
+   "topic": "spread",
+   "prompt": "Who led Zurich's reform with the city council?",
+   "options": [
+    "Luther",
+    "Knox",
+    "Calvin",
+    "Ulrich Zwingli"
+   ],
+   "answer": 3,
+   "explanation": "He said Scripture is the sole basis of truth.",
+   "id": "c13q7"
+  },
+  {
+   "type": "mc",
+   "topic": "spread",
+   "prompt": "What did Anabaptists insist on?",
+   "options": [
+    "Indulgences",
+    "Adult baptism",
+    "Pope's authority",
+    "Infant baptism"
+   ],
+   "answer": 1,
+   "explanation": "They were persecuted.",
+   "id": "c13q8"
+  },
+  {
+   "type": "mc",
+   "topic": "calv",
+   "prompt": "What is predestination?",
+   "options": [
+    "Free will",
+    "Salvation by works",
+    "God decides in advance who is saved or damned",
+    "Salvation by faith"
+   ],
+   "answer": 2,
+   "explanation": "Calvin taught it.",
+   "id": "c13q9"
+  },
+  {
+   "type": "mc",
+   "topic": "calv",
+   "prompt": "Which book set out Calvin's ideas?",
+   "options": [
+    "Ninety-five Theses",
+    "The Institutes of the Christian Religion",
+    "Utopia",
+    "The Prince"
+   ],
+   "answer": 1,
+   "explanation": "He lived in Geneva.",
+   "id": "c13q10"
+  },
+  {
+   "type": "mc",
+   "topic": "calv",
+   "prompt": "Where did Calvinism spread?",
+   "options": [
+    "Spain",
+    "Scotland, France, the Netherlands and England",
+    "Russia",
+    "Italy"
+   ],
+   "answer": 1,
+   "explanation": "Huguenots and Puritans were Calvinists.",
+   "id": "c13q11"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "Why did Henry VIII break with Rome?",
+   "options": [
+    "He loved Luther",
+    "He was Calvinist",
+    "He wanted wealth only",
+    "He wanted an annulment from Catherine of Aragon"
+   ],
+   "answer": 3,
+   "explanation": "Charles V opposed it.",
+   "id": "c13q12"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "What middle path did Elizabeth I choose?",
+   "options": [
+    "Full Catholic",
+    "Between Catholic and Puritan extremes",
+    "No religion",
+    "Full Puritan"
+   ],
+   "answer": 1,
+   "explanation": "She created the Anglican Church.",
+   "id": "c13q13"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "What happened to the Spanish Armada in 1588?",
+   "options": [
+    "It was defeated",
+    "It sank Dutch ships",
+    "It conquered England",
+    "It reached Calais"
+   ],
+   "answer": 0,
+   "explanation": "More than 130 ships sailed.",
+   "id": "c13q14"
+  },
+  {
+   "type": "mc",
+   "topic": "eng",
+   "prompt": "Why was Mary I unpopular?",
+   "options": [
+    "She executed several hundred Protestants",
+    "She was Protestant",
+    "She was foreign",
+    "She was weak"
+   ],
+   "answer": 0,
+   "explanation": "Her husband Philip II was unpopular too.",
+   "id": "c13q15"
+  },
+  {
+   "type": "mc",
+   "topic": "cath",
+   "prompt": "What did the Index of Prohibited Books do?",
+   "options": [
+    "Listed popes",
+    "Listed saints",
+    "Listed forbidden reading including works by Erasmus",
+    "Listed heretics"
+   ],
+   "answer": 2,
+   "explanation": "The Holy Office published it.",
+   "id": "c13q16"
+  },
+  {
+   "type": "mc",
+   "topic": "cath",
+   "prompt": "Who were the Jesuits?",
+   "options": [
+    "A disciplined Catholic order of teachers and missionaries",
+    "A court",
+    "A Protestant group",
+    "A guild"
+   ],
+   "answer": 0,
+   "explanation": "They influenced kings as confessors.",
+   "id": "c13q17"
+  },
+  {
+   "type": "mc",
+   "topic": "cath",
+   "prompt": "What did the Council of Trent require of bishops?",
+   "options": [
+    "To reside in their own dioceses",
+    "To fight",
+    "To tax",
+    "To marry"
+   ],
+   "answer": 0,
+   "explanation": "It also ended the sale of indulgences.",
+   "id": "c13q18"
+  },
+  {
+   "type": "mc",
+   "topic": "fr",
+   "prompt": "Who were the Huguenots?",
+   "options": [
+    "Dutch rebels",
+    "French Calvinists",
+    "English Puritans",
+    "French Catholics"
+   ],
+   "answer": 1,
+   "explanation": "They lived in cities like Paris and Lyon.",
+   "id": "c13q19"
+  },
+  {
+   "type": "mc",
+   "topic": "fr",
+   "prompt": "Who were the politiques?",
+   "options": [
+    "Radical Catholics",
+    "Huguenots",
+    "Moderates who put French unity above religion",
+    "Jesuits"
+   ],
+   "answer": 2,
+   "explanation": "They favored accepting Huguenots.",
+   "id": "c13q20"
+  },
+  {
+   "type": "mc",
+   "topic": "fr",
+   "prompt": "What did the Edict of Nantes (1598) do?",
+   "options": [
+    "Created a republic",
+    "Granted toleration to Huguenots",
+    "Banned Huguenots",
+    "Started the wars"
+   ],
+   "answer": 1,
+   "explanation": "Henry IV issued it.",
+   "id": "c13q21"
+  },
+  {
+   "type": "mc",
+   "topic": "dutch",
+   "prompt": "Who sent 20,000 troops to the Low Countries under Alva?",
+   "options": [
+    "Philip II",
+    "Charles V",
+    "Henry IV",
+    "Elizabeth"
+   ],
+   "answer": 0,
+   "explanation": "He wanted to pacify the Calvinists.",
+   "id": "c13q22"
+  },
+  {
+   "type": "mc",
+   "topic": "dutch",
+   "prompt": "What was the Union of Utrecht (1579)?",
+   "options": [
+    "A treaty with Spain",
+    "A war",
+    "Alliance of northern provinces that led to Dutch independence",
+    "A church"
+   ],
+   "answer": 2,
+   "explanation": "It formed the United Provinces.",
+   "id": "c13q23"
+  },
+  {
+   "type": "mc",
+   "topic": "dutch",
+   "prompt": "Who inherited the seventeen provinces of the Netherlands?",
+   "options": [
+    "Philip II",
+    "Charles V",
+    "Henry VIII",
+    "Louis XIV"
+   ],
+   "answer": 1,
+   "explanation": "He passed them to his son.",
+   "id": "c13q24"
+  },
+  {
+   "type": "match",
+   "topic": "cath",
+   "prompt": "Match each Catholic Reformation item with its role:",
+   "pairs": [
+    [
+     "Jesuits",
+     "Teachers and missionaries"
+    ],
+    [
+     "Holy Office",
+     "Inquisition and Index of banned books"
+    ],
+    [
+     "Council of Trent",
+     "Reformed abuses"
+    ],
+    [
+     "Ursulines",
+     "Order that educated girls"
+    ]
+   ],
+   "explanation": "The Catholic Church reformed itself.",
+   "id": "c13q25"
+  },
+  {
+   "type": "match",
+   "topic": "fr",
+   "prompt": "Match each term with its meaning:",
+   "pairs": [
+    [
+     "Huguenots",
+     "French Calvinists"
+    ],
+    [
+     "Politiques",
+     "Moderates valuing unity"
+    ],
+    [
+     "Edict of Nantes",
+     "Toleration decree of 1598"
+    ],
+    [
+     "Union of Utrecht",
+     "Northern Dutch alliance"
+    ]
+   ],
+   "explanation": "Terms from religious wars.",
+   "id": "c13q26"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What does anticlericalism mean?",
+   "options": [
+    "Atheism",
+    "Support for clergy",
+    "Resentment of the clergy's wealth and privilege",
+    "Opposition to Protestants"
+   ],
+   "answer": 2,
+   "explanation": "It was common before the Reformation.",
+   "id": "c13q27"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Why were Protestant sects divided?",
+   "options": [
+    "Politics only",
+    "Language",
+    "Doctrinal differences among Calvinists, Lutherans and others",
+    "Geography"
+   ],
+   "answer": 2,
+   "explanation": "This helped Catholic revival.",
+   "id": "c13q28"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What changed about the idea of a witch?",
+   "options": [
+    "They became healers",
+    "They were ignored",
+    "They became saints",
+    "Witches were seen as making pacts with the Devil"
+   ],
+   "answer": 3,
+   "explanation": "Gender ideas shaped accusations.",
+   "id": "c13q29"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did Puritans want?",
+   "options": [
+    "To follow Luther",
+    "To purify the Church of England",
+    "To restore Catholicism",
+    "To abolish religion"
+   ],
+   "answer": 1,
+   "explanation": "They opposed Elizabeth's middle course.",
+   "id": "c13q30"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Who wrote against indulgences in 1517 and was excommunicated?",
+   "options": [
+    "Erasmus",
+    "Martin Luther",
+    "Calvin",
+    "Zwingli"
+   ],
+   "answer": 1,
+   "explanation": "He was a professor.",
+   "id": "c13q31"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "Which Spanish woman mystic and reformer represents Catholic revival?",
+   "options": [
+    "Joan of Arc",
+    "Elizabeth",
+    "Teresa of Avila",
+    "Mary"
+   ],
+   "answer": 2,
+   "explanation": "She reformed Carmelites.",
+   "id": "c13q32"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did cheap pamphlets do during witch trials?",
+   "options": [
+    "Defended witches",
+    "Spread stories about cases",
+    "Taught science",
+    "Banned trials"
+   ],
+   "answer": 1,
+   "explanation": "Printers wanted sales.",
+   "id": "c13q33"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did Catherine of Aragon's nephew do?",
+   "options": [
+    "He became pope",
+    "Charles V opposed Henry VIII's annulment",
+    "He supported it",
+    "He died"
+   ],
+   "answer": 1,
+   "explanation": "He feared the stigma for his cousin Mary.",
+   "id": "c13q34"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did the Reformation do to Christendom?",
+   "options": [
+    "Ended Christianity",
+    "Created Islam",
+    "Split Western Christianity",
+    "United it"
+   ],
+   "answer": 2,
+   "explanation": "Protestant and Catholic churches resulted.",
+   "id": "c13q35"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What caused religious wars?",
+   "options": [
+    "Food",
+    "Climate",
+    "Trade",
+    "Disputes between Catholic and Protestant rulers and subjects"
+   ],
+   "answer": 3,
+   "explanation": "Violence included riots and wars.",
+   "id": "c13q36"
+  },
+  {
+   "type": "mc",
+   "topic": "",
+   "prompt": "What did Calvinists think about images in churches?",
+   "options": [
+    "They loved them",
+    "They were gold",
+    "They were required",
+    "Pictures and statues were sacrilegious"
+   ],
+   "answer": 3,
+   "explanation": "They sometimes removed them.",
+   "id": "c13q37"
+  }
+ ]
+}
