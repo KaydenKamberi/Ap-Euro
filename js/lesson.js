@@ -34,6 +34,11 @@ var Lesson={
     var main=ch.sections.filter(function(s){return !s.extra}), extra=ch.sections.filter(function(s){return s.extra});
     var h='<div class="screen"><div class="lesson-head"><div class="chicon">'+Pixel.svg(meta.icon||'book',44)+'</div><div><div class="chnum">CHAPTER '+ch.id+(meta.priorityLabel?' · '+esc(meta.priorityLabel):'')+'</div><h1>'+esc(ch.title)+'</h1></div></div>';
     h+='<div class="row" style="margin:10px 0;align-items:center"><span class="pill y" id="termCounter"></span><span class="muted">Tap the <span class="term" style="color:#000">yellow words</span> to open a card.</span></div>';
+    h+='<div id="reader" class="reader idle"><button class="btn pink rd-start" type="button">🔊 Read to me</button>'+
+      '<label class="rd-cardsl"><input type="checkbox" class="rd-cards"> Read term cards aloud</label>'+
+      '<div class="rd-ctl"><button class="rbtn rd-prev" type="button" aria-label="Previous sentence">⏮</button><button class="rbtn rd-pp" type="button" aria-label="Pause">⏸</button><button class="rbtn rd-next" type="button" aria-label="Next sentence">⏭</button>'+
+      '<select class="rd-rate" aria-label="Reading speed"><option value="0.75">0.75x</option><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="1.75">1.75x</option><option value="2">2x</option></select>'+
+      '<button class="rbtn rd-x" type="button" aria-label="Stop reading">✖</button><span class="rd-stat muted"></span></div></div>';
     if(ch.intro) h+='<div class="readtext"><p>'+inline(ch.intro,termMap)+'</p></div>';
     if(ch.finalTopics.length){
       h+='<div class="finalbox"><h3>🎯 '+(meta.teacherList?'TEACHER SAID THESE ARE ON THE FINAL':'MAIN TOPICS: EXPECT THESE ON THE FINAL')+'</h3><ul>'+
@@ -47,8 +52,9 @@ var Lesson={
   bind:function(root,ch){
     var termMap={}; ch.terms.forEach(function(t){termMap[t.id]=t});
     var openC=null;
+    if(window.Speech) Speech.attach(root);
     function counter(){var el=root.querySelector('#termCounter'); if(el) el.textContent='🔎 Terms discovered: '+Store.termsSeen(ch.id)+' / '+ch.terms.length;}
-    function closeOpen(){if(!openC)return;var c=openC.card;c.classList.remove('open');openC.span.classList.remove('open');setTimeout(function(){c.remove()},330);openC=null;}
+    function closeOpen(){if(!openC)return;if(window.Speech)Speech.cancelCard();var c=openC.card;c.classList.remove('open');openC.span.classList.remove('open');setTimeout(function(){c.remove()},330);openC=null;}
     function openTerm(span){
       if(openC&&openC.span===span){closeOpen();return;}
       closeOpen();
@@ -58,13 +64,13 @@ var Lesson={
       block.insertAdjacentElement('afterend',c);
       requestAnimationFrame(function(){requestAnimationFrame(function(){c.classList.add('open')})});
       span.classList.add('open','seen'); openC={span:span,card:c};
-      Sound.tap(); if(Store.seeTerm(ch.id,t.id)) counter();
+      Sound.tap(); if(Store.seeTerm(ch.id,t.id)) counter(); if(window.Speech) Speech.card(Speech.cardText(t));
     }
     root.addEventListener('click',function(e){
       var tl=e.target.closest('.toplink');
       if(tl){var s=root.querySelector('.term[data-term="'+tl.getAttribute('data-term')+'"]'); if(s){var det=s.closest('details'); if(det) det.open=true; s.scrollIntoView({behavior:FX.reduced?'auto':'smooth',block:'center'}); setTimeout(function(){openTerm(s)},350);} return;}
       var sp=e.target.closest('.term'); if(sp&&root.contains(sp)&&sp.hasAttribute('data-term')){openTerm(sp);return;}
-      if(!e.target.closest('.termcard')) closeOpen();
+      if(!e.target.closest('.termcard,.reader')) closeOpen();
     });
     root.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('term')){e.preventDefault();openTerm(e.target);}});
     root.querySelectorAll('.term[data-term]').forEach(function(s){if((Store.get().termsSeen[ch.id]||[]).indexOf(s.getAttribute('data-term'))>=0)s.classList.add('seen')});
