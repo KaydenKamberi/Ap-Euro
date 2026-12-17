@@ -1,135 +1,245 @@
 from lib import *
+
 TITLE = "The Later Middle Ages (1300-1450)"
-INTRO = "The 1300s were rough: the climate got cold, a [[famine|Great Famine]] hit, the [[blackdeath|Black Death]] killed about a third of Europe, England and France fought the [[hyw|Hundred Years' War]], the church split in two, and peasants revolted. Out of the chaos came new ideas about government, religion and writing in everyday languages."
+INTRO = "The 1300s threw everything at Europe at once: famine, the Black Death, the Hundred Years' War, a church with two (then three) popes, and peasant revolts. Out of the chaos came higher wages, national feeling, and writing in everyday languages."
+
 SECTIONS = [
-S("Climate change and the Great Famine","fire","""
-From about 1000 to 1300 Europe was warmer than usual. Around 1300 the weather turned **colder and wetter**, a period called the "little ice age" (1300-1450). Storms ruined crops, and about one harvest in four was poor. In 1315-1322 northern Europe suffered the [[famine|Great Famine]]. Hungry people got sick more easily, farm output dropped, and prices rose. Villages were abandoned, and people turned on scapegoats, especially Jews and lepers, who were falsely accused of poisoning wells.
-
-Governments were useless. The sons of Philip the Fair of France condemned grain speculators and banned grain exports, with little effect. In England, [[edward2|Edward II]] (r. 1307-1327) also condemned speculators, but his price controls on livestock and ale failed. He tried to buy grain abroad, but little was available and what reached southern English ports was stolen by looters and sold on the black market. **The king's famine relief failed.**
+S("Climate change and Edward II's failed famine relief", "fire", """
+- About 1300 the weather turned **colder and wetter** (the "little ice age").
+- The [[famine|Great Famine]] (1315-1322) hit northern Europe: disease, abandoned villages, rising prices; **Jews and lepers** were scapegoated.
+- France: Philip the Fair's sons condemned speculators and **banned grain exports**, with little effect.
+- England: [[edward2|Edward II]] (r. 1307-1327) condemned speculators, set **price controls on livestock and ale**, and tried to **buy grain abroad**. Little came, and looters stole it. **His famine relief failed.**
+- Note: your PDF does **not** describe Edward II's conflict with the nobles (see BLOCKERS.md).
 """),
-S("Edward II and the English nobility (teacher's list)","crown","""
-**Heads up:** the 🎯 topic on your teacher's list is the conflict between Edward II and the English nobility. **Your Chapter 11 PDF does not describe that conflict.** The only thing it says about Edward II is that he reigned 1307-1327 and his famine relief (price controls, grain purchases) failed, as described above. Check your class notes or textbook index for the nobles' side of the story. (This gap is logged in BLOCKERS.md.)
-"""),
-S("The Black Death","skull","""
-The [[blackdeath|Black Death]] first reached Europe in **1347**, carried on Genoese ships. It was most likely the bubonic plague (spread by fleas on rats), though a few historians doubt it. It killed perhaps **one-third of Europe's people** (in England about 1.4 million of 4.2 million), and it came back again and again until about 1400. New year-round shipping (since about 1300) helped the rats and fleas travel. Medieval doctors had no real cure.
-
-**Consequences** (what the exam asks about):
-- **Labor shortage and better wages.** With so many dead, workers could demand higher wages. Surviving peasants and artisans enjoyed a higher standard of living and more mobility.
-- **Land and farming changed.** Less fertile land was abandoned and people shifted to specialized farming like sheep and wine grapes.
+S("The Black Death and its consequences", "skull", """
+- The [[blackdeath|Black Death]] arrived in **1347** on **Genoese ships**; most likely **bubonic plague** (fleas on rats). Killed about **one-third** of Europeans; returned until about 1400.
+- **Labor shortage, higher wages:** surviving workers could demand more; living standards and mobility rose.
+- **Land use:** poor land abandoned; shift to **sheep and wine grapes**.
 - **Inflation** from shortages of goods.
-- **Religion:** many became more pious and saw the plague as God's punishment; some joined [[flagellants|flagellants]], who whipped themselves in penance.
-- **Violence against Jews:** Jews were blamed for poisoning wells. Thousands were murdered, especially in France and Germany (in Strasbourg hundreds were burned alive).
-- **Culture:** an obsession with death, shown in the Dance of Death art and poems.
-- New universities after the plague tended to have national or local students instead of international ones.
+- **Religion:** more piety; [[flagellants|flagellants]] whipped themselves as penance.
+- **Violence against Jews**, accused of poisoning wells (Strasbourg: hundreds burned).
+- **Culture:** obsession with death (Dance of Death).
 """),
-S("The Statute of Laborers (1351)","scroll","""
-After the plague, England's population had dropped by about a third. Workers naturally demanded **higher wages**. In **1351** the English Parliament and King Edward III answered with the [[statute|Statute of Laborers]]: wages were to be set at **pre-plague levels** (those of 1346), and able-bodied men and women under sixty had to work for whoever asked them. In practice it froze wages and bound workers to their manors. It was a way for lords to fight back against workers' new bargaining power. It didn't work well and added to resentment that exploded in the English Peasants' Revolt (1381).
+S("The Statute of Laborers (1351)", "scroll", """
+- [[statute|Statute of Laborers]]: **Edward III** and Parliament froze wages at **pre-plague (1346) levels**.
+- Able-bodied people under sixty had to **work for whoever asked**; it tried to bind workers to manors.
+- Lords' answer to workers' new **bargaining power** after the plague.
+- It **failed** and fed the resentment behind the **Peasants' Revolt of 1381**.
 """),
-S("The Hundred Years' War: what started it","swords","""
-The [[hyw|Hundred Years' War]] (1337-1453) between England and France had several causes: disputes over land, a dispute over who should be king of France, and economic conflicts. Many centered on **Aquitaine**, a duchy in southern France that had belonged to the English crown since 1152.
-
-**The issue that started it:** the French king Charles IV died in 1328 with no son. The French nobles gave the crown to Philip VI of Valois (a nephew of Philip the Fair). But England's **Edward III** was the son of Charles IV's sister Isabella, so he also claimed the French throne. In 1329 Edward recognized Philip's lordship over Aquitaine, but in 1337 Philip **confiscated the duchy**, and Edward called that a gross violation of an old treaty and a cause for war, while claiming he was the rightful king of France. Many French nobles then switched sides to Edward, so the war became partly a French civil war (the dukes of Burgundy backed England). Scotland allied with France.
+S("The Hundred Years' War: what started it", "swords", """
+- The [[hyw|Hundred Years' War]] (1337-1453): England vs. France over land, the throne and trade.
+- **Aquitaine**, a duchy in southern France held by the English crown, was the sore spot.
+- **Succession:** Charles IV died (1328) with no son. French nobles chose **Philip VI of Valois**; England's **Edward III**, son of Charles's sister **Isabella**, also claimed the throne.
+- **The spark (1337):** Philip **confiscated Aquitaine**; Edward called it a cause for war and claimed the French crown.
+- Partly a French civil war: **Burgundy** backed England; **Scotland** allied with France.
 """),
-S("The course of the war","cannon","""
-Early on the English won big: at **Crecy (1346)** English longbowmen beat French knights, and again at Poitiers (1356). The war paused, then resumed in 1415 when Henry V invaded and won at **Agincourt**, again thanks to longbowmen. He reconquered Normandy, reached the walls of Paris by 1419, married the French king's daughter, and a treaty made him heir to the French throne. But Henry died in 1422, leaving a baby son.
-
-The English kept winning and besieged **Orleans**, the last major northern French city they didn't control. Then came the **turning point**: [[joan|Joan of Arc]]. She was an obscure peasant girl (born 1412) who said saints' voices told her to save France. Her vision and military leadership revived French spirits, the English siege of Orleans was lifted in 1429, and in July 1429 **Charles VII was crowned king at Reims**. Joan was later captured, tried by pro-English clergy, and burned in 1431. French confidence soared, and by 1453 only the port of Calais remained in English hands.
+S("The course of the war and the French turning point", "cannon", """
+- English **longbowmen** won at **Crecy (1346)**, Poitiers, and **Agincourt (1415, Henry V)**.
+- Henry V took Normandy and was made heir to France, but died in 1422.
+- The English besieged **Orleans**.
+- **Turning point:** [[joan|Joan of Arc]], a peasant girl guided by saints' voices, lifted the siege of **Orleans (1429)**; **Charles VII was crowned at Reims**.
+- Joan was captured and **burned (1431)** after a trial by pro-English clergy, but French confidence soared. By 1453 England held only **Calais**.
+- Results: **nationalism** in both countries; England's **Commons** grew as kings needed taxes (no tax without Parliament's consent, 1341). France got no single national assembly. Cannon made castles vulnerable.
 """),
-S("Results of the war","coin","""
-The war devastated France: farmland ruined, trade disrupted, peasants angry. England spent a huge sum and lost money overall. The war boosted **nationalism** in both countries. In England the king's need for money brought in knights and townspeople, who became the **Commons** in Parliament; a statute of 1341 said the king could not tax without Parliament's consent. France never developed a single national assembly. The war also sped up **artillery** and cannon, which made stone castles vulnerable.
+S("Avignon and the Great Schism", "cross", """
+- Under pressure from **Philip the Fair**, popes lived at **Avignon** (about 1309-1376): the [[babylon|Babylonian Captivity]]. Critics called them worldly and French-controlled.
+- After the return to Rome, **Urban VI**'s election (1378) was declared invalid; cardinals chose **Clement VII** at Avignon.
+- The [[schism|Great Schism]] (1378-1417): rival popes; states picked sides **by politics**, hurting the church's prestige.
 """),
-S("The church in trouble: Avignon and the Great Schism","cross","""
-Under pressure from the French king Philip the Fair, the pope moved permanently to Avignon, France (the "[[babylon|Babylonian Captivity]]", about 1309-1376). Critics said the popes were worldly and French-controlled. When the papacy returned to Rome, the election of Urban VI in 1378 went badly; the cardinals declared it invalid and elected Clement VII at Avignon. So began the [[schism|Great Schism]] (1378-1417), with two (later three) rival popes and countries choosing sides along political lines. This hurt the church's spiritual prestige.
+S("The conciliar movement", "scroll", """
+- [[conciliarists|Conciliarists]] (building on **Marsiglio of Padua** and **William of Occam**): a **general council representing all Christians** should reform the church and be **above the pope**.
+- **Council of Pisa (1409):** deposed both popes and elected a third; neither quit, so there were **three** popes.
+- **Council of Constance (1414-1418)**, pushed by Emperor **Sigismund**: goals were end heresy, end the schism, reform the church.
+- Results: **burned Jan Hus** (1415); deposed the rivals; elected **Martin V** (1417), **ending the schism**.
+- It **failed at reform**: Martin V dissolved the council. The need for reform helped set up the Reformation.
 """),
-S("The conciliar movement","scroll","""
-Thinkers such as William of Occam and Marsiglio of Padua argued the church should be governed by a general council rather than a supreme pope. The [[conciliarists|conciliarists]] believed that **councils representing all Christian people should reform the church and be superior to the pope**.
-
-In 1409 a council at **Pisa** deposed both popes and elected a new one, but the other two would not step down, creating **three** popes. Then the **Council of Constance** (1414-1418), pushed by Emperor Sigismund, had three goals: wipe out heresy, end the schism, and reform the church. It burned the reformer Jan Hus in 1415, deposed the rival popes, and elected Martin V in 1417, ending the schism. But it failed on **reform**, because Martin dissolved the council. The movement showed the church needed reform, which prepared for the Reformation.
+S("Reformers and peasant revolts", "fire", """
+- [[wyclif|John Wyclif]] (England): **Scripture alone**; church should give up property; English Bible; followers = **Lollards**.
+- **Jan Hus** (Bohemia) built on Wyclif, rejected papal authority; a Czech national symbol.
+- Revolts: **Flanders** (1320s); the French [[jacquerie|Jacquerie]] (1358).
+- **English Peasants' Revolt (1381):** sparked by a **new tax on all adult males**; rebels killed the archbishop of Canterbury. It failed, but serfdom faded and was gone in England by 1550.
 """),
-S("Reformers and lay piety","bulb","""
-John Wyclif in England said Scripture alone should be the standard and the church should lose its property. He translated the Bible into English. His followers were called Lollards. Jan Hus in Bohemia built on Wyclif, rejected papal authority and called for Czech Bibles; the Czechs saw him as a symbol of independence. Ordinary Christians also formed confraternities and followed mystics like Meister Eckhart.
+S("Vernacular literature: The Canterbury Tales", "quill", """
+- Writers turned from Latin to **vernacular** (everyday) languages.
+- **Dante**'s Divine Comedy: first major work in **Italian**.
+- [[canterbury|The Canterbury Tales]] (Chaucer): rhymed stories told by about **thirty pilgrims** of **different social ranks** traveling to **Thomas Becket's shrine**.
+- **Why it matters:** a rich **panorama of English social life** in the 1300s, and proof that **English** could be a great literary language.
+- **Christine de Pizan** defended women in her writing.
 """),
-S("Peasant revolts","fire","""
-Peasants had long carried the burden of the nobles and clergy. The first big rebellion was in **Flanders** in the 1320s. In 1358 the French peasants' [[jacquerie|Jacquerie]] erupted. In England, the **English Peasants' Revolt of 1381** was triggered by the reimposition of a tax on all adult males. Rebels attacked tax collectors, sacked manors, destroyed records and murdered nobles, including the archbishop of Canterbury. It did not bring equality, but serfdom kept declining and had disappeared in England by 1550.
-"""),
-S("Vernacular literature: Dante and Chaucer","quill","""
-Writers began using everyday languages instead of Latin. Dante's Divine Comedy (1310-1320) was the first major work in the Italian vernacular. [[canterbury|Geoffrey Chaucer's Canterbury Tales]] (1387-1400) is a collection of stories in rhymed verse told by about thirty pilgrims from different social backgrounds on a pilgrimage to the shrine of Saint Thomas Becket at Canterbury. **Why it matters:** it shows a rich panorama of English social life in the fourteenth century and proved English could be a great literary language. Christine de Pizan was an important woman writer defending women.
-"""),
-S("The Statute of Kilkenny (extra)","scroll","""
-In 1366 the English imposed the Statute of Kilkenny on Ireland to keep the English separate from the Irish: no marriages between English and Irish, English settlers had to use English language and names, and Irish people were barred from church offices.
-""", extra=True),
 ]
+
 TERMS = [
-T("famine","Great Famine (1315-1322)","A terrible famine in northern Europe after climate change.","Peasants and the poor; governments were helpless.","Colder, wetter weather ruined harvests.","Starvation, abandoned villages, scapegoating of Jews.","Sets the stage for the Black Death.","skull",False),
-T("edward2","Edward II","King of England (r. 1307-1327).","Edward II and his government.","Famine and price problems.","His price controls and famine relief failed. (His conflict with the nobles is NOT in the chapter PDF.)","Teacher listed the nobility conflict; PDF only covers famine failure.","crown",True),
-T("blackdeath","Black Death","Plague that first struck Europe in 1347 and killed perhaps one-third of the population.","Spread by fleas on rats, carried on Genoese ships.","Year-round shipping and weakened people.","Labor shortage and higher wages, religious fervor, persecution of Jews, new art and culture.","Know its consequences.","plague",True),
-T("flagellants","Flagellants","People who whipped themselves as penance for sins during the plague.","Religious groups traveling from town to town.","They believed God was punishing humanity.","Often became unruly mobs; encouraged violence against Jews.","Religious reaction to plague.","fire",False),
-T("statute","Statute of Laborers (1351)","English law freezing wages at pre-plague levels and forcing people to work.","Parliament and Edward III vs workers.","Labor shortage after the Black Death raised wages.","Aimed to bind workers to manors; failed and increased resentment.","Teacher's list.","scroll",True),
-T("hyw","Hundred Years' War","War between England and France (1337-1453).","Edward III, Henry V, Philip VI, Joan of Arc, Charles VII.","Disputes over Aquitaine, the French succession and economics.","England lost everything but Calais; nationalism rose.","Teacher's list.","swords",True),
-T("joan","Joan of Arc","A peasant girl whose leadership turned the war for the French.","Joan, Charles VII, the English.","She believed saints told her to save France.","Relieved Orleans in 1429; Charles VII crowned at Reims; she was burned in 1431.","The turning point for the French.","swords",True),
-T("babylon","Babylonian Captivity","The period when the popes lived at Avignon, France (about 1309-1376).","Popes under French influence; Philip the Fair.","Philip pressured Clement V to settle in Avignon.","Criticism of the church.","Church trouble.","cross",False),
-T("schism","Great Schism","Division of the church with rival popes (1378-1417).","Urban VI (Rome) and Clement VII (Avignon).","A disputed papal election.","Ended at the Council of Constance.","Context for the conciliar movement.","cross",False),
-T("conciliarists","Conciliarists","People who argued church councils should reform the church and be superior to the pope.","Occam, Marsiglio of Padua and later thinkers.","The Great Schism and papal failures.","Councils at Pisa and Constance; reform failed.","Teacher's list.","scroll",True),
-T("jacquerie","Jacquerie","1358 peasant uprising in France.","French peasants vs nobles.","War and heavy taxes.","Suppressed.","Peasant unrest.","fire",False),
-T("canterbury","The Canterbury Tales","Chaucer's collection of rhymed stories told by pilgrims (1387-1400).","Chaucer and about thirty pilgrims.","A pilgrimage to Becket's shrine.","Rich panorama of English social life; helped establish English as a literary language.","Teacher's list.","quill",True),
+T("famine","Great Famine (1315-1322)","Northern European famine.","Peasants and the poor.","Colder, wetter weather ruined harvests.","Disease, abandoned villages, scapegoating of Jews and lepers.","Came before, not after, the plague.","skull",False),
+T("edward2","Edward II","King of England (r. 1307-1327).","Edward II.","The Great Famine.","Price controls on livestock and ale and grain purchases abroad failed.","PDF covers only his failed famine relief, not the nobles.","crown",True),
+T("blackdeath","Black Death","Plague from 1347 that killed about a third of Europe.","Fleas on rats; Genoese ships.","Year-round shipping; weakened people.","Labor shortage, higher wages, piety, attacks on Jews, death-themed art.","Consequences are the test focus.","skull",True),
+T("flagellants","Flagellants","Groups who whipped themselves in penance.","Lay religious groups.","Saw the plague as God's punishment.","Often stirred violence against Jews.","Religious reaction to the plague.","fire",True),
+T("statute","Statute of Laborers (1351)","English law freezing wages at pre-plague levels.","Edward III and Parliament vs. workers.","Plague labor shortage raised wages.","Failed; fed the 1381 Peasants' Revolt.","Lords fighting workers' bargaining power.","scroll",True),
+T("hyw","Hundred Years' War","England vs. France, 1337-1453.","Edward III, Philip VI, Henry V, Joan of Arc, Charles VII.","Aquitaine and the French succession.","England kept only Calais; nationalism grew.","Spark: Philip VI took Aquitaine; Edward claimed the crown.","swords",True),
+T("joan","Joan of Arc","Peasant girl who led French forces.","Joan, Charles VII.","Said saints' voices told her to save France.","Lifted the siege of Orleans (1429); Charles crowned at Reims; burned 1431.","The French turning point.","swords",True),
+T("babylon","Babylonian Captivity","Popes living at Avignon (about 1309-1376).","Popes under French pressure.","Philip the Fair's power.","Popes seen as worldly and French.","Avignon came before the schism.","cross",False),
+T("schism","Great Schism","Rival popes, 1378-1417.","Urban VI (Rome), Clement VII (Avignon).","Disputed election of 1378.","Ended at Constance with Martin V.","States chose popes by politics.","cross",True),
+T("conciliarists","Conciliarists","Believed councils should be above the pope.","Built on Marsiglio and Occam.","The schism and papal failures.","Pisa (three popes); Constance ended schism but not abuses.","Ended the schism, failed at reform.","scroll",True),
+T("wyclif","John Wyclif","English reformer.","Followers called Lollards.","Saw church wealth and corruption.","Scripture alone; English Bible.","Inspired Hus.","book",False),
+T("jacquerie","Jacquerie","1358 French peasant revolt.","French peasants vs. nobles.","War and taxes.","Crushed.","French, not English (1381).","fire",False),
+T("canterbury","The Canterbury Tales","Chaucer's rhymed pilgrim stories.","About thirty pilgrims of different ranks.","Pilgrimage to Becket's shrine.","Panorama of English society; English as a literary language.","Vernacular English, not Latin or Italian.","quill",True),
 ]
-FT_ = [
+
+FINAL_TOPICS = [
 FT("bd","Consequences of the Black Death","blackdeath"),
-FT("e2","Conflict between Edward II and the English nobility (PDF covers only his failed famine relief)","edward2"),
+FT("e2","Edward II (PDF covers only his failed famine relief)","edward2"),
 FT("hywStart","The issue that started the Hundred Years' War","hyw"),
 FT("turn","The turning point of the Hundred Years' War for the French","joan"),
 FT("stat","The English Statute of Laborers (1351)","statute"),
 FT("conc","The conciliar movement","conciliarists"),
 FT("ct","The importance of The Canterbury Tales","canterbury"),
 ]
+
 QUESTIONS = [
-Q("bd","Which was a major economic consequence of the Black Death?","Labor shortages that let workers demand higher wages","A flood of cheap labor","A drop in grain prices forever","The end of trade","The high death toll meant workers had more bargaining power."),
-Q("bd","How did the Black Death affect the standard of living of surviving workers?","It rose for many survivors","It fell for everyone","It did not change","It disappeared","The broad mass of survivors enjoyed a higher standard of living."),
-Q("bd","What happened to farming after the Black Death?","Less fertile land was abandoned and people turned to specialized farming like sheep and wine grapes","All land was planted with wheat","Farming ended","Peasants fled to colonies","The long-run result was a better use of land."),
-Q("bd","Who was blamed for the plague, leading to killings across Europe?","Jews, accused of poisoning wells","The pope","The nobles","The merchants","Thousands of Jews were murdered, especially in France and Germany."),
-Q("bd","What did flagellants do?","Whipped themselves as penance for sins","Treated the sick","Burned plague victims","Fled to the countryside","They believed the plague was God's punishment."),
-M("bd","Match each effect with its description:",[("Labor shortage","Workers could demand higher wages"),("Religious reaction","Flagellants and increased piety"),("Persecution","Jews blamed for the plague"),("Culture","Dance of Death art and poems")],"The Black Death changed economy, religion and culture."),
-Q("bd","How was the Black Death carried to Europe?","On Genoese ships, with rats and fleas","By soldiers","By pilgrims on foot","By the Mongols' horses","It first emerged in western Europe in 1347."),
-Q("e2","In which years did Edward II rule England?","1307-1327","1327-1377","1272-1307","1399-1413","The chapter lists his reign as 1307-1327."),
-Q("e2","What was the result of Edward II's attempt to set price controls on livestock and ale?","They proved futile","They ended the famine","They made him popular","They lowered taxes","His price controls failed."),
-Q("e2","What happened when Edward II tried to buy grain abroad during the famine?","Little was available, and what arrived was stolen and sold on the black market","He bought plenty and ended the famine","It was captured by the French","It rotted","The king's efforts at famine relief failed."),
-Q("hywStart","What was a central cause of the Hundred Years' War?","A dispute over the French crown and Aquitaine","Control of Spain","The Black Death","Religious wars","Edward III claimed the French throne as son of Isabella, sister of Charles IV."),
-Q("hywStart","Who was the French king chosen by nobles in 1328 after Charles IV died without a son?","Philip VI of Valois","Edward III","Philip the Fair","Charles VII","He was a nephew of Philip the Fair."),
-Q("hywStart","What did Philip VI do in 1337 that Edward III called a cause for war?","Confiscated the duchy of Aquitaine","Invaded England","Allied with Scotland","Burned London","Edward saw it as violating the treaty of 1259."),
-Q("hywStart","Through whom did Edward III claim the French throne?","His mother Isabella, sister of Charles IV","His wife","His father Edward II","His grandmother","He argued he was the eldest male descendant of Philip the Fair."),
-Q("turn","Which person is seen as the turning point of the war for the French?","Joan of Arc","Henry V","Philip VI","Edward III","Her leadership revived French fortunes."),
-Q("turn","Which city did Joan of Arc help relieve from an English siege?","Orleans","Paris","Calais","Bordeaux","It was the only major northern city not under English control."),
-Q("turn","Where was Charles VII crowned king in July 1429?","Reims","Paris","Orleans","London","Two months after the end of the siege of Orleans."),
-Q("turn","What happened to Joan of Arc?","She was tried by pro-English clergy and executed in 1431","She became queen","She retired","She was exiled","A later trial in 1456 re-examined her case."),
-M("turn","Match each Hundred Years' War event with its meaning:",[("Crecy (1346)","English longbowmen beat French knights"),("Agincourt (1415)","Henry V's victory"),("Orleans (1429)","Joan of Arc revived French fortunes"),("1453","Only Calais remained English")],"The war shifted from English victories to French recovery."),
-Q("stat","What did the Statute of Laborers (1351) order?","Wages be set at pre-plague levels and people be forced to work","Wages doubled","Serfs freed","Taxes cut","Parliament and Edward III passed it."),
-Q("stat","Why was the Statute of Laborers passed?","Workers demanded higher wages after the plague killed a third of the population","Wages were too low","A rebellion","The king needed money","It tried to freeze wages and bind workers to manors."),
-Q("stat","What was the effect of the Statute of Laborers?","It did not stop wage demands and increased social resentment","It solved the labor shortage","It freed peasants","It ended serfdom","It contributed to tensions leading to unrest like the 1381 revolt."),
-Q("stat","Which king passed the Statute of Laborers?","Edward III","Edward II","Richard II","Henry V","He ruled during the plague years."),
-Q("conc","What did conciliarists believe?","Church councils representing all Christians should reform the church and be above the pope","The pope is infallible","The king should rule the church","Bishops should be elected by priests","Occam and Marsiglio inspired them."),
-Q("conc","What was the Council of Constance's outcome?","It ended the schism and burned Jan Hus but did not reform the church","It reformed everything","It created a third pope","It crowned an emperor","It elected Martin V in 1417."),
-Q("conc","What did the Council of Pisa (1409) accomplish?","It deposed both popes and elected another, creating three popes","It ended the schism","It condemned Hus","It crowned a king","Neither of the old popes resigned."),
-Q("conc","Who pressured for the Council of Constance?","The German emperor Sigismund","Philip the Fair","Edward III","Urban VI","It met 1414-1418."),
-Q("ct","What is The Canterbury Tales?","A collection of stories told by pilgrims in rhymed verse","A book of laws","A history of England","A play","It was written by Geoffrey Chaucer."),
-Q("ct","Why is The Canterbury Tales important?","It shows a rich picture of English social life and helped establish English as a literary language","It is a legal code","It was the first book printed","It was in Latin","It depicts the interests and behavior of all types of people."),
-Q("ct","What was the destination of the pilgrims in the Tales?","The shrine of Saint Thomas Becket at Canterbury","Rome","Jerusalem","Paris","About thirty pilgrims of varied backgrounds tell tales."),
-Q("ct","Which other work shows the rise of vernacular literature?","Dante's Divine Comedy","Beowulf","The Iliad","Utopia","It was the first major work in the Italian vernacular."),
-Q("","What caused the Great Famine of 1315-1322?","Colder, wetter weather ruining crops","War only","The plague","Locusts","The 'little ice age' began around 1300."),
-Q("","What was the Babylonian Captivity of the church?","Popes living at Avignon, France","The Jews' exile","The Crusades","The Great Schism","Philip pressured the pope to settle there."),
-Q("","What began in 1378?","The Great Schism","The Black Death","The Peasants' Revolt","The Hundred Years' War","Two popes were elected."),
-Q("","Who was burned at the stake in 1415 at Constance?","Jan Hus","Wyclif","Occam","Marsiglio","He became a symbol of Czech independence."),
-Q("","Who produced the first English translation of the Bible?","John Wyclif","Chaucer","Hus","Occam","His followers were called Lollards."),
-Q("","What triggered the English Peasants' Revolt of 1381?","Reimposition of a tax on all adult males","The plague","A bad harvest","The Statute of Laborers only","Rebels attacked tax collectors."),
-Q("","What was the Jacquerie?","A 1358 peasant uprising in France","A battle","A treaty","A tax","Named after the mythical Jacques Bonhomme."),
-Q("","What was the English parliamentary statute of 1341 about?","It required parliamentary approval of most new taxes","It ended the war","It freed serfs","It created a navy","Edward III acknowledged he could not tax without Parliament."),
-Q("","What weapon helped the English win at Crecy and Agincourt?","The longbow","The cannon","The crossbow","The lance","English archers beat French knights."),
-Q("","What did the Statute of Kilkenny do?","Tried to keep the English and Irish separate in Ireland","Ended the Hundred Years' War","Gave Ireland a parliament","Freed serfs","It forbade marriages between English and Irish."),
-Q("","Which woman wrote in defense of women and advised artisans' wives?","Christine de Pizan","Joan of Arc","Eleanor","Isabella","She was widowed young and wrote for the French court."),
-Q("","What happened to serfdom in England after the revolts?","It continued to decline and disappeared by 1550","It grew","It ended in 1381","It was abolished by the pope","The revolt did not bring equality."),
-Q("","What technological change did the Hundred Years' War speed up?","Artillery and cannon","The printing press","The compass","Windmills","Cannon made stone castles vulnerable."),
+# Black Death
+Q("bd","Which was an economic consequence of the Black Death?",
+ "A labor shortage that let workers demand higher wages","A labor surplus that pushed wages to new lows in the towns","A collapse of prices as goods piled up unsold","A rapid return of peasants to serfdom",
+ "Fewer workers meant more bargaining power; prices actually rose (inflation)."),
+Q("bd","How did farming change after the Black Death?",
+ "Poor land was abandoned and farmers shifted to sheep and grapes","Farmers cleared new marginal land to grow much more grain for towns","Lords replaced wine and wool with wheat for bread","Peasants were forced off sheep farms to grow grain",
+ "Specialized farming replaced grain on poor land."),
+Q("bd","Why did prices rise after the plague?",
+ "Shortages of goods caused inflation","The Statute of Laborers raised prices","Kings debased coins to fight the war","Grain exports were banned in England",
+ "Shortages drove inflation."),
+Q("bd","How did flagellants respond to the plague?",
+ "They whipped themselves as penance for sin","They blamed the pope and demanded a church council","They fled to monasteries to care for the sick","They attacked lords who raised rents",
+ "Flagellants often stirred violence against Jews."),
+Q("bd","Why were Jews attacked during the Black Death?",
+ "They were falsely accused of poisoning wells","They were blamed for raising grain prices during famine","They refused to pay the new poll tax","They supported the Avignon popes",
+ "Thousands were murdered, as in Strasbourg."),
+Q("bd","How did the Black Death most likely reach Europe in 1347?",
+ "On Genoese ships, with fleas on rats","On Venetian ships, with infected cattle","With English armies returning from Crecy","With pilgrims returning from Canterbury",
+ "Year-round shipping helped spread it."),
+Q("bd","Which cultural effect followed the Black Death?",
+ "An obsession with death, as in the Dance of Death","A turn to cheerful classical themes in art and poetry","A ban on religious art","A decline in pilgrimages to shrines",
+ "Death imagery spread in art and poetry."),
+M("bd","Match each Black Death consequence to its category:",
+ [("Higher wages","Labor"),("Sheep and wine grapes","Land use"),("Flagellants","Religion"),("Dance of Death","Culture")],
+ "Know consequences by category."),
+Q("bd","About what share of Europe's population died in the Black Death?",
+ "About one-third","About one-tenth","About two-thirds","About one-half in England only",
+ "Roughly a third."),
+# Edward II
+Q("e2","How did Edward II respond to the Great Famine?",
+ "Price controls on livestock and ale, and buying grain abroad","A ban on grain exports and a heavy new tax on grain speculators","Freezing wages at pre-famine levels","Opening royal storehouses to the poor",
+ "Banning exports was France's response; wage freezes were the 1351 Statute."),
+Q("e2","What was the result of Edward II's famine relief?",
+ "It failed; little grain came and looters stole what did","It worked and ended the famine in England within a year","It caused a war with France over grain","It led to the Statute of Laborers",
+ "His relief efforts failed."),
+Q("e2","Which statement about Edward II and Edward III is accurate?",
+ "Edward II: famine relief; Edward III: Statute of Laborers","Edward II issued the Statute of Laborers; Edward III fought the famine","Edward II started the Hundred Years' War; Edward III fought the famine","Edward II won at Crecy; Edward III lost Aquitaine",
+ "Edward II reigned 1307-1327; Edward III began the war and the 1351 statute."),
+Q("e2","When did Edward II reign?",
+ "1307-1327","1327-1377","1337-1453, during the war","1347-1351",
+ "1337-1453 is the war; 1327-1377 is roughly Edward III."),
+# HYW start
+Q("hywStart","What issue directly started the Hundred Years' War in 1337?",
+ "Philip VI seized Aquitaine; Edward III claimed France's throne","Edward III invaded Normandy, and Philip VI claimed the English throne","Philip VI allied with Burgundy, and Edward III took Calais","Charles IV left France to Edward III, and Philip VI refused",
+ "The duchy and the succession were linked."),
+Q("hywStart","What was Edward III's claim to the French throne?",
+ "His mother Isabella was the sister of Charles IV","His father had been crowned at Reims","He was the nephew of Philip the Fair through his father","He had married the daughter of Charles IV",
+ "Philip VI was Philip the Fair's nephew."),
+Q("hywStart","Why was Aquitaine a source of conflict?",
+ "It was a duchy in France held by the English crown","It was an English county claimed by France","It was a Burgundian duchy that had allied itself with England","It was a papal territory near Avignon",
+ "English kings held it as vassals of the French king."),
+Q("hywStart","Who did the French nobles choose as king in 1328?",
+ "Philip VI of Valois","Edward III of England","Charles VII","Henry V",
+ "Charles IV died without a son."),
+Q("hywStart","Why was the Hundred Years' War partly a French civil war?",
+ "Many French nobles, including Burgundy, backed England","Scotland invaded France on England's side","Normandy's nobles declared independence from both kings","The pope backed England against France",
+ "Scotland allied with France."),
+M("hywStart","Match each figure to his role in the war's origins:",
+ [("Charles IV","Died in 1328 with no son"),("Philip VI","Chosen king; seized Aquitaine"),("Edward III","Claimed the French crown"),("Isabella","Linked Edward to the French throne")],
+ "The succession puzzle."),
+# turning point
+Q("turn","What was the turning point of the war for the French?",
+ "Joan of Arc lifting the siege of Orleans","The French victory at Crecy","Henry V's death at Agincourt","The capture of Calais by Charles VII's army",
+ "Crecy and Agincourt were English victories; Calais stayed English."),
+Q("turn","What happened soon after the siege of Orleans was lifted?",
+ "Charles VII was crowned at Reims","Henry V was crowned king of France","Joan was burned at Rouen","England gave up Aquitaine by treaty",
+ "Joan was burned later, in 1431."),
+Q("turn","Why had the English won at Crecy and Agincourt?",
+ "Their longbowmen beat French knights","Their cannon broke French castles","Burgundy's army attacked the French rear","Joan of Arc had been captured",
+ "Longbows won those battles."),
+Q("turn","What happened to Joan of Arc?",
+ "She was tried by pro-English clergy and burned","She was crowned queen at Reims","She died at the Battle of Orleans","She was pardoned by the English and retired to a convent",
+ "Burned in 1431."),
+Q("turn","By 1453, what did England still hold in France?",
+ "Only Calais","Only Aquitaine","Normandy and Calais","Paris and Orleans",
+ "Everything else was lost."),
+Q("turn","How did the war affect England's Parliament?",
+ "Kings needing taxes strengthened the Commons","Kings abolished Parliament to raise money","Parliament lost its old power to approve new taxes","The nobility replaced the Commons",
+ "A 1341 statute required Parliament's consent for taxes."),
+M("turn","Match each battle or event to its result:",
+ [("Crecy","English longbow victory"),("Agincourt","Henry V's victory"),("Orleans","Siege lifted by Joan"),("Reims","Charles VII crowned")],
+ "Early English wins, then the French turn."),
+# statute
+Q("stat","What did the Statute of Laborers (1351) do?",
+ "Froze wages at pre-plague levels and required people to work","Raised wages to match post-plague prices and rents","Freed serfs who had survived the plague","Banned grain exports during the famine",
+ "It tried to undo workers' new bargaining power."),
+Q("stat","Why did Parliament pass the Statute of Laborers?",
+ "The plague's labor shortage was pushing wages up","The Great Famine had driven wages down","Peasants had stopped paying the poll tax","War with France had emptied the royal treasury",
+ "Lords wanted to stop rising wages."),
+Q("stat","What was the long-term result of the Statute of Laborers?",
+ "It failed and fed resentment behind the 1381 revolt","It succeeded in keeping wages low for more than a century","It ended serfdom in England by 1400","It led directly to the Jacquerie",
+ "The Jacquerie was French (1358)."),
+Q("stat","Which king issued the Statute of Laborers with Parliament?",
+ "Edward III","Edward II","Henry V","Philip VI of Valois",
+ "Edward II reigned before the plague."),
+Q("stat","What set off the English Peasants' Revolt of 1381?",
+ "A new tax on all adult males","A wage increase demanded by laborers","The burning of Jan Hus","The loss of Calais",
+ "Rebels also killed the archbishop of Canterbury."),
+# conciliar
+Q("conc","What did conciliarists believe?",
+ "A general council representing all Christians stood above the pope","The pope stood above councils and kings alike","Kings should choose popes in national councils","Scripture alone, not councils or popes, held final authority",
+ "The last option is Wyclif's view."),
+Q("conc","What was the result of the Council of Pisa (1409)?",
+ "Three rival popes instead of two","The end of the Great Schism under one pope","The burning of Jan Hus","The election of Martin V",
+ "Neither deposed pope stepped down."),
+Q("conc","What did the Council of Constance achieve?",
+ "It ended the schism but failed to reform the church","It reformed the church's abuses but failed to end the schism","It ended the schism and reformed the church","It failed to end the schism or reform the church",
+ "Martin V was elected (1417), then dissolved the council."),
+Q("conc","Which emperor pushed for the Council of Constance?",
+ "Sigismund","Charles V","Frederick II","Charles IV",
+ "Sigismund pressed for the council."),
+Q("conc","How did the Council of Constance deal with Jan Hus?",
+ "It burned him as a heretic","It made him a cardinal","It banished him to Avignon for life","It adopted his reforms",
+ "Ending heresy was one of its goals."),
+Q("conc","Which earlier thinkers inspired the conciliarists?",
+ "Marsiglio of Padua and William of Occam","John Wyclif and Jan Hus","Dante and Chaucer","Philip the Fair and Pope Clement VII of Avignon",
+ "They argued councils should govern the church."),
+M("conc","Match each church event to its outcome:",
+ [("Babylonian Captivity","Popes at Avignon"),("Great Schism","Rival popes in Rome and Avignon"),("Council of Pisa","Three popes"),("Council of Constance","Martin V ends the schism")],
+ "Four steps, easy to blur."),
+Q("conc","Why did the conciliar movement fail at reform?",
+ "Martin V dissolved the council","The emperor withdrew his support","The council elected two popes","Hus's followers seized the council",
+ "Once restored, the papacy resisted council control."),
+Q("","How did states choose sides during the Great Schism?",
+ "Mostly along political lines","Mostly by the popes' nationality","By a vote of all bishops","By order of the emperor",
+ "This hurt the church's spiritual prestige."),
+# Canterbury
+Q("ct","Why is The Canterbury Tales historically important?",
+ "It shows English social life and proved English could be literary","It was the first major work in Italian vernacular","It attacked the Avignon popes and called for a general church council","It recorded the Black Death's death toll in England",
+ "Dante wrote the first major Italian work."),
+Q("ct","Who tells the stories in The Canterbury Tales?",
+ "About thirty pilgrims of different social ranks","About thirty nobles gathered at the royal court in London","Monks copying stories in a monastery","Soldiers returning from Agincourt",
+ "The range of ranks is why it shows English society."),
+Q("ct","Where are Chaucer's pilgrims traveling?",
+ "To Thomas Becket's shrine","To the pope at Avignon","To the Council of Constance","To the battlefield at Crecy",
+ "Becket's shrine at Canterbury."),
+M("ct","Match each writer to the work or role:",
+ [("Chaucer","The Canterbury Tales"),("Dante","The Divine Comedy"),("Christine de Pizan","Defended women"),("John Wyclif","English Bible")],
+ "Vernacular writers of the era."),
+Q("ct","What links Dante and Chaucer?",
+ "Both wrote major works in vernacular languages","Both wrote in Latin for church scholars and universities","Both attacked the conciliar movement","Both served as advisers to Edward III",
+ "Italian and English vernaculars."),
+Q("","What did John Wyclif teach?",
+ "Scripture alone is the standard, and the church should give up property","Councils representing all Christians should rule the church above the pope","The pope should return from Avignon to Rome","Peasants should refuse the poll tax",
+ "His followers were the Lollards."),
 ]
-QUESTIONS += [
-M("","Match each late-medieval crisis with its description:",[("Great Famine","1315-1322 famine after climate change"),("Black Death","Plague that arrived in 1347"),("Great Schism","Rival popes from 1378 to 1417"),("English Peasants' Revolt","1381 uprising over a tax")],"The 1300s were a century of crises."),
-Q("","What event in 1347 changed Europe forever?","The arrival of the Black Death","The start of the Great Schism","Joan of Arc's victory","The Statute of Laborers","It killed perhaps one-third of the population."),
-]
-CH = dict(id=11, title=TITLE, intro=INTRO, sections=SECTIONS, terms=TERMS, finalTopics=FT_, questions=QUESTIONS)
+
+CH = dict(id=11, title=TITLE, intro=INTRO, sections=SECTIONS, terms=TERMS, finalTopics=FINAL_TOPICS, questions=QUESTIONS)
