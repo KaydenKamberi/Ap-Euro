@@ -60,6 +60,7 @@ S("The witch hunts", "skull", """
 - The idea of a witch changed to someone who made a **pact with the Devil**; ideas about **women** shaped who was accused.
 - **Cheap pamphlets** spread the stories, and most of the accused were **women**.
 - Hunts faded as **science and reason** made people doubt witchcraft.
+- Not a final topic, but a good example of how religious fear shaped daily life.
 """),
 ]
 
